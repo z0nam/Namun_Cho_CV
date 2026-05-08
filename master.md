@@ -1,0 +1,258 @@
+# Namun Cho CV — Master Source
+
+> 이 문서는 CV의 **단일 진실 공급원 (Single Source of Truth)** 입니다.
+> `src/namun_cv.tex` (국문), `src/namun_cv_en.tex` (영문), `src/namun_cv_pic2.tex` (사진포함 국문) 의 내용을 이 파일과 일치시켜야 합니다.
+> 항목 추가/수정/삭제는 **이 파일을 먼저 갱신**한 뒤 세 .tex 파일에 반영합니다. 자세한 작업 절차는 `context.md` 참고.
+
+---
+
+## 1. 기본 정보
+
+| 항목 | 국문 | English |
+|---|---|---|
+| 이름 | 조남운 (趙南雲) | Namun Cho |
+| 소속 | 제주연구원 | Jeju Research Institute (JRI) |
+| 직위 | 부연구위원 | Associate Research Fellow |
+| 소속실 | 지속성장연구실 / AI데이터연구지원센터 | Sustainable Growth Division / AI Data Research Support Center |
+| 박사과정 | 제주대학교 공과대학 인공지능학과 (2025.09–) | Ph.D. student, Department of Artificial Intelligence, College of Engineering, Jeju National University (2025.09–) |
+| 주소 | 제주특별자치도 제주시 아연로 253 (오라이동) | 253, Ayeon-ro, Jeju-si, Jeju-do |
+| 우편번호 | 63147 | 63147 |
+| 전화 | +82-10-6343-2884 | +82-10-6343-2884 |
+| 이메일 | namun@ji.re.kr / namun.cho@gmail.com | namun@ji.re.kr / namun.cho@gmail.com |
+| GitHub | https://github.com/z0nam | https://github.com/z0nam |
+
+## 2. 관심분야 (Research Interests)
+
+Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent-based Model; Deep Reinforcement Learning; AI Policy.
+
+## 3. 학력 및 경력 (Education & Career)
+
+| 연도 | 구분 | 내용 (국문) | English |
+|---|---|---|---|
+| 2001 | B.A. | 서울대학교 컴퓨터공학과 | B.A., Department of Computer Engineering, Seoul National University |
+| 2006 | M.A. | 고려대학교 경제학과 | M.A., Department of Economics, Korea University |
+| 2012 | Ph.D. | 고려대학교 경제학과 | Ph.D., Department of Economics, Korea University |
+| 2012 | 위촉 연구원 | 서울대학교 사회발전연구소 Social Network Computing Center | Researcher, Social Network Computing Center, ISDPR, SNU |
+| 2013 | 박사후 연구원 | 분배정의와 사회통합 SSK 연구센터 (서울대) | Postdoctoral Researcher, Center for Distributive Justice, SNU |
+| 2016 | 연구원 | 한국고등과학원 초학제연구 프로그램 (게임이론) | Researcher, Transdisciplinary Research Program (Game Theory), KIAS |
+| 2017 | 연수연구원 | 서울대학교 경제연구소 | Postdoctoral Researcher, Institute of Economic Research, SNU |
+| 2018 – 2021.05 | 수석연구원 | 한국행동경제학연구소 (KBERI) | Senior Researcher, Korea Behavioral Economics Research Institute (KBERI) |
+| 2021.06 – 현재 | 부연구위원 | 제주연구원 (지속성장연구실 / AI데이터연구지원센터) | Associate Research Fellow, Jeju Research Institute (Sustainable Growth Division / AI Data Research Support Center) |
+| 2025.09 – 현재 | 박사과정 | 제주대학교 공과대학 인공지능학과 | Ph.D. student, Dept. of Artificial Intelligence, College of Engineering, Jeju National University |
+
+## 4. 학위논문 (Dissertation)
+
+- 2012, **"Three Essays in the Computational and Experimental Economics"**, Ph.D. Dissertation, Korea University.
+  - link: http://spsm.snu.ac.kr/namun/papers/phDdraft.full.pdf
+
+## 5. 학술지 논문 (Journal Articles)
+
+> 표기 규칙: `연도. (제1저자)/(공저자) "제목". 저널명, 권(호), 페이지. (역할: 제1저자/교신저자/공동저자)`
+
+### J1. 2025 — 코로나19와 흡연의 관계에 대한 메시지가 흡연자의 담배 인식에 미치는 영향
+- 영문제목: The Impact of Messaging on the Relationship Between COVID-19 and Perceptions of Tobacco Smoking
+- 저자: **조남운** (제1저자), 이성규, 김진영, 문규범 (교신저자)
+- 게재지: 대한금연학회지 (*Journal of the Korean Society for Research on Nicotine and Tobacco*, JKSRNT) Vol. 16, No. 3, pp. 89–96 (2025년 9월)
+- DOI: https://doi.org/10.25055/JKSRNT.2025.16.3.89
+- 파일: [papers/journal/2025_JKSRNT_Cho_etal_COVID19_Smoking.pdf](papers/journal/2025_JKSRNT_Cho_etal_COVID19_Smoking.pdf)
+
+### J2. 2025 — 공적보조금이 농가부채 개선에 미치는 영향 분석
+- 영문제목: An Empirical Analysis of the Effect of Agricultural Subsidies on the Improvement of Farm Household Debt
+- 저자: 주현정, **조남운** (교신저자)
+- 게재지: 한국콘텐츠학회논문지 제25권 제9호, pp. 526– (2025년 9월)
+- DOI: https://doi.org/10.5392/JKCA.2025.25.09.526
+- 파일: [papers/journal/2025_JKCA_Joo_Cho_AgriSubsidies_FarmDebt.pdf](papers/journal/2025_JKCA_Joo_Cho_AgriSubsidies_FarmDebt.pdf)
+
+### J3. 2025 — 제주지역 아동건강체험활동비 지원의 단기효과와 경제효과 분석
+- 영문제목: An Analysis of the Short-term and Economic Effects of the Children's Health Experience Activity Subsidy in Jeju
+- 저자: 김은정, **조남운** (교신저자)
+- 게재지: *濟州島硏究 (Journal of Jeju Studies)* 제64집, pp. 273–295 (2025년 8월)
+- DOI: https://doi.org/10.47520/jjs.2025.64.273
+- 파일: [papers/journal/2025_JJS_Kim_Cho_ChildHealthExperience.pdf](papers/journal/2025_JJS_Kim_Cho_ChildHealthExperience.pdf)
+
+### J4. 2024 — 인공지능과 질서경제학적 숙고: 심층 Q-네트워크를 중심으로
+- 영문제목: Artificial Intelligence and Ordo-economic Reflections: Focusing on Deep Q-Networks
+- 저자: **조남운** (제1저자), 장태석 (교신저자)
+- 게재지: *질서경제저널 (Ordo Economics Journal)* 제27권 4호, pp. 53–68 (2024년 12월)
+- DOI: https://doi.org/10.20436/OEJ.27.4.0053
+- 파일: [papers/journal/2024_OEJ_Cho_Jang_AI_OrdoEconomics.pdf](papers/journal/2024_OEJ_Cho_Jang_AI_OrdoEconomics.pdf)
+
+### J5. 2019 — Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach
+- 국문제목: 자산시장 변동성과 새 케인지언 거시경제학: 게임이론적 접근
+- 저자: **Namun Cho** (First Author), Tae-Seok Jang
+- 게재지: *Computational Economics*, 54, p. 245.
+- 링크: https://link.springer.com/article/10.1007/s10614-017-9705-5
+
+### J6. 2018 — 경제 실험의 환경 및 보상이 참여 동기에 미치는 영향
+- 영문제목: The Effect of Environment and Reward on Participation Motivation in Economic Experiments
+- 저자: **조남운** (제1저자), 신우진
+- 게재지: *경제교육연구* 25(2), pp. 127–156.
+- 링크: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002375699
+
+### J7. 2016 — 행위자 기반 시뮬레이션을 통한 공공 연구개발비 지출 제도 비교 연구
+- 영문제목: Public R&D Expenditure Framework and Dynamics of Technology Enhancement: Based on the Agent-Based Simulation
+- 저자: 이남형, 강영준, 최은철, 김아미, **조남운** (교신저자)
+- 게재지: *산업혁신연구* 32(2), pp. 227–255.
+- 링크: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002118543
+
+### J8. 2016 — 선거예측시장에서의 당파적 거래: 2012 대선 주식시장에 대한 보고
+- 영문제목: Partisan Trading in an Election Prediction Market: A Report on the 2012 Presidential Election Stock Market
+- 저자: **조남운** (제1저자), 박원호, 한규섭, 안도경
+- 게재지: *한국정치연구* 25(3), pp. 197–223.
+- 링크: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164687
+
+## 6. 저서 / 단행본 챕터 (Book Chapters)
+
+### B1. 2014 — NetMiner
+- 저자: Ghi-Hoon Ghim, Jeonsu Seo, **Namun Cho**
+- 게재지: in Alhajj, Reda; Rokne, Jon (Eds.), *Encyclopedia of Social Network Analysis and Mining*, Springer-Verlag, NY, ISBN 978-1-4614-6169-2.
+- 링크: http://www.springer.com/us/book/9781461461692
+
+## 7. 잡지 기고 (Magazine Articles)
+
+### M1. 2017 — 미국은 대선을 어떻게 예측하는가
+- 영문제목: How to Predict the U.S. Presidential Election
+- 저자: **조남운**
+- 게재지: *See Futures* 2017년 봄호.
+- 링크: http://futures.kaist.ac.kr/center05/periodical/view/tableid/periodical/id/384
+
+### M2. 2015 — 정치예측시장의 작동원리
+- 영문제목: On the Mechanics of the Political Prediction Market
+- 저자: **조남운**, 안도경
+- 게재지: *물리학과 첨단기술 (Physics & High Technology)* 2015년 1/2월호.
+- 링크: http://webzine.kps.or.kr/?now_url=../contents/data/webzine/webzine/14762088365.pdf
+
+## 8. 학술대회 발표 (Conference Presentations)
+
+### C1. 2025 — 제주의 우주산업 현황과 발전방향
+- 영문제목: The Current Status and Development Direction of the Jeju Space Industry
+- 발표자: **조남운**
+- 학회: 제10회 초소형위성워크샵 (10th NanoSat Workshop)
+- 파일: [papers/conference/2025_NanoSat_Workshop_Cho_JejuSpaceIndustry.pdf](papers/conference/2025_NanoSat_Workshop_Cho_JejuSpaceIndustry.pdf)
+
+### C2. 2020 — 신뢰게임으로 측정한 협동형 대안교육의 사회경제적 가치
+- 영문제목: Socio-economic Value of Cooperative Alternative Education Measured by the Trust Game
+- 발표자: **조남운**
+- 학회: 한국사회경제학회 2020년 가을 학술대회.
+- 링크: https://www.dropbox.com/s/frw2wreosoyt7zd/coopedu_ksesa.pdf?dl=0
+
+### C3. 2018 — Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game (AMES 2018)
+- 국문제목: 누적적 보상과 포트폴리오 전략 하에서의 반복게임 동학: 매-비둘기 게임과 공공재게임을 중심으로
+- 발표자: **조남운**
+- 학회: AMES 2018.
+- 링크: http://ames.sogang.ac.kr/dwonload/pdf/paper_399.pdf
+
+### C4. 2018 — Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game (SSCW 2018)
+- 발표자: **조남운**
+- 학회: SSCW 2018.
+- 링크: https://editorialexpress.com/cgi-bin/conference/download.cgi?db_name=SCW2018&paper_id=269
+
+### C5. 2016 — 경제학에서의 행위자기반모형: 소개와 전망
+- 영문제목: Agent-based Models in Economics: Introduction and Prospects
+- 발표자: **조남운**
+- 학회: 2016년 경제학 공동 학술대회 (한국경제학사학회 세션).
+- 링크: http://spsm.snu.ac.kr/namun/papers/abm.pdf
+
+### C6. 2014 — 담배상품의 특수성을 감안한 소비모형 검토
+- 영문제목: Consumption Model for Tobacco Considering Product Characteristics
+- 발표자: **조남운**
+- 학회: 2014년 재정패널 학술대회.
+- 링크: https://www.dropbox.com/s/5i99u86w7dkxgsb/tobacco_2014_KIPF_draft.pdf?dl=0
+
+### C7. 2014 — 느슨한 웹 기반 행동실험에서의 금전적 보상과 비금전적 보상에 관하여
+- 영문제목: On Monetary and Credit Rewards in the Web-based Class Experiment
+- 발표자: **조남운**
+- 학회: 2014년 계량경제학회 하계학술대회.
+- 링크: https://www.dropbox.com/s/utbilo9ib0cwgiq/inv_2014s.pdf?dl=0
+
+### C8. 2014 — A Media-based Explanation of the False Consensus Effect: Evidence from a Presidential Election Prediction Market
+- 국문제목: 허구적 일치성 효과에 대한 미디어 기반 해석: 대선 예측시장으로부터의 근거
+- 발표자: **조남운** (with Kyu S. Hahn, T.K. Ahn, Won-Ho Park, Hyeri Shin)
+- 학회: Midwest Political Science Association (MPSA) 2014.
+- 링크: https://www.dropbox.com/s/gshcjhu31guh5mv/mpsa_false_consensus_media_effect.pdf?dl=0
+
+### C9. 2014 — Partisan Trading in a Presidential Election Prediction Market Experiment: The Case of 2012 Korean Presidential Election
+- 국문제목: 대선 예측시장에서 나타난 당파적 거래: 2012년 한국 대통령 선거 사례
+- 발표자: **조남운** (with Won-ho Park, T.K. Ahn, Kyu S. Hahn)
+- 학회: MPSA 2014.
+- 링크: https://www.dropbox.com/s/qaq2p08mq5sn4tx/mpsa_partisan_trading_spsm_ver3.0.docx?dl=0
+
+### C10. 2013 — 담배가격 인상의 소득귀착효과 연구
+- 영문제목: The Incidence of Tobacco Taxation
+- 발표자: **조남운**, 강영준, 고제이
+- 학회: 2013 재정학회 추계 학술대회.
+- 링크: https://www.dropbox.com/s/g37bsl1g2smuhb3/%5B%EB%8B%B4%EB%B0%B0%EA%B3%B5%EB%8F%99%EC%97%B0%EA%B5%AC%20%ED%95%99%ED%9A%8C%EB%B0%9C%ED%91%9C%EC%9B%90%EA%B3%A0%20%EC%B5%9C%EC%A2%85%EC%88%98%EC%A0%95%EB%B3%B8%5Dcho_go_kang%282013_10_10%29.pdf?dl=0
+
+### C11. 2011 — 최적 고속도로 요금 검토: 천안-논산과 대구-부산 구간을 중심으로
+- 영문제목: The Optimal Expressway Price: Cheonan–Nonsan and Daegu–Busan Expressway
+- 발표자: **조남운**, 이남형, 김균
+- 학회: 2011년 경제학 공동 학술대회.
+- 링크: https://www.dropbox.com/s/u57gbzq66ourzb2/Draft120611_zn.pdf?dl=0
+
+### C12. 2011 — 상호의존적 기대하에서 정보의 역할: 행위자 기반 시뮬레이션
+- 영문제목: The Role of Information under Interdependent Expectation: Agent-based Simulation
+- 발표자: **조남운**
+- 학회: 제6회 복잡계 컨퍼런스.
+- 링크: https://www.dropbox.com/s/a9a4asadjeo36x7/NamunCho_COREN2011_draft%2820111114%29.pdf?dl=0
+
+### C13. 2010 — 상호의존적 기대하에서 정보의 역할: 실험적 접근
+- 영문제목: The Role of Information under Interdependent Expectation: Experimental Evidence
+- 발표자: **조남운**
+- 학회: 제5회 복잡계 컨퍼런스.
+- 링크: https://www.dropbox.com/s/jrceax37h2sxz4j/coren_draft_short.pdf?dl=0
+
+### C14. 2010 — What makes the open source software development sustainable?: Agent based model on two conjectures
+- 국문제목: 무엇이 오픈 소스 소프트웨어 개발을 지속가능케 하는가? 두 가지 맥락에 대한 행위자기반모형
+- 발표자: **Namun Cho**, Namhyung Lee
+- 학회: The 4th FLOSS International Workshop on Free/Libre/Open Source Software.
+- 링크: https://www.dropbox.com/s/qejr4lf2klroa7d/draft%2811.04.19%29.pdf?dl=0
+
+## 9. 제주연구원 발간 보고서 (JRI Publications, PM / 연구책임자)
+
+> 출처: https://www.jri.re.kr (검색어: 조남운). 조남운이 단독 또는 첫 번째 연구책임자(PM)로 표기된 항목만 수록.
+
+### 9.1 연구보고서 (Study Reports)
+
+| 연도 | 보고서 제목 | 보고서 ID | 링크 | 파일 |
+|---|---|---|---|---|
+| 2025 | 생성형 인공지능 시대의 제주 공공서비스 혁신 방향 | 3959 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3959) | [PDF](papers/jri-reports/study/2025_JRI_3959_생성형AI시대_제주공공서비스혁신.pdf) |
+| 2025 | 2026년 전국체전 및 전국장애인체전 개최로 인한 경제적 파급효과 분석 | 3960 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3960) | [PDF](papers/jri-reports/study/2025_JRI_3960_2026전국체전_경제파급효과.pdf) |
+| 2024 | 제주특별자치도 우주산업 육성 정책에 따른 경제적 효과 분석 | 3803 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3803) | [PDF](papers/jri-reports/study/2024_JRI_3803_제주우주산업육성정책_경제적효과.pdf) |
+| 2024 | 제주 민간 주도 우주산업 발전 정책 연구 | 3691 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3691) | [PDF](papers/jri-reports/study/2024_JRI_3691_제주민간주도우주산업발전정책.pdf) |
+| 2024 | 아동건강체험활동비 지원에 따른 정책효과 분석 | 3685 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3685) | [PDF](papers/jri-reports/study/2024_JRI_3685_아동건강체험활동비지원_정책효과.pdf) |
+| 2023 | 제주고향사랑기부제 활성화를 위한 기초조사 | 3626 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3626) | [PDF](papers/jri-reports/study/2023_JRI_3626_제주고향사랑기부제활성화_기초조사.pdf) |
+| 2023 | 제주 디지털 정보격차 현황과 개선전략 연구 | 3624 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3624) | [PDF](papers/jri-reports/study/2023_JRI_3624_제주디지털정보격차_개선전략.pdf) |
+| 2023 | 제주형 데이터 센터 모델 연구 | 3531 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3531) | [PDF](papers/jri-reports/study/2023_JRI_3531_제주형데이터센터모델.pdf) |
+| 2022 | 제3차 제주국제자유도시 종합계획 평가시스템 구축 연구 | 3391 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3391) | [PDF](papers/jri-reports/study/2022_JRI_3391_제3차제주국제자유도시종합계획_평가시스템.pdf) |
+| 2022 | 의회 회의록 작성을 위한 음성인식시스템 도입과 활용방안 | 3371 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3371) | [PDF](papers/jri-reports/study/2022_JRI_3371_의회회의록작성_음성인식시스템.pdf) |
+| 2022 | 제주 디지털 정책의 성공적 적용을 위한 리빙랩 사례 연구 | 3272 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3272) | [PDF](papers/jri-reports/study/2022_JRI_3272_제주디지털정책_리빙랩사례.pdf) |
+| 2021 | 국내외 지방 정부의 디지털 정책 현황과 제주도의 정책과제 | 3183 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3183) | [PDF](papers/jri-reports/study/2021_JRI_3183_지방정부디지털정책_제주도정책과제.pdf) |
+| 2021 | 제주도의 인공지능 산업 생태계 분석 및 정책방안 연구 | 3190 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3190) | [PDF](papers/jri-reports/study/2021_JRI_3190_제주도인공지능산업생태계_정책방안.pdf) |
+
+### 9.2 정책이슈브리프 (Policy Issue Briefs)
+
+| 연도 | 호 | 제목 | 보고서 ID | 링크 | 파일 |
+|---|---|---|---|---|---|
+| 2024 | 제402호 | 고향사랑기부제 대안 성과지표에 기반한 지역 간 비교결과 | 3653 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3653) | [PDF](papers/jri-reports/brief/2024_JRI_3653_402호_고향사랑기부제_지역간비교.pdf) |
+| 2024 | 제399호 | 제주 증거 기반 정책의 방향성 모색 | 3642 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3642) | [PDF](papers/jri-reports/brief/2024_JRI_3642_399호_제주증거기반정책_방향성모색.pdf) |
+| 2022 | 제363호 | 제주 민간과학로켓 시험발사의 의의와 뉴 스페이스 시대의 당면 과제 | 3188 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3188) | [PDF](papers/jri-reports/brief/2022_JRI_3188_363호_제주민간과학로켓_뉴스페이스.pdf) |
+| 2021 | 제356호 | 제주 디지털 뉴딜의 1차연도 진행 현황과 향후의 추진 방향 | 3138 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3138) | [PDF](papers/jri-reports/brief/2021_JRI_3138_356호_제주디지털뉴딜_1차연도진행현황.pdf) |
+
+## 10. 연구용역 (Research Projects)
+
+- 2020. 예방접종 전산등록 자료를 활용한 지역별 예방접종 현황 분석 및 예방접종 활성화 방안. 질병관리청. 30백만원. 공동연구자.
+- 2020. 신SW기술 대국민 인식개선을 위한 정책효과 연구. 소프트웨어정책연구소. 30백만원. 공동연구자.
+- 2020. 행동경제학 관점에서 본 포스트 코로나 시대의 서울시의회의 역할과 과제. 서울시의회. 29백만원. 연구책임자(PM).
+- 2020. 행동강화물품이 금연동기 강화 및 금연유지에 미치는 효과 분석. 보건복지부. 55.7백만원. 연구책임자(PM).
+- 2020. 흡연이 노동력 상실에 미치는 영향과 정책방향 연구. 한국건강증진개발원 국가금연지원센터. 83.5백만원. 연구책임자(PM). [링크](https://www.khealth.or.kr/board/view?pageNum=1&rowCnt=10&no1=508&linkId=999939&menuId=MENU00932&schType=0&schText=&boardStyle=&categoryId=&continent=&country=)
+- 2020. 2020 총선 여론조사를 조사하다. MBC 보도부. 4백만원. 개발책임자(PM). [링크](http://poll-mbc.co.kr)
+- 2019. 30세 이상 중장년층 헌혈 활성화를 위한 연구. 대한적십자사 혈액관리본부. 45.1백만원. 연구책임자(PM).
+- 2019. 부모협동형 대안교육기관의 현황과 제도적 개선방안 연구. 서울시의회 교육위원회. 21.4백만원. 연구책임자(PM). [링크](https://opengov.seoul.go.kr/research/19072877)
+- 2019. 행동경제학 관점에서 본 가부장제 인식 개선 방안. 국회 여성가족위원회. 10백만원. 연구책임자(PM). [링크](https://women.na.go.kr:444/women/reference/reference01.do?mode=view&articleNo=660628&article.offset=0&articleLimit=10)
+- 2018. 행동경제학 실험을 통한 서울시 대시민 경제 및 복지 정책 제도 개선 또는 도출 연구. 서울연구원. 14.3백만원. 연구책임자(PM).
+- 2018. 행동경제학 실험을 통한 서울시 환경 및 에너지 정책 제도 개선 또는 도출 연구. 서울연구원. 14.3백만원. 연구책임자(PM).
+- 2017. 고소제도의 운영현황과 개선방안에 관한 연구. 한국형사정책연구원. 6백만원. 공동연구원. [링크](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07577597)
+
+## 11. 기술 & 도구 (Skills & Tools)
+
+Python, R, PyTorch, oTree, NetLogo. GitHub: https://github.com/z0nam
