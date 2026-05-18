@@ -22,16 +22,19 @@ kr:
 	@mkdir -p $(BUILD_DIR)
 	$(LATEX) $(LATEX_FLAGS) -jobname=namun_cv $(SRC_DIR)/namun_cv.tex
 	$(LATEX) $(LATEX_FLAGS) -jobname=namun_cv $(SRC_DIR)/namun_cv.tex
+	cp $(BUILD_DIR)/namun_cv.pdf namun_cv.pdf
 
 en:
 	@mkdir -p $(BUILD_DIR)
 	$(LATEX) $(LATEX_FLAGS) -jobname=namun_cv_en $(SRC_DIR)/namun_cv_en.tex
 	$(LATEX) $(LATEX_FLAGS) -jobname=namun_cv_en $(SRC_DIR)/namun_cv_en.tex
+	cp $(BUILD_DIR)/namun_cv_en.pdf namun_cv_en.pdf
 
 pic:
 	@mkdir -p $(BUILD_DIR)
 	$(LATEX) $(LATEX_FLAGS) -jobname=namun_cv_pic2 $(SRC_DIR)/namun_cv_pic2.tex
 	$(LATEX) $(LATEX_FLAGS) -jobname=namun_cv_pic2 $(SRC_DIR)/namun_cv_pic2.tex
+	cp $(BUILD_DIR)/namun_cv_pic2.pdf namun_cv_pic2.pdf
 
 clean:
 	rm -rf $(BUILD_DIR)/*.aux $(BUILD_DIR)/*.log $(BUILD_DIR)/*.out \

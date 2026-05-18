@@ -54,7 +54,7 @@ make pic        # 사진 포함 국문만
 make clean      # 빌드 산출물 정리
 ```
 
-빌드 결과물은 `build/` 에 떨어집니다.
+빌드 결과물은 `build/` 에 떨어지고, 외부 링크(이메일·SNS 등) 호환을 위해 동일 PDF가 저장소 루트(`namun_cv.pdf`, `namun_cv_en.pdf`, `namun_cv_pic2.pdf`)에도 자동 복사됩니다. **정본은 `build/`**, 루트는 사본.
 
 ## 4. 새로운 항목 추가 절차
 
