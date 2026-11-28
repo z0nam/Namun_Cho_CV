@@ -56,10 +56,10 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 - DOI: https://doi.org/10.1016/j.iref.2026.106063
 
 ### J2. 2026 — 제주 외국인 관광수요의 예측력 비교: SARIMA, SVR, ElasticNet을 중심으로
-- 영문제목: (공식 영문제목 미확인) 영역: Comparing the Forecasting Performance for Foreign Tourist Demand in Jeju: SARIMA, SVR, and ElasticNet
-- 저자: **조남운** (제1저자), 박수경 (교신저자)
-- 게재지: 관광연구저널 (*International Journal of Tourism and Hospitality Research*) 제40권 제5호, pp. 107–124 (2026년, 발간월 미확인)
-- DOI: 미확인 (게재본 PDF 확인 후 보완)
+- 영문제목: Comparing the predictive power of SARIMA, SVR, and ElasticNet in forecasting foreign tourist arrivals to Jeju Island
+- 저자: **조남운** (제1저자), 박수경 (Sookyung Park, 교신저자)
+- 게재지: 관광연구저널 (*International Journal of Tourism and Hospitality Research*) 제40권 제5호, pp. 107–124 (2026년 10월)
+- DOI: https://doi.org/10.21298/IJTHR.2026.10.40.5.107
 
 ### J3. 2025 — 코로나19와 흡연의 관계에 대한 메시지가 흡연자의 담배 인식에 미치는 영향
 - 영문제목: The Impact of Messaging on the Relationship Between COVID-19 and Perceptions of Tobacco Smoking
