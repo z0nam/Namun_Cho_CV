@@ -11,7 +11,7 @@
 | 항목 | 국문 | English |
 |---|---|---|
 | 이름 | 조남운 (趙南雲) | Namun Cho |
-| 소속 | 제주연구원 | Jeju Research Institute (JRI) |
+| 소속 | 제주연구원 | The Jeju Institute |
 | 직위 | 부연구위원 | Associate Research Fellow |
 | 소속실 | 지속성장연구실 / AI데이터연구지원센터 | Sustainable Growth Division / AI Data Research Support Center |
 | 박사과정 | 제주대학교 공과대학 인공지능학과 (2025.09–) | Ph.D. student, Department of Artificial Intelligence, College of Engineering, Jeju National University (2025.09–) |
@@ -37,7 +37,7 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 | 2016 | 연구원 | 한국고등과학원 초학제연구 프로그램 (게임이론) | Researcher, Transdisciplinary Research Program (Game Theory), KIAS |
 | 2017 | 연수연구원 | 서울대학교 경제연구소 | Postdoctoral Researcher, Institute of Economic Research, SNU |
 | 2018 – 2021.05 | 수석연구원 | 한국행동경제학연구소 (KBERI) | Senior Researcher, Korea Behavioral Economics Research Institute (KBERI) |
-| 2021.06 – 현재 | 부연구위원 | 제주연구원 (지속성장연구실 / AI데이터연구지원센터) | Associate Research Fellow, Jeju Research Institute (Sustainable Growth Division / AI Data Research Support Center) |
+| 2021.06 – 현재 | 부연구위원 | 제주연구원 (지속성장연구실 / AI데이터연구지원센터) | Associate Research Fellow, The Jeju Institute (Sustainable Growth Division / AI Data Research Support Center) |
 | 2025.09 – 현재 | 박사과정 | 제주대학교 공과대학 인공지능학과 | Ph.D. student, Dept. of Artificial Intelligence, College of Engineering, Jeju National University |
 
 ## 4. 학위논문 (Dissertation)
@@ -49,53 +49,65 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 
 > 표기 규칙: `연도. (제1저자)/(공저자) "제목". 저널명, 권(호), 페이지. (역할: 제1저자/교신저자/공동저자)`
 
-### J1. 2025 — 코로나19와 흡연의 관계에 대한 메시지가 흡연자의 담배 인식에 미치는 영향
+### J1. 2026 — Financial fragility, structural instability, and portfolio investment: Evolutionary dynamics revisited
+- 국문제목: (영문지 — 국문제목 없음)
+- 저자: **Namun Cho** (First Author), Tae-Seok Jang (Corresponding Author)
+- 게재지: *International Review of Economics and Finance* (SSCI), 2026, in press. 권·호·쪽은 최종본 게시 후 보완.
+- DOI: https://doi.org/10.1016/j.iref.2026.106063
+
+### J2. 2026 — 제주 외국인 관광수요의 예측력 비교: SARIMA, SVR, ElasticNet을 중심으로
+- 영문제목: (공식 영문제목 미확인) 영역: Comparing the Forecasting Performance for Foreign Tourist Demand in Jeju: SARIMA, SVR, and ElasticNet
+- 저자: **조남운** (제1저자), 박수경 (교신저자)
+- 게재지: 관광연구저널 (*International Journal of Tourism and Hospitality Research*) 제40권 제5호, pp. 107–124 (2026년, 발간월 미확인)
+- DOI: 미확인 (게재본 PDF 확인 후 보완)
+
+### J3. 2025 — 코로나19와 흡연의 관계에 대한 메시지가 흡연자의 담배 인식에 미치는 영향
 - 영문제목: The Impact of Messaging on the Relationship Between COVID-19 and Perceptions of Tobacco Smoking
 - 저자: **조남운** (제1저자), 이성규, 김진영, 문규범 (교신저자)
 - 게재지: 대한금연학회지 (*Journal of the Korean Society for Research on Nicotine and Tobacco*, JKSRNT) Vol. 16, No. 3, pp. 89–96 (2025년 9월)
 - DOI: https://doi.org/10.25055/JKSRNT.2025.16.3.89
 - 파일: [papers/journal/2025_JKSRNT_Cho_etal_COVID19_Smoking.pdf](papers/journal/2025_JKSRNT_Cho_etal_COVID19_Smoking.pdf)
 
-### J2. 2025 — 공적보조금이 농가부채 개선에 미치는 영향 분석
+### J4. 2025 — 공적보조금이 농가부채 개선에 미치는 영향 분석
 - 영문제목: An Empirical Analysis of the Effect of Agricultural Subsidies on the Improvement of Farm Household Debt
 - 저자: 주현정, **조남운** (교신저자)
 - 게재지: 한국콘텐츠학회논문지 제25권 제9호, pp. 526– (2025년 9월)
 - DOI: https://doi.org/10.5392/JKCA.2025.25.09.526
 - 파일: [papers/journal/2025_JKCA_Joo_Cho_AgriSubsidies_FarmDebt.pdf](papers/journal/2025_JKCA_Joo_Cho_AgriSubsidies_FarmDebt.pdf)
 
-### J3. 2025 — 제주지역 아동건강체험활동비 지원의 단기효과와 경제효과 분석
+### J5. 2025 — 제주지역 아동건강체험활동비 지원의 단기효과와 경제효과 분석
 - 영문제목: An Analysis of the Short-term and Economic Effects of the Children's Health Experience Activity Subsidy in Jeju
 - 저자: 김은정, **조남운** (교신저자)
 - 게재지: *濟州島硏究 (Journal of Jeju Studies)* 제64집, pp. 273–295 (2025년 8월)
 - DOI: https://doi.org/10.47520/jjs.2025.64.273
 - 파일: [papers/journal/2025_JJS_Kim_Cho_ChildHealthExperience.pdf](papers/journal/2025_JJS_Kim_Cho_ChildHealthExperience.pdf)
 
-### J4. 2024 — 인공지능과 질서경제학적 숙고: 심층 Q-네트워크를 중심으로
+### J6. 2024 — 인공지능과 질서경제학적 숙고: 심층 Q-네트워크를 중심으로
 - 영문제목: Artificial Intelligence and Ordo-economic Reflections: Focusing on Deep Q-Networks
 - 저자: **조남운** (제1저자), 장태석 (교신저자)
 - 게재지: *질서경제저널 (Ordo Economics Journal)* 제27권 4호, pp. 53–68 (2024년 12월)
 - DOI: https://doi.org/10.20436/OEJ.27.4.0053
 - 파일: [papers/journal/2024_OEJ_Cho_Jang_AI_OrdoEconomics.pdf](papers/journal/2024_OEJ_Cho_Jang_AI_OrdoEconomics.pdf)
 
-### J5. 2019 — Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach
+### J7. 2019 — Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach
 - 국문제목: 자산시장 변동성과 새 케인지언 거시경제학: 게임이론적 접근
 - 저자: **Namun Cho** (First Author), Tae-Seok Jang
 - 게재지: *Computational Economics*, 54, p. 245.
 - 링크: https://link.springer.com/article/10.1007/s10614-017-9705-5
 
-### J6. 2018 — 경제 실험의 환경 및 보상이 참여 동기에 미치는 영향
+### J8. 2018 — 경제 실험의 환경 및 보상이 참여 동기에 미치는 영향
 - 영문제목: The Effect of Environment and Reward on Participation Motivation in Economic Experiments
 - 저자: **조남운** (제1저자), 신우진
 - 게재지: *경제교육연구* 25(2), pp. 127–156.
 - 링크: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002375699
 
-### J7. 2016 — 행위자 기반 시뮬레이션을 통한 공공 연구개발비 지출 제도 비교 연구
+### J9. 2016 — 행위자 기반 시뮬레이션을 통한 공공 연구개발비 지출 제도 비교 연구
 - 영문제목: Public R&D Expenditure Framework and Dynamics of Technology Enhancement: Based on the Agent-Based Simulation
 - 저자: 이남형, 강영준, 최은철, 김아미, **조남운** (교신저자)
 - 게재지: *산업혁신연구* 32(2), pp. 227–255.
 - 링크: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002118543
 
-### J8. 2016 — 선거예측시장에서의 당파적 거래: 2012 대선 주식시장에 대한 보고
+### J10. 2016 — 선거예측시장에서의 당파적 거래: 2012 대선 주식시장에 대한 보고
 - 영문제목: Partisan Trading in an Election Prediction Market: A Report on the 2012 Presidential Election Stock Market
 - 저자: **조남운** (제1저자), 박원호, 한규섭, 안도경
 - 게재지: *한국정치연구* 25(3), pp. 197–223.
@@ -207,7 +219,7 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 - 학회: The 4th FLOSS International Workshop on Free/Libre/Open Source Software.
 - 링크: https://www.dropbox.com/s/qejr4lf2klroa7d/draft%2811.04.19%29.pdf?dl=0
 
-## 9. 제주연구원 발간 보고서 (JRI Publications, PM / 연구책임자)
+## 9. 제주연구원 발간 보고서 (Jeju Institute Publications, PM / 연구책임자)
 
 > 출처: https://www.jri.re.kr (검색어: 조남운). 조남운이 단독 또는 첫 번째 연구책임자(PM)로 표기된 항목만 수록.
 
