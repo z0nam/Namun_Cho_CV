@@ -17,6 +17,7 @@ LATEX := xelatex
 LATEX_FLAGS := -interaction=nonstopmode -halt-on-error -output-directory=$(BUILD_DIR)
 VENV := .venv
 PY := $(VENV)/bin/python
+STAMP := $(VENV)/.deps-installed
 PHOTO := $(SRC_DIR)/passport.zonam.jpg
 
 .PHONY: all gen web check kr en pic pdf clean
@@ -25,17 +26,18 @@ all: gen pdf
 
 pdf: kr en pic
 
-$(PY): requirements.txt
+# 설치 완료 표시는 별도 stamp 파일로 (.venv/bin/python 은 시스템 인터프리터 심링크일 수 있어 touch 하면 안 됨)
+$(STAMP): requirements.txt
 	python3 -m venv $(VENV)
 	$(PY) -m pip install -q -r requirements.txt
-	@touch $(PY)
+	@touch $(STAMP)
 
-gen: $(PY)
+gen: $(STAMP)
 	$(PY) tools/build.py
 
 web: gen
 
-check: $(PY)
+check: $(STAMP)
 	$(PY) tools/build.py --check
 
 kr: gen
