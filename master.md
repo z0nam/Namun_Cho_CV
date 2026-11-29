@@ -148,7 +148,7 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 - 발표자: **조남운**, 박수경 (Sookyung Park) (공동발표)
 - 학회: 2026 경제학 공동학술대회, 한국사회경제학회 제1분과 (2026.02.05)
 - 근거: 공식 프로그램 p.37
-- 파일: [papers/conference/2026_KAPE_Cho_Park_JejuTourForecast.pdf](papers/conference/2026_KAPE_Cho_Park_JejuTourForecast.pdf) (학회 제출 원고, 슬라이드 없음)
+- 파일: 비공개 (학회 제출 원고가 미게재라 공개하지 않음, 슬라이드 없음 — #8)
 
 ### C2. 2025 — 제주의 우주산업 현황과 발전방향
 - 영문제목: The Current Status and Development Direction of the Jeju Space Industry

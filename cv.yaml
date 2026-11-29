@@ -272,7 +272,6 @@ sections:
           ko: "2026년 경제학 공동학술대회 (한국사회경제학회 세션)"
           en: "2026 Korea's Allied Economic Associations Annual Meeting (Korean Association for Political Economy (KAPE) session)"
         note: {ko: "박수경과 함께 씀", en: "with Sookyung Park"}
-        pdf: "papers/conference/2026_KAPE_Cho_Park_JejuTourForecast.pdf"
       - year: "2025"
         title: {ko: "제주의 우주산업 현황과 발전방향", en: "The Current Status and Development Direction of the Jeju Space Industry"}
         lang: "Korean"
