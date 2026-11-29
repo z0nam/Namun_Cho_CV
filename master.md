@@ -82,32 +82,39 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 - DOI: https://doi.org/10.47520/jjs.2025.64.273
 - 파일: [papers/journal/2025_JJS_Kim_Cho_ChildHealthExperience.pdf](papers/journal/2025_JJS_Kim_Cho_ChildHealthExperience.pdf)
 
-### J6. 2024 — 인공지능과 질서경제학적 숙고: 심층 Q-네트워크를 중심으로
+### J6. 2025 — 고향사랑기부제 기부 의향에 대한 메시지 프레이밍 효과 연구
+- 영문제목: A Study on Message Framing Effects in Motivating Hometown Love Donations
+- 저자: **조남운** (제1저자), 주현정 (Hyunjeong Joo, 교신저자)
+- 게재지: 재정정책논집 (*The Journal of Korean Public Policy*, KCI 등재) 제27권 제1호, pp. 153–172 (2025년 3월)
+- DOI: https://doi.org/10.37103/KAPP.27.1.5
+- KCI: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003187119
+
+### J7. 2024 — 인공지능과 질서경제학적 숙고: 심층 Q-네트워크를 중심으로
 - 영문제목: Artificial Intelligence and Ordo-economic Reflections: Focusing on Deep Q-Networks
 - 저자: **조남운** (제1저자), 장태석 (교신저자)
 - 게재지: *질서경제저널 (Ordo Economics Journal)* 제27권 4호, pp. 53–68 (2024년 12월)
 - DOI: https://doi.org/10.20436/OEJ.27.4.0053
 - 파일: [papers/journal/2024_OEJ_Cho_Jang_AI_OrdoEconomics.pdf](papers/journal/2024_OEJ_Cho_Jang_AI_OrdoEconomics.pdf)
 
-### J7. 2019 — Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach
+### J8. 2019 — Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach
 - 국문제목: 자산시장 변동성과 새 케인지언 거시경제학: 게임이론적 접근
 - 저자: **Namun Cho** (First Author), Tae-Seok Jang
 - 게재지: *Computational Economics*, 54, p. 245.
 - 링크: https://link.springer.com/article/10.1007/s10614-017-9705-5
 
-### J8. 2018 — 경제 실험의 환경 및 보상이 참여 동기에 미치는 영향
+### J9. 2018 — 경제 실험의 환경 및 보상이 참여 동기에 미치는 영향
 - 영문제목: The Effect of Environment and Reward on Participation Motivation in Economic Experiments
 - 저자: **조남운** (제1저자), 신우진
 - 게재지: *경제교육연구* 25(2), pp. 127–156.
 - 링크: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002375699
 
-### J9. 2016 — 행위자 기반 시뮬레이션을 통한 공공 연구개발비 지출 제도 비교 연구
+### J10. 2016 — 행위자 기반 시뮬레이션을 통한 공공 연구개발비 지출 제도 비교 연구
 - 영문제목: Public R&D Expenditure Framework and Dynamics of Technology Enhancement: Based on the Agent-Based Simulation
 - 저자: 이남형, 강영준, 최은철, 김아미, **조남운** (교신저자)
 - 게재지: *산업혁신연구* 32(2), pp. 227–255.
 - 링크: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002118543
 
-### J10. 2016 — 선거예측시장에서의 당파적 거래: 2012 대선 주식시장에 대한 보고
+### J11. 2016 — 선거예측시장에서의 당파적 거래: 2012 대선 주식시장에 대한 보고
 - 영문제목: Partisan Trading in an Election Prediction Market: A Report on the 2012 Presidential Election Stock Market
 - 저자: **조남운** (제1저자), 박원호, 한규섭, 안도경
 - 게재지: *한국정치연구* 25(3), pp. 197–223.
@@ -136,97 +143,125 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 
 ## 8. 학술대회 발표 (Conference Presentations)
 
-### C1. 2025 — 제주의 우주산업 현황과 발전방향
+### C1. 2026 — 대한민국 제주지역 외래관광객 수요예측의 고도화: 시계열, 머신러닝, LLM을 활용한 모형 예측력 비교연구
+- 영문제목: Advancing Inbound Tourism Demand Forecasting for Jeju, Korea: A Comparison of Time-Series, Machine-Learning, and LLM Models (영역)
+- 발표자: **조남운**, 박수경 (Sookyung Park) (공동발표)
+- 학회: 2026 경제학 공동학술대회, 한국사회경제학회 제1분과 (2026.02.05)
+- 근거: 공식 프로그램 p.37
+
+### C2. 2025 — 제주의 우주산업 현황과 발전방향
 - 영문제목: The Current Status and Development Direction of the Jeju Space Industry
 - 발표자: **조남운**
 - 학회: 제10회 초소형위성워크샵 (10th NanoSat Workshop)
 - 파일: [papers/conference/2025_NanoSat_Workshop_Cho_JejuSpaceIndustry.pdf](papers/conference/2025_NanoSat_Workshop_Cho_JejuSpaceIndustry.pdf)
 
-### C2. 2020 — 신뢰게임으로 측정한 협동형 대안교육의 사회경제적 가치
+### C3. 2024 — Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited (EAGT 2024)
+- 발표자: **Namun Cho**, Tae-Seok Jang
+- 학회: East Asia Game Theory Conference (EAGT 2024), 2024.08.27
+- 비고: J1 논문의 학회 발표본
+
+### C4. 2024 — Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited (한국사회경제학회)
+- 발표자: **조남운**
+- 학회: 한국사회경제학회 2024년 봄 학술대회 (2024.05.17)
+
+### C5. 2023 — 지역화폐의 인센티브 지급방식에 따른 가치평가에 메시지가 미치는 영향
+- 영문제목: The Effect of Messages on the Valuation of Local Currency by Incentive Payment Method (영역)
+- 발표자: 김건호, **조남운** (공동발표)
+- 학회: 2023 경제학 공동학술대회, 한국사회경제학회 세션 (2023.02.02)
+
+### C6. 2023 — 환율과 거시 펀더멘털과의 관계 변화로 도출한 거시 불확실성 지표
+- 영문제목: A Macroeconomic Uncertainty Index Derived from Changes in the Relationship between Exchange Rates and Macro Fundamentals (영역)
+- 발표자: 박수경 (Sookyung Park), **조남운** (공동발표)
+- 학회: 2023 경제학 공동학술대회, 한국사회경제학회 세션 (2023.02.02)
+
+### C7. 2020 — 신뢰게임으로 측정한 협동형 대안교육의 사회경제적 가치
 - 영문제목: Socio-economic Value of Cooperative Alternative Education Measured by the Trust Game
 - 발표자: **조남운**
 - 학회: 한국사회경제학회 2020년 가을 학술대회.
 - 링크: https://www.dropbox.com/s/frw2wreosoyt7zd/coopedu_ksesa.pdf?dl=0
 
-### C3. 2018 — Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game (AMES 2018)
+### C8. 2018 — Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game (AMES 2018)
 - 국문제목: 누적적 보상과 포트폴리오 전략 하에서의 반복게임 동학: 매-비둘기 게임과 공공재게임을 중심으로
 - 발표자: **조남운**
 - 학회: AMES 2018.
 - 링크: http://ames.sogang.ac.kr/dwonload/pdf/paper_399.pdf
 
-### C4. 2018 — Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game (SSCW 2018)
+### C9. 2018 — Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game (SSCW 2018)
 - 발표자: **조남운**
 - 학회: SSCW 2018.
 - 링크: https://editorialexpress.com/cgi-bin/conference/download.cgi?db_name=SCW2018&paper_id=269
 
-### C5. 2016 — 경제학에서의 행위자기반모형: 소개와 전망
+### C10. 2016 — 경제학에서의 행위자기반모형: 소개와 전망
 - 영문제목: Agent-based Models in Economics: Introduction and Prospects
 - 발표자: **조남운**
 - 학회: 2016년 경제학 공동 학술대회 (한국경제학사학회 세션).
 - 링크: http://spsm.snu.ac.kr/namun/papers/abm.pdf
 
-### C6. 2014 — 담배상품의 특수성을 감안한 소비모형 검토
+### C11. 2014 — 담배상품의 특수성을 감안한 소비모형 검토
 - 영문제목: Consumption Model for Tobacco Considering Product Characteristics
 - 발표자: **조남운**
 - 학회: 2014년 재정패널 학술대회.
 - 링크: https://www.dropbox.com/s/5i99u86w7dkxgsb/tobacco_2014_KIPF_draft.pdf?dl=0
 
-### C7. 2014 — 느슨한 웹 기반 행동실험에서의 금전적 보상과 비금전적 보상에 관하여
+### C12. 2014 — 느슨한 웹 기반 행동실험에서의 금전적 보상과 비금전적 보상에 관하여
 - 영문제목: On Monetary and Credit Rewards in the Web-based Class Experiment
 - 발표자: **조남운**
 - 학회: 2014년 계량경제학회 하계학술대회.
 - 링크: https://www.dropbox.com/s/utbilo9ib0cwgiq/inv_2014s.pdf?dl=0
 
-### C8. 2014 — A Media-based Explanation of the False Consensus Effect: Evidence from a Presidential Election Prediction Market
+### C13. 2014 — A Media-based Explanation of the False Consensus Effect: Evidence from a Presidential Election Prediction Market
 - 국문제목: 허구적 일치성 효과에 대한 미디어 기반 해석: 대선 예측시장으로부터의 근거
 - 발표자: **조남운** (with Kyu S. Hahn, T.K. Ahn, Won-Ho Park, Hyeri Shin)
 - 학회: Midwest Political Science Association (MPSA) 2014.
 - 링크: https://www.dropbox.com/s/gshcjhu31guh5mv/mpsa_false_consensus_media_effect.pdf?dl=0
 
-### C9. 2014 — Partisan Trading in a Presidential Election Prediction Market Experiment: The Case of 2012 Korean Presidential Election
+### C14. 2014 — Partisan Trading in a Presidential Election Prediction Market Experiment: The Case of 2012 Korean Presidential Election
 - 국문제목: 대선 예측시장에서 나타난 당파적 거래: 2012년 한국 대통령 선거 사례
 - 발표자: **조남운** (with Won-ho Park, T.K. Ahn, Kyu S. Hahn)
 - 학회: MPSA 2014.
 - 링크: https://www.dropbox.com/s/qaq2p08mq5sn4tx/mpsa_partisan_trading_spsm_ver3.0.docx?dl=0
 
-### C10. 2013 — 담배가격 인상의 소득귀착효과 연구
+### C15. 2013 — 담배가격 인상의 소득귀착효과 연구
 - 영문제목: The Incidence of Tobacco Taxation
 - 발표자: **조남운**, 강영준, 고제이
 - 학회: 2013 재정학회 추계 학술대회.
 - 링크: https://www.dropbox.com/s/g37bsl1g2smuhb3/%5B%EB%8B%B4%EB%B0%B0%EA%B3%B5%EB%8F%99%EC%97%B0%EA%B5%AC%20%ED%95%99%ED%9A%8C%EB%B0%9C%ED%91%9C%EC%9B%90%EA%B3%A0%20%EC%B5%9C%EC%A2%85%EC%88%98%EC%A0%95%EB%B3%B8%5Dcho_go_kang%282013_10_10%29.pdf?dl=0
 
-### C11. 2011 — 최적 고속도로 요금 검토: 천안-논산과 대구-부산 구간을 중심으로
+### C16. 2011 — 최적 고속도로 요금 검토: 천안-논산과 대구-부산 구간을 중심으로
 - 영문제목: The Optimal Expressway Price: Cheonan–Nonsan and Daegu–Busan Expressway
 - 발표자: **조남운**, 이남형, 김균
 - 학회: 2011년 경제학 공동 학술대회.
 - 링크: https://www.dropbox.com/s/u57gbzq66ourzb2/Draft120611_zn.pdf?dl=0
 
-### C12. 2011 — 상호의존적 기대하에서 정보의 역할: 행위자 기반 시뮬레이션
+### C17. 2011 — 상호의존적 기대하에서 정보의 역할: 행위자 기반 시뮬레이션
 - 영문제목: The Role of Information under Interdependent Expectation: Agent-based Simulation
 - 발표자: **조남운**
 - 학회: 제6회 복잡계 컨퍼런스.
 - 링크: https://www.dropbox.com/s/a9a4asadjeo36x7/NamunCho_COREN2011_draft%2820111114%29.pdf?dl=0
 
-### C13. 2010 — 상호의존적 기대하에서 정보의 역할: 실험적 접근
+### C18. 2010 — 상호의존적 기대하에서 정보의 역할: 실험적 접근
 - 영문제목: The Role of Information under Interdependent Expectation: Experimental Evidence
 - 발표자: **조남운**
 - 학회: 제5회 복잡계 컨퍼런스.
 - 링크: https://www.dropbox.com/s/jrceax37h2sxz4j/coren_draft_short.pdf?dl=0
 
-### C14. 2010 — What makes the open source software development sustainable?: Agent based model on two conjectures
+### C19. 2010 — What makes the open source software development sustainable?: Agent based model on two conjectures
 - 국문제목: 무엇이 오픈 소스 소프트웨어 개발을 지속가능케 하는가? 두 가지 맥락에 대한 행위자기반모형
 - 발표자: **Namun Cho**, Namhyung Lee
 - 학회: The 4th FLOSS International Workshop on Free/Libre/Open Source Software.
 - 링크: https://www.dropbox.com/s/qejr4lf2klroa7d/draft%2811.04.19%29.pdf?dl=0
 
-## 9. 제주연구원 발간 보고서 (Jeju Institute Publications, PM / 연구책임자)
+## 9. 제주연구원 발간 보고서 (Jeju Institute Publications)
 
-> 출처: https://www.jri.re.kr (검색어: 조남운). 조남운이 단독 또는 첫 번째 연구책임자(PM)로 표기된 항목만 수록.
+> 출처: https://www.jri.re.kr (검색어: 조남운). 9.1·9.2는 조남운이 단독 또는 첫 번째 연구책임자(PM)로 표기된 항목만 수록. 공동책임(두 번째 이하)·공동연구 참여는 9.3에 따로 수록.
+> 저자 순서는 발간본 표지 기준(jri.re.kr 목록 표기와 다르면 표지를 따름).
 
 ### 9.1 연구보고서 (Study Reports)
 
 | 연도 | 보고서 제목 | 보고서 ID | 링크 | 파일 |
 |---|---|---|---|---|
+| 2026 | 제주연구원 역량 혁신을 위한 연구지원 플랫폼 연구 | 4142 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4142) | [PDF](papers/jri-reports/study/2026_JRI_4142_제주연구원역량혁신_연구지원플랫폼.pdf) |
+| 2026 | 제주 지속가능발전 평가체계 개선 연구 | 4045 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4045) | [PDF](papers/jri-reports/study/2026_JRI_4045_제주지속가능발전_평가체계개선.pdf) |
 | 2025 | 생성형 인공지능 시대의 제주 공공서비스 혁신 방향 | 3959 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3959) | [PDF](papers/jri-reports/study/2025_JRI_3959_생성형AI시대_제주공공서비스혁신.pdf) |
 | 2025 | 2026년 전국체전 및 전국장애인체전 개최로 인한 경제적 파급효과 분석 | 3960 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3960) | [PDF](papers/jri-reports/study/2025_JRI_3960_2026전국체전_경제파급효과.pdf) |
 | 2024 | 제주특별자치도 우주산업 육성 정책에 따른 경제적 효과 분석 | 3803 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3803) | [PDF](papers/jri-reports/study/2024_JRI_3803_제주우주산업육성정책_경제적효과.pdf) |
@@ -245,10 +280,23 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 
 | 연도 | 호 | 제목 | 보고서 ID | 링크 | 파일 |
 |---|---|---|---|---|---|
+| 2026 | 제428호 | 2028 G20 정상회의, 왜 제주여야 하는가 (공저: 고봉현) | 4155 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4155) | [PDF](papers/jri-reports/brief/2026_JRI_4155_428호_2028G20정상회의_제주.pdf) |
+| 2026 | 제429호 | 2025년 제주시 축제사업의 경제적 파급효과와 시사점 (공저: 이중화. 발간본 표지 기준 조남운 제1저자) | 4146 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4146) | [PDF](papers/jri-reports/brief/2026_JRI_4146_429호_2025제주시축제사업_경제적파급효과.pdf) |
+| 2026 | 제422호 | 글로벌 AI 허브, 제주가 준비된 이유 | 4062 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4062) | [PDF](papers/jri-reports/brief/2026_JRI_4062_422호_글로벌AI허브_제주.pdf) |
 | 2024 | 제402호 | 고향사랑기부제 대안 성과지표에 기반한 지역 간 비교결과 | 3653 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3653) | [PDF](papers/jri-reports/brief/2024_JRI_3653_402호_고향사랑기부제_지역간비교.pdf) |
 | 2024 | 제399호 | 제주 증거 기반 정책의 방향성 모색 | 3642 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3642) | [PDF](papers/jri-reports/brief/2024_JRI_3642_399호_제주증거기반정책_방향성모색.pdf) |
 | 2022 | 제363호 | 제주 민간과학로켓 시험발사의 의의와 뉴 스페이스 시대의 당면 과제 | 3188 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3188) | [PDF](papers/jri-reports/brief/2022_JRI_3188_363호_제주민간과학로켓_뉴스페이스.pdf) |
 | 2021 | 제356호 | 제주 디지털 뉴딜의 1차연도 진행 현황과 향후의 추진 방향 | 3138 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3138) | [PDF](papers/jri-reports/brief/2021_JRI_3138_356호_제주디지털뉴딜_1차연도진행현황.pdf) |
+
+### 9.3 공동연구 참여 (Collaborative Studies)
+
+| 연도 | 유형 | 제목 | 연구진 (조남운 위치) | 보고서 ID | 링크 | 파일 |
+|---|---|---|---|---|---|---|
+| 2026 | 연구보고서 (정책연구) | 서귀포시 축제사업의 경제적 효과 분석 및 성과진단 연구 | 이중화·**조남운** (공동책임) | 4037 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4037) | [PDF](papers/jri-reports/study/2026_JRI_4037_서귀포시축제사업_경제적효과_성과진단.pdf) |
+| 2026 | 정책이슈브리프 제420호 | 제21회 제주포럼의 성과와 시사점 | 이중화·**조남운** | 4064 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4064) | [PDF](papers/jri-reports/brief/2026_JRI_4064_420호_제21회제주포럼_성과와시사점.pdf) |
+| 2026 | 연구보고서 (전략연구) | 제주 관광시장 구조 진단 및 정책 방향 재설계 | 고태호 외 7인 (8인 중 6번째) | 4052 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4052) | [PDF](papers/jri-reports/study/2026_JRI_4052_제주관광시장구조진단_정책방향재설계.pdf) |
+| 2025 | 연구보고서 (미래기획연구) | 제주 제조업 확대전략 연구 | 고봉현 외 6인 (7인 중 3번째) | 4007 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4007) | [PDF](papers/jri-reports/study/2025_JRI_4007_제주제조업확대전략.pdf) |
+| 2025 | 연구보고서 (기본연구) | 제주 우주산업 필요 인력양성과 지원방안 연구 | 이순국·**조남운**·김신명·홍광표 | 3981 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3981) | [PDF](papers/jri-reports/study/2025_JRI_3981_제주우주산업_인력양성_지원방안.pdf) |
 
 ## 10. 연구용역 (Research Projects)
 
@@ -265,6 +313,35 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 - 2018. 행동경제학 실험을 통한 서울시 환경 및 에너지 정책 제도 개선 또는 도출 연구. 서울연구원. 14.3백만원. 연구책임자(PM).
 - 2017. 고소제도의 운영현황과 개선방안에 관한 연구. 한국형사정책연구원. 6백만원. 공동연구원. [링크](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07577597)
 
-## 11. 기술 & 도구 (Skills & Tools)
+## 11. 정책자문·위원회 및 대외 발표 (Policy Advisory, Committees & Invited Talks)
+
+> 대표 항목만 수록(연도별 1–3건). 공식 자료(위촉·참석요청 공문, 행사 프로그램·자료집)로 확인되는 항목을 우선했다. 심의 대상 용역명 등 비공개 세부는 적지 않는다.
+
+### 11.1 정책자문·위원회 (Advisory & Committees)
+
+| 연도 | 활동 (국문) | English | 역할 |
+|---|---|---|---|
+| 2026 | 제주특별자치도 소프트웨어사업 과업심의위원회 (제1–7차) | Software Project Task Review Committee, Jeju Special Self-Governing Province (Sessions 1–7) | 심의위원 / Committee Member |
+| 2026 | 제주특별자치도 제주지역 토큰증권 사업화 전략 워킹그룹 | Working Group on Security Token Business Strategy for Jeju, Jeju Special Self-Governing Province | 위원 / Member |
+
+### 11.2 대외 발표·토론 (Invited Talks & Panels)
+
+| 일자 | 행사 (국문) | English | 역할 |
+|---|---|---|---|
+| 2026.11.19 | 2026년 지역경제세미나 「AI 전환기, 제주경제에 미치는 영향과 향후 과제」 (한국은행 제주본부·제주상공회의소·제주연구원) | 2026 Regional Economy Seminar "AI Transition and the Jeju Economy" (Bank of Korea Jeju Branch, Jeju Chamber of Commerce and Industry, The Jeju Institute) | 주제발표 / Presenter |
+| 2026.11.06 | 제주 미래지속발전 정책세미나 (제주특별자치도의회 미래제주환경도시발전연구회·제주세계미래발전포럼) | Policy Seminar on Jeju's Sustainable Future Development (Jeju Provincial Council research group, Jeju World Future Development Forum) | 토론 / Discussant |
+| 2025.09.25 | 서울신문 제주 청년포럼 「우주산업 발전과 청년유입효과」 | Seoul Shinmun Jeju Youth Forum, "Space Industry Development and Youth Inflow" | 발표 / Presenter |
+| 2025.04.24 | 과실연 AI 미래포럼 「지역속으로-제주」 | AI Future Forum "Into the Regions: Jeju" | 토론 / Discussant |
+| 2024.09.05 | 고향사랑의 날 기념 지역경제활성화포럼 (한국지방행정연구원·행정안전부) — 「고향사랑기부제의 성과 지표 연구」 | Regional Economy Revitalization Forum for Hometown Love Day (KRILA, Ministry of the Interior and Safety), "Performance Indicators for the Hometown Love Donation System" | 발표 / Presenter |
+| 2023.10.05 | 제주특별자치도 고향사랑기부제 활성화 방안 정책토론회 | Policy Debate on Activating the Hometown Love Donation System, Jeju Special Self-Governing Province | 발표·토론 / Presenter & Discussant |
+| 2022.09.15 | 제17회 제주포럼 세션 「미래산업의 관점에서 본 제주 우주산업」 | 17th Jeju Forum session "Jeju's Space Industry from the Perspective of Future Industries" | 모두발언·토론 / Opening Remarks & Discussant |
+
+## 12. 학술 봉사 (Academic Service)
+
+| 연도 | 내용 (국문) | English |
+|---|---|---|
+| 2024–2025 | 「사회경제평론」(한국사회경제학회) 투고논문 심사 | Reviewer, *Review of Social and Economic Studies* (Korean Social and Economic Studies Association) |
+
+## 13. 기술 & 도구 (Skills & Tools)
 
 Python, R, PyTorch, oTree, NetLogo. GitHub: https://github.com/z0nam
