@@ -45,3 +45,7 @@ certification_files/
 
 # Misc
 *.gz
+
+# Python venv (make 가 만든다)
+.venv/
+__pycache__/

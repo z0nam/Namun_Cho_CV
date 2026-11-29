@@ -1,0 +1,19 @@
+# cv.yaml 과 생성물(src/*.tex, index.html)이 어긋나지 않았는지 검사한다.
+# PDF(XeLaTeX)는 CI에서 빌드하지 않는다 — 로컬 `make` 로 빌드해 커밋한다.
+name: check generated files
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # index.html 의 '최종 갱신' 날짜를 cv.yaml 커밋일로 계산
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python tools/build.py --check
