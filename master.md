@@ -253,7 +253,7 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 
 ## 9. 제주연구원 발간 보고서 (Jeju Institute Publications)
 
-> 출처: https://www.jri.re.kr (검색어: 조남운). 9.1·9.2는 조남운이 단독 또는 첫 번째 연구책임자(PM)로 표기된 항목만 수록. 공동책임(두 번째 이하)·공동연구 참여는 9.3에 따로 수록.
+> 출처: https://www.jri.re.kr (검색어: 조남운). 9.1·9.2는 조남운이 단독 또는 첫 번째 연구책임자(PM)로 표기된 항목만 수록. 공동책임(두 번째 이하)·공동연구 참여는 9.3에 따로 수록. 공동연구원은 jri.re.kr 목록의 연구책임 칸에 안 나오는 경우가 있어 발간본 연구진 면으로 확인함(2021–2022 연구보고서 전수 대조, 2026-11-29).
 > 저자 순서는 발간본 표지 기준(jri.re.kr 목록 표기와 다르면 표지를 따름).
 
 ### 9.1 연구보고서 (Study Reports)
@@ -286,7 +286,7 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 | 2024 | 제402호 | 고향사랑기부제 대안 성과지표에 기반한 지역 간 비교결과 | 3653 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3653) | [PDF](papers/jri-reports/brief/2024_JRI_3653_402호_고향사랑기부제_지역간비교.pdf) |
 | 2024 | 제399호 | 제주 증거 기반 정책의 방향성 모색 | 3642 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3642) | [PDF](papers/jri-reports/brief/2024_JRI_3642_399호_제주증거기반정책_방향성모색.pdf) |
 | 2022 | 제363호 | 제주 민간과학로켓 시험발사의 의의와 뉴 스페이스 시대의 당면 과제 | 3188 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3188) | [PDF](papers/jri-reports/brief/2022_JRI_3188_363호_제주민간과학로켓_뉴스페이스.pdf) |
-| 2021 | 제356호 | 제주 디지털 뉴딜의 1차연도 진행 현황과 향후의 추진 방향 | 3138 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3138) | [PDF](papers/jri-reports/brief/2021_JRI_3138_356호_제주디지털뉴딜_1차연도진행현황.pdf) |
+| 2021 | 제356호 | 제주 디지털 뉴딜의 1차연도 진행 현황과 향후의 추진 방향 (공저: 강영준) | 3138 | [링크](https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3138) | [PDF](papers/jri-reports/brief/2021_JRI_3138_356호_제주디지털뉴딜_1차연도진행현황.pdf) |
 
 ### 9.3 공동연구 참여 (Collaborative Studies)
 
@@ -297,6 +297,8 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 | 2026 | 연구보고서 (전략연구) | 제주 관광시장 구조 진단 및 정책 방향 재설계 | 고태호 외 7인 (8인 중 6번째) | 4052 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4052) | [PDF](papers/jri-reports/study/2026_JRI_4052_제주관광시장구조진단_정책방향재설계.pdf) |
 | 2025 | 연구보고서 (미래기획연구) | 제주 제조업 확대전략 연구 | 고봉현 외 6인 (7인 중 3번째) | 4007 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4007) | [PDF](papers/jri-reports/study/2025_JRI_4007_제주제조업확대전략.pdf) |
 | 2025 | 연구보고서 (기본연구) | 제주 우주산업 필요 인력양성과 지원방안 연구 | 이순국·**조남운**·김신명·홍광표 | 3981 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3981) | [PDF](papers/jri-reports/study/2025_JRI_3981_제주우주산업_인력양성_지원방안.pdf) |
+| 2022 | 연구보고서 (미래기획연구 2022-04) | 빅데이터 기반 제주특별자치도 폐기물 자원 全단계 관리방안 연구 | 김현철 외 5인 (6인 중 3번째, 공동연구) | 3402 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3402) | [PDF](papers/jri-reports/study/2022_JRI_3402_빅데이터기반_제주폐기물자원_전단계관리방안.pdf) |
+| 2022 | 연구보고서 (현안연구 2022-17) | 스마트그리드 추진현황과 향후 과제 | 강영준 외 5인 (6인 중 5번째, 공동연구) | 3368 | [링크](https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3368) | [PDF](papers/jri-reports/study/2022_JRI_3368_스마트그리드추진현황과_향후과제.pdf) |
 
 ## 10. 연구용역 (Research Projects)
 
