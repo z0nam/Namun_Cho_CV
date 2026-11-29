@@ -270,20 +270,24 @@ sections:
         lang: "Korean"
         venue:
           ko: "2026년 경제학 공동학술대회 (한국사회경제학회 세션)"
-          en: "2026 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session)"
+          en: "2026 Korea's Allied Economic Associations Annual Meeting (Korean Association for Political Economy (KAPE) session)"
         note: {ko: "박수경과 함께 씀", en: "with Sookyung Park"}
+        pdf: "papers/conference/2026_KAPE_Cho_Park_JejuTourForecast.pdf"
       - year: "2025"
         title: {ko: "제주의 우주산업 현황과 발전방향", en: "The Current Status and Development Direction of the Jeju Space Industry"}
         lang: "Korean"
         venue: {ko: "제10회 초소형위성워크샵", en: "10th NanoSat Workshop"}
+        pdf: "papers/conference/2025_NanoSat_Workshop_Cho_JejuSpaceIndustry.pdf"
       - year: "2024"
         title: "Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited"
         lang: "English"
         venue: "East Asia Game Theory Conference (EAGT 2024)"
         note: {ko: "장태석과 함께 씀", en: "with Tae-Seok Jang"}
+        pdf: "papers/conference/2024_EAGT_Cho_Jang_EvoDyn.pdf"
       - year: "2024"
         title: "Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited"
-        venue: {ko: "한국사회경제학회 2024년 봄 학술대회", en: "Korean Social and Economic Studies Association 2024 Spring Conference"}
+        venue: {ko: "한국사회경제학회 2024년 봄 학술대회", en: "Korean Association for Political Economy (KAPE) 2024 Spring Conference"}
+        pdf: "papers/conference/2024_KAPE_Cho_Jang_EvoDyn.pdf"
       - year: "2023"
         title:
           ko: "지역화폐의 인센티브 지급방식에 따른 가치평가에 메시지가 미치는 영향"
@@ -291,7 +295,7 @@ sections:
         lang: "Korean"
         venue:
           ko: "2023년 경제학 공동학술대회 (한국사회경제학회 세션)"
-          en: "2023 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session)"
+          en: "2023 Korea's Allied Economic Associations Annual Meeting (Korean Association for Political Economy (KAPE) session)"
         note: {ko: "김건호와 함께 씀", en: "co-presented"}
       - year: "2023"
         title:
@@ -300,14 +304,14 @@ sections:
         lang: "Korean"
         venue:
           ko: "2023년 경제학 공동학술대회 (한국사회경제학회 세션)"
-          en: "2023 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session)"
+          en: "2023 Korea's Allied Economic Associations Annual Meeting (Korean Association for Political Economy (KAPE) session)"
         note: {ko: "박수경과 함께 씀", en: "with Sookyung Park"}
       - year: "2020"
         title:
           ko: "신뢰게임으로 측정한 협동형 대안교육의 사회경제적 가치"
           en: "Socio-economic Value of Cooperative Alternative Education Measured by the Trust Game"
         lang: "Korean"
-        venue: {ko: "한국사회경제학회 2020년 가을 학술대회", en: "Korean Social and Economic Studies Association 2020 Fall Conference"}
+        venue: {ko: "한국사회경제학회 2020년 가을 학술대회", en: "Korean Association for Political Economy (KAPE) 2020 Fall Conference"}
         link: "https://www.dropbox.com/s/frw2wreosoyt7zd/coopedu_ksesa.pdf?dl=0"
       - year: "2018"
         title: "Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game"
@@ -335,9 +339,6 @@ sections:
           en: "On Monetary and Credit Rewards in the Web-based Class Experiment"
         lang: "Korean"
         venue: {ko: "2014년 계량경제학회 하계학술대회", en: "2014 Korean Econometric Society Summer Conference"}
-        link:
-          ko: "https://www.dropbox.com/s/utbilo9ib0cwgiq/inv_2014s.pdf?dl=0"
-          en: "https://www.dropbox.com/s/kaiys8aoqhgvn6f/inv_2014s.pdf?dl=0"
       - year: "2014"
         title: "A Media-based Explanation of the False Consensus Effect: Evidence from a Presidential Election Prediction Market"
         title_tr: "허구적 일치성 효과에 대한 미디어 기반 해석: 대선 예측시장으로부터의 근거"
@@ -372,18 +373,12 @@ sections:
           en: "The Role of Information under Interdependent Expectation: Agent-based Simulation"
         lang: "Korean"
         venue: {ko: "제6회 복잡계 컨퍼런스", en: "The 6th Complexity Conference"}
-        link:
-          ko: "https://www.dropbox.com/s/a9a4asadjeo36x7/NamunCho_COREN2011_draft%2820111114%29.pdf?dl=0"
-          en: "https://www.dropbox.com/s/pjvx6e0ks2oy61s/NamunCho_COREN2011_draft%2820111114%29.pdf?dl=0"
       - year: "2010"
         title:
           ko: "상호의존적 기대하에서 정보의 역할: 실험적 접근"
           en: "The Role of Information under Interdependent Expectation: Experimental Evidence"
         lang: "Korean"
         venue: {ko: "제5회 복잡계 컨퍼런스", en: "The 5th Complexity Conference"}
-        link:
-          ko: "https://www.dropbox.com/s/jrceax37h2sxz4j/coren_draft_short.pdf?dl=0"
-          en: "https://www.dropbox.com/s/g4w43jmwc5xi22p/coren_draft_short.pdf?dl=0"
       - year: "2010"
         title: "What makes the open source software development sustainable?: Agent based model on two conjectures"
         title_tr: "무엇이 오픈 소스 소프트웨어 개발을 지속가능케 하는가? 두 가지 맥락에 대한 행위자기반모형"
@@ -541,6 +536,7 @@ sections:
           ko: "행동경제학 관점에서 본 포스트 코로나 시대의 서울시의회의 역할과 과제"
           en: "The Role and Tasks of the Seoul Metropolitan Council in the Post-COVID Era from a Behavioral Economics Perspective"
         venue: {ko: "서울시의회, 29백만원, 연구책임자(PM)", en: "Seoul Metropolitan Council, KRW 29M, PI"}
+        link: "https://opengov.seoul.go.kr/research/22430087"
       - year: "2020"
         title:
           ko: "행동강화물품이 금연동기 강화 및 금연유지에 미치는 효과 분석"
@@ -569,12 +565,18 @@ sections:
         title:
           ko: "행동경제학 실험을 통한 서울시 대시민 경제 및 복지 정책 제도 개선 또는 도출 연구"
           en: "Improving Seoul's Citizen-facing Economic and Welfare Policies through Behavioral Economics Experiments"
-        venue: {ko: "서울연구원, 연구비 14.3백만원, 연구책임자(PM)", en: "Seoul Institute, KRW 14.3M, PI"}
+        venue:
+          ko: "서울연구원, 연구비 14.3백만원, 연구책임자(PM), 서울연구원 「행동경제학의 정책 활용방안」 수록"
+          en: "Seoul Institute, KRW 14.3M, PI, included in the Seoul Institute report “Policy Applications of Behavioral Economics”"
+        link: "https://opengov.seoul.go.kr/research/18947419"
       - year: "2018"
         title:
           ko: "행동경제학 실험을 통한 서울시 환경 및 에너지 정책 제도 개선 또는 도출 연구"
           en: "Improving Seoul's Environmental and Energy Policies through Behavioral Economics Experiments"
-        venue: {ko: "서울연구원, 연구비 14.3백만원, 연구책임자(PM)", en: "Seoul Institute, KRW 14.3M, PI"}
+        venue:
+          ko: "서울연구원, 연구비 14.3백만원, 연구책임자(PM), 서울연구원 「행동경제학의 정책 활용방안」 수록"
+          en: "Seoul Institute, KRW 14.3M, PI, included in the Seoul Institute report “Policy Applications of Behavioral Economics”"
+        link: "https://opengov.seoul.go.kr/research/18947419"
       - year: "2017"
         title: {ko: "고소제도의 운영현황과 개선방안에 관한 연구", en: "A Study on the Operating Status and Improvement of the Complaint System"}
         venue: {ko: "한국형사정책연구원, 연구비 6백만원, 공동연구원", en: "Korean Institute of Criminology, KRW 6M, Co-investigator"}
@@ -594,6 +596,18 @@ sections:
         text: {ko: "제주특별자치도 소프트웨어사업 과업심의위원회 심의위원 (제1–7차)", en: "Member, Software Project Task Review Committee, Jeju Special Self-Governing Province (Sessions 1–7)"}
       - year: "2026"
         text: {ko: "제주특별자치도 제주지역 토큰증권 사업화 전략 워킹그룹 위원", en: "Member, Working Group on Security Token Business Strategy for Jeju, Jeju Special Self-Governing Province"}
+      - year: "2024"
+        text: {ko: "제주특별자치도 디지털 혁신전환 로드맵 수립 전문가 워킹그룹 위원", en: "Member, Expert Working Group on the Digital Innovation and Transformation Roadmap, Jeju Special Self-Governing Province"}
+      - year: "2023"
+        text: {ko: "제주특별자치도 제주 데이터센터 구축 실무 워킹그룹 위원", en: "Member, Working Group on Data Center Development in Jeju, Jeju Special Self-Governing Province"}
+      - year: "2023"
+        text: {ko: "제주테크노파크 제주 빅데이터 협의회 위원", en: "Member, Jeju Big Data Council, Jeju Technopark"}
+      - year: "2022"
+        text:
+          ko: "제주테크노파크 “제주지역 과학기술 기반 치안문제해결 거버넌스 구축” 연구회 자문위원"
+          en: "Advisory Member, Research Group on Science-and-Technology-based Governance for Public Safety in Jeju, Jeju Technopark"
+      - year: "2022–2024"
+        text: {ko: "공공기관 제안서·사업 평가위원 (다수)", en: "Evaluation Committee Member for Public-Sector Proposals and Projects (multiple)"}
 
   - id: talks
     level: 2
@@ -623,14 +637,38 @@ sections:
 
   - id: review
     level: 2
-    title: {ko: "논문 심사", en: "Peer Review"}
+    title: {ko: "학술 봉사", en: "Academic Service"}
     format: text
     items:
-      - year: "2024–2025"
-        text: {ko: "*사회경제평론* (한국사회경제학회) 투고논문 심사", en: "Reviewer, *Review of Social and Economic Studies* (Korean Social and Economic Studies Association)"}
+      - year: "2026"
+        text: {ko: "한국사회경제학회 운영위원장 (2026.6–현재)", en: "Chair, Operating Committee, Korean Association for Political Economy (KAPE), 2026–present"}
 
   - id: skills
     level: 1
     title: {ko: "기술 & 도구", en: "Skills & Tools"}
     format: skills
-    items: ["Python", "R", "PyTorch", "oTree", "NetLogo"]
+    items:
+      - label: {ko: "연구 방법", en: "Research Methods"}
+        text: "Econometric policy evaluation · Regional input-output impact analysis · Time-series & ML forecasting · LLM agents & retrieval-augmented systems · Online/lab experiments (oTree) · Agent-based modeling (NetLogo)"
+      - label: {ko: "AI 시스템·오픈소스 소프트웨어", en: "AI Systems & Open-Source Software"}
+        tools:
+          - name: "korea-rio-mcp"
+            link: "https://github.com/z0nam/korea-rio-mcp"
+            desc:
+              ko: "한국은행 지역산업연관표 기반 지역경제 파급효과(생산·부가가치·취업 유발) 분석 MCP 서버 (2026년 제주연구원 과제 7건 활용)"
+              en: "MCP server for regional economic-impact analysis (production, value-added, and employment effects) built on Bank of Korea regional input-output tables; used in 7 Jeju Institute projects in 2026"
+          - name: "hwp-agent"
+            link: "https://github.com/z0nam/hwp-agent"
+            desc:
+              ko: "한글(HWP/HWPX) 문서를 DOCX 변환 없이 원본 형식 그대로 AI로 변환·편집하는 도구"
+              en: "Tool for AI-driven conversion and editing of Korean HWP/HWPX documents in their native format, without a lossy DOCX round-trip"
+          - name: "JAIX (jaix-kit)"
+            link: "https://github.com/jeju-inst/jaix-kit"
+            desc:
+              ko: "제주연구원 원내 AI 도구 배포 허브 (버전 고정 플러그인 목록·설치 도구)"
+              en: "Distribution hub for the Jeju Institute's in-house AI tools (version-locked plugin marketplace and installer)"
+          - name: "rec2md"
+            link: "https://github.com/z0nam/rec2md"
+            desc:
+              ko: "녹음 파일을 화자 구분 녹취록·요약·양식 회의록으로 바꾸는 CLI·에이전트 스킬 (로컬 음성인식 우선)"
+              en: "CLI and agent skill that turns recordings into speaker-labeled transcripts, summaries, and formatted meeting minutes (local speech recognition first)"

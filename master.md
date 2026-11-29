@@ -148,6 +148,7 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 - 발표자: **조남운**, 박수경 (Sookyung Park) (공동발표)
 - 학회: 2026 경제학 공동학술대회, 한국사회경제학회 제1분과 (2026.02.05)
 - 근거: 공식 프로그램 p.37
+- 파일: [papers/conference/2026_KAPE_Cho_Park_JejuTourForecast.pdf](papers/conference/2026_KAPE_Cho_Park_JejuTourForecast.pdf) (학회 제출 원고, 슬라이드 없음)
 
 ### C2. 2025 — 제주의 우주산업 현황과 발전방향
 - 영문제목: The Current Status and Development Direction of the Jeju Space Industry
@@ -159,10 +160,12 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 - 발표자: **Namun Cho**, Tae-Seok Jang
 - 학회: East Asia Game Theory Conference (EAGT 2024), 2024.08.27
 - 비고: J1 논문의 학회 발표본
+- 파일: [papers/conference/2024_EAGT_Cho_Jang_EvoDyn.pdf](papers/conference/2024_EAGT_Cho_Jang_EvoDyn.pdf) (발표 슬라이드)
 
 ### C4. 2024 — Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited (한국사회경제학회)
 - 발표자: **조남운**
 - 학회: 한국사회경제학회 2024년 봄 학술대회 (2024.05.17)
+- 파일: [papers/conference/2024_KAPE_Cho_Jang_EvoDyn.pdf](papers/conference/2024_KAPE_Cho_Jang_EvoDyn.pdf) (발표 슬라이드)
 
 ### C5. 2023 — 지역화폐의 인센티브 지급방식에 따른 가치평가에 메시지가 미치는 영향
 - 영문제목: The Effect of Messages on the Valuation of Local Currency by Incentive Payment Method (영역)
@@ -207,7 +210,7 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 - 영문제목: On Monetary and Credit Rewards in the Web-based Class Experiment
 - 발표자: **조남운**
 - 학회: 2014년 계량경제학회 하계학술대회.
-- 링크: https://www.dropbox.com/s/utbilo9ib0cwgiq/inv_2014s.pdf?dl=0
+- 링크: 없음 (국·영문판 Dropbox 링크 모두 만료 확인, 2026-11-29 #8)
 
 ### C13. 2014 — A Media-based Explanation of the False Consensus Effect: Evidence from a Presidential Election Prediction Market
 - 국문제목: 허구적 일치성 효과에 대한 미디어 기반 해석: 대선 예측시장으로부터의 근거
@@ -237,13 +240,13 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 - 영문제목: The Role of Information under Interdependent Expectation: Agent-based Simulation
 - 발표자: **조남운**
 - 학회: 제6회 복잡계 컨퍼런스.
-- 링크: https://www.dropbox.com/s/a9a4asadjeo36x7/NamunCho_COREN2011_draft%2820111114%29.pdf?dl=0
+- 링크: 없음 (국·영문판 Dropbox 링크 모두 만료 확인, 2026-11-29 #8)
 
 ### C18. 2010 — 상호의존적 기대하에서 정보의 역할: 실험적 접근
 - 영문제목: The Role of Information under Interdependent Expectation: Experimental Evidence
 - 발표자: **조남운**
 - 학회: 제5회 복잡계 컨퍼런스.
-- 링크: https://www.dropbox.com/s/jrceax37h2sxz4j/coren_draft_short.pdf?dl=0
+- 링크: 없음 (국·영문판 Dropbox 링크 모두 만료 확인, 2026-11-29 #8)
 
 ### C19. 2010 — What makes the open source software development sustainable?: Agent based model on two conjectures
 - 국문제목: 무엇이 오픈 소스 소프트웨어 개발을 지속가능케 하는가? 두 가지 맥락에 대한 행위자기반모형
@@ -304,15 +307,15 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 
 - 2020. 예방접종 전산등록 자료를 활용한 지역별 예방접종 현황 분석 및 예방접종 활성화 방안. 질병관리청. 30백만원. 공동연구자.
 - 2020. 신SW기술 대국민 인식개선을 위한 정책효과 연구. 소프트웨어정책연구소. 30백만원. 공동연구자.
-- 2020. 행동경제학 관점에서 본 포스트 코로나 시대의 서울시의회의 역할과 과제. 서울시의회. 29백만원. 연구책임자(PM).
+- 2020. 행동경제학 관점에서 본 포스트 코로나 시대의 서울시의회의 역할과 과제. 서울시의회. 29백만원. 연구책임자(PM). [링크](https://opengov.seoul.go.kr/research/22430087) (서울 정보소통광장 원문 공개)
 - 2020. 행동강화물품이 금연동기 강화 및 금연유지에 미치는 효과 분석. 보건복지부. 55.7백만원. 연구책임자(PM).
 - 2020. 흡연이 노동력 상실에 미치는 영향과 정책방향 연구. 한국건강증진개발원 국가금연지원센터. 83.5백만원. 연구책임자(PM). [링크](https://www.khealth.or.kr/board/view?pageNum=1&rowCnt=10&no1=508&linkId=999939&menuId=MENU00932&schType=0&schText=&boardStyle=&categoryId=&continent=&country=)
 - 2020. 2020 총선 여론조사를 조사하다. MBC 보도부. 4백만원. 개발책임자(PM). [링크](http://poll-mbc.co.kr)
 - 2019. 30세 이상 중장년층 헌혈 활성화를 위한 연구. 대한적십자사 혈액관리본부. 45.1백만원. 연구책임자(PM).
 - 2019. 부모협동형 대안교육기관의 현황과 제도적 개선방안 연구. 서울시의회 교육위원회. 21.4백만원. 연구책임자(PM). [링크](https://opengov.seoul.go.kr/research/19072877)
 - 2019. 행동경제학 관점에서 본 가부장제 인식 개선 방안. 국회 여성가족위원회. 10백만원. 연구책임자(PM). [링크](https://women.na.go.kr:444/women/reference/reference01.do?mode=view&articleNo=660628&article.offset=0&articleLimit=10)
-- 2018. 행동경제학 실험을 통한 서울시 대시민 경제 및 복지 정책 제도 개선 또는 도출 연구. 서울연구원. 14.3백만원. 연구책임자(PM).
-- 2018. 행동경제학 실험을 통한 서울시 환경 및 에너지 정책 제도 개선 또는 도출 연구. 서울연구원. 14.3백만원. 연구책임자(PM).
+- 2018. 행동경제학 실험을 통한 서울시 대시민 경제 및 복지 정책 제도 개선 또는 도출 연구. 서울연구원. 14.3백만원. 연구책임자(PM). 서울연구원 「행동경제학의 정책 활용방안」(서울연 2018-PR-37) 수록, 외부연구진에 조남운 표기. [링크](https://opengov.seoul.go.kr/research/18947419)
+- 2018. 행동경제학 실험을 통한 서울시 환경 및 에너지 정책 제도 개선 또는 도출 연구. 서울연구원. 14.3백만원. 연구책임자(PM). 서울연구원 「행동경제학의 정책 활용방안」(서울연 2018-PR-37) 수록, 외부연구진에 조남운 표기. [링크](https://opengov.seoul.go.kr/research/18947419)
 - 2017. 고소제도의 운영현황과 개선방안에 관한 연구. 한국형사정책연구원. 6백만원. 공동연구원. [링크](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07577597)
 
 ## 11. 정책자문·위원회 및 대외 발표 (Policy Advisory, Committees & Invited Talks)
@@ -325,6 +328,13 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 |---|---|---|---|
 | 2026 | 제주특별자치도 소프트웨어사업 과업심의위원회 (제1–7차) | Software Project Task Review Committee, Jeju Special Self-Governing Province (Sessions 1–7) | 심의위원 / Committee Member |
 | 2026 | 제주특별자치도 제주지역 토큰증권 사업화 전략 워킹그룹 | Working Group on Security Token Business Strategy for Jeju, Jeju Special Self-Governing Province | 위원 / Member |
+| 2024 | 제주특별자치도 디지털 혁신전환 로드맵 수립 전문가 워킹그룹 | Expert Working Group on the Digital Innovation and Transformation Roadmap, Jeju Special Self-Governing Province | 위원 / Member |
+| 2023 | 제주특별자치도 제주 데이터센터 구축 실무 워킹그룹 | Working Group on Data Center Development in Jeju, Jeju Special Self-Governing Province | 위원 / Member |
+| 2023 | 제주테크노파크 제주 빅데이터 협의회 | Jeju Big Data Council, Jeju Technopark | 위원 / Member |
+| 2022 | 제주테크노파크 「제주지역 과학기술 기반 치안문제해결 거버넌스 구축」 연구회 | Research Group on Science-and-Technology-based Governance for Public Safety in Jeju, Jeju Technopark | 자문위원 / Advisory Member |
+| 2022–2024 | 공공기관 제안서·사업 평가위원 (다수) | Evaluation Committee Member for Public-Sector Proposals and Projects (multiple) | 평가위원 / Evaluator |
+
+> 2022–2024 항목 근거: 이슈 #4 worker-6 조사(H1–H4, I1·I2). 평가 대상 용역명은 적지 않는다.
 
 ### 11.2 대외 발표·토론 (Invited Talks & Panels)
 
@@ -342,8 +352,12 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 
 | 연도 | 내용 (국문) | English |
 |---|---|---|
-| 2024–2025 | 「사회경제평론」(한국사회경제학회) 투고논문 심사 | Reviewer, *Review of Social and Economic Studies* (Korean Social and Economic Studies Association) |
+| 2026.6– | 한국사회경제학회 운영위원장 (2026.6–현재) | Chair, Operating Committee, Korean Association for Political Economy (KAPE), 2026–present |
+
+> 근거: 사회경제평론 81호(2026.10) 부록7 임원명단. 학회 공식 영문명은 The Korean Association for Political Economy (KAPE)(정관 제1조). 논문심사 줄은 이슈 #4 결정으로 뺌.
 
 ## 13. 기술 & 도구 (Skills & Tools)
 
-Python, R, PyTorch, oTree, NetLogo. GitHub: https://github.com/z0nam
+- Research Methods: Econometric policy evaluation · Regional input-output impact analysis · Time-series & ML forecasting · LLM agents & retrieval-augmented systems · Online/lab experiments (oTree) · Agent-based modeling (NetLogo)
+- AI Systems & Open-Source Software: korea-rio-mcp (https://github.com/z0nam/korea-rio-mcp, 2026년 원내 과제 7건 활용 — 근거 ~/dev/STATUS.md), hwp-agent (https://github.com/z0nam/hwp-agent), JAIX (https://github.com/jeju-inst/jaix-kit), rec2md (https://github.com/z0nam/rec2md)
+- GitHub: https://github.com/z0nam

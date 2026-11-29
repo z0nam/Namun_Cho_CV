@@ -59,6 +59,12 @@ ol.entries .role { font: 600 13px var(--sans); color: var(--muted); margin-right
 ul.plain li { padding: 3px 0; }
 ul.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
 ul.tags li { font: 14px var(--sans); background: var(--chip); border-radius: 6px; padding: 3px 10px; }
+dl.skills { margin: 0; }
+dl.skills dt { font: 600 15px var(--sans); margin-top: 10px; }
+dl.skills dd { margin: 4px 0 0; }
+dl.skills ul { margin: 0; padding-left: 1.2em; }
+dl.skills li { margin: 3px 0; }
+p.gh { margin-top: 12px; }
 a.pdf { font: 600 11px var(--sans); border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; margin-left: 4px; vertical-align: 1px; }
 cite { font-style: italic; }
 

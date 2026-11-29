@@ -184,6 +184,11 @@ def education_line(item, lang, b):
     return s
 
 
+def skill_tool(tool, lang, b):
+    """도구 한 줄: 이름(링크): 설명."""
+    return b.link(tool.get("link"), b.text(tool["name"])) + ": " + b.text(loc(tool["desc"], lang))
+
+
 def section_items(sec):
     defaults = sec.get("defaults", {})
     return [{**defaults, **it} if isinstance(it, dict) else it for it in sec.get("items", [])]
@@ -207,8 +212,17 @@ def tex_body(cv, lang):
         elif fmt == "interests":
             out.append("; ".join(b.text(loc(x, lang)) for x in items) + ".\n")
         elif fmt == "skills":
-            out.append(", ".join(b.text(x) for x in items)
-                       + r". \quad GitHub: \url{%s}" % cv["profile"]["url"] + "\n")
+            parts = []
+            for g in items:
+                label = r"\textbf{%s}" % b.text(loc(g["label"], lang))
+                if g.get("text"):
+                    parts.append(f"{label}: {b.text(loc(g['text'], lang))}\\\\[4pt]")
+                for i, tool in enumerate(g.get("tools", [])):
+                    if i == 0:
+                        parts.append(label + r"\\")
+                    parts.append(skill_tool(tool, lang, b) + r"\\")
+            parts.append(r"GitHub: \url{%s}" % cv["profile"]["url"])
+            out.append("\n".join(parts) + "\n")
         elif fmt == "education":
             for it in items:
                 lines.append(f"\\years{{{b.text(loc(it['year'], lang))}}} "
@@ -316,7 +330,15 @@ def html_article(cv, lang):
         elif fmt == "interests":
             out.append('<ul class="tags">' + "".join(f"<li>{b.text(loc(x, lang))}</li>" for x in items) + "</ul>")
         elif fmt == "skills":
-            out.append('<ul class="tags">' + "".join(f"<li>{b.text(x)}</li>" for x in items) + "</ul>")
+            out.append('<dl class="skills">')
+            for g in items:
+                out.append(f"<dt>{b.text(loc(g['label'], lang))}</dt>")
+                if g.get("text"):
+                    out.append(f"<dd>{b.text(loc(g['text'], lang))}</dd>")
+                if g.get("tools"):
+                    out.append("<dd><ul>" + "".join(f"<li>{skill_tool(x, lang, b)}</li>" for x in g["tools"]) + "</ul></dd>")
+            out.append("</dl>")
+            out.append(f'<p class="gh">GitHub: <a href="{html.escape(cv["profile"]["url"])}">{html.escape(cv["profile"]["url"])}</a></p>')
         elif fmt == "education" or fmt in ENTRY_FORMATS:
             out.append(f'<ol class="entries" data-count="{len(items)}">')
             for it in items:
