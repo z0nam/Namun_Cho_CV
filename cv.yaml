@@ -1,0 +1,636 @@
+# Namun Cho CV — 데이터 원본 (Single Source of Truth)
+#
+# 이 파일 하나에서 국문·영문·사진판 tex(→PDF)와 웹 페이지(index.html)를 생성한다.
+#   make        # tex 3종 + index.html 생성 후 PDF 빌드
+#   make web    # tex·html 생성만 (TeX 불필요)
+#
+# 필드 규칙 (자세한 설명은 context.md §2)
+#   - 문자열 값은 국/영 공통이면 그냥 문자열, 다르면 {ko: ..., en: ...}.
+#   - 기간·쪽수의 범위는 en dash "–" (tex에서는 "--"로 바뀜). 따옴표 “ ”는 그대로 쓴다.
+#   - *강조* → PDF \emph / 웹 <em>.
+#   - link : 제목에 거는 링크 (국/영 다르면 {ko, en}). jri: study/4142 처럼 쓰면 제주연구원 목록 링크를 만든다.
+#   - pdf  : 원문 PDF (저장소 상대경로 papers/... 또는 URL). 웹에만 "PDF" 링크로 표시되고 PDF CV에는 나오지 않는다.
+#   - title_tr : 영문 제목 항목의 국문 번역 — 국문판에만 괄호로 붙는다.
+#   - lang     : 원문 언어 표시 — 영문판에만 괄호로 붙는다 ("English", "Korean").
+
+profile:
+  name:
+    ko: "조남운 (趙南雲, Namun Cho)"
+    en: "Namun Cho"
+  short_name:
+    ko: "조남운"
+    en: "Namun Cho"
+  affiliation_lines:
+    ko:
+      - "제주연구원 (지속성장연구실 / AI데이터연구지원센터)"
+      - "The Jeju Institute"
+    en:
+      - "The Jeju Institute"
+      - "Sustainable Growth Division / AI Data Research Support Center"
+  address:
+    ko: {text: "제주특별자치도 제주시 아연로 253", code: "우:63147", after: ""}
+    en: {text: "253, Ayeon-ro, Jeju-si, Jeju-do", code: "63147", after: ", Republic of Korea"}
+  phone: "+82-10-6343-2884"
+  emails: ["namun@ji.re.kr", "namun.cho@gmail.com"]
+  url: "https://github.com/z0nam"
+  site: "https://z0nam.github.io/Namun_Cho_CV/"
+
+sections:
+  - id: position
+    level: 1
+    title: {ko: "현재 직위", en: "Current Position"}
+    format: position
+    last_break: false
+    items:
+      - role: {ko: "부연구위원", en: "Associate Research Fellow"}
+        org:
+          ko: ["제주연구원 (지속성장연구실 / AI데이터연구지원센터)"]
+          en: ["The Jeju Institute", "(Sustainable Growth Division / AI Data Research Support Center)"]
+      - role: {ko: "박사과정", en: "Ph.D. Student"}
+        org:
+          ko: ["제주대학교 공과대학 인공지능학과 (2025.09–현재)"]
+          en: ["Department of Artificial Intelligence,", "College of Engineering, Jeju National University (Sept 2025–present)"]
+
+  - id: interests
+    level: 1
+    title: {ko: "관심분야", en: "Research Interests"}
+    format: interests
+    items:
+      - "Computational Economics"
+      - "Experimental Economics"
+      - "Evolutionary Game Theory"
+      - "Agent-based Model"
+      - "Deep Reinforcement Learning"
+      - "AI Policy"
+
+  - id: education
+    level: 1
+    title: {ko: "학력 및 경력", en: "Education & Career"}
+    format: education
+    last_break: false
+    newpage_after: true
+    items:
+      - year: "2001"
+        role: {ko: "학사", en: "B.A."}
+        org: {ko: "서울대학교 컴퓨터공학과", en: "Department of Computer Engineering, Seoul National University"}
+      - year: "2006"
+        role: {ko: "석사", en: "M.A."}
+        org: {ko: "고려대학교 경제학과", en: "Department of Economics, Korea University"}
+      - year: "2012"
+        role: {ko: "박사", en: "Ph.D."}
+        org: {ko: "고려대학교 경제학과", en: "Department of Economics, Korea University"}
+      - year: "2012"
+        role: {ko: "위촉 연구원", en: "Researcher"}
+        org: {ko: "서울대학교 사회발전연구소 Social Network Computing Center", en: "Social Network Computing Center, ISDPR, SNU"}
+        link: "http://isdpr.org"
+      - year: "2013"
+        role: {ko: "박사후 연구원", en: "Postdoctoral Researcher"}
+        org: {ko: "분배정의와 사회통합 SSK 연구센터", en: "Center for Distributive Justice, SNU"}
+        link: "http://cdj.snu.ac.kr"
+      - year: "2016"
+        role: {ko: "연구원", en: "Researcher"}
+        org: {ko: "한국고등과학원 초학제연구 프로그램 (게임이론)", en: "Transdisciplinary Research Program, Korea Institute for Advanced Study (Game Theory)"}
+        link: "http://kor.kias.re.kr"
+      - year: "2017"
+        role: {ko: "연수연구원", en: "Postdoctoral Researcher"}
+        org: {ko: "서울대학교 경제연구소", en: "Institute of Economic Research, Seoul National University"}
+        link: "http://devsocial.snu.kr/ier"
+      - year: "2018–2021"
+        role: {ko: "수석연구원", en: "Senior Researcher"}
+        org: {ko: "한국행동경제학연구소", en: "Korea Behavioral Economics Research Institute (KBERI)"}
+        link: "http://kberi.wordpress.com"
+      - year: {ko: "2021–현재", en: "2021–present"}
+        role: {ko: "부연구위원", en: "Associate Research Fellow"}
+        org: {ko: "제주연구원", en: "The Jeju Institute"}
+        link: "https://www.jri.re.kr"
+        after: {ko: "(지속성장연구실 / AI데이터연구지원센터)", en: "(Sustainable Growth Division / AI Data Research Support Center)"}
+      - year: {ko: "2025–현재", en: "2025–present"}
+        role: {ko: "박사과정", en: "Ph.D. Student"}
+        org: {ko: "제주대학교 공과대학 인공지능학과", en: "Dept. of Artificial Intelligence, College of Engineering, Jeju National University"}
+
+  - id: publications
+    level: 1
+    title: {ko: "주요 연구실적", en: "Publications"}
+    format: dissertation
+    items:
+      - year: "2012"
+        title: "Three Essays in the Computational and Experimental Economics"
+        lang: "English, Korean"
+        venue: "PhD Dissertation"
+        link: "http://spsm.snu.ac.kr/namun/papers/phDdraft.full.pdf"
+
+  - id: journal
+    level: 2
+    title: {ko: "학술지 논문", en: "Journal articles"}
+    format: journal
+    last_break: false
+    items:
+      - year: "2026"
+        title: "Financial fragility, structural instability, and portfolio investment: Evolutionary dynamics revisited"
+        lang: "English"
+        venue: "International Review of Economics and Finance"
+        detail: "in press"
+        note: {ko: "장태석과 함께 씀 (제1저자)", en: "with Tae-Seok Jang. First Author"}
+        link: "https://doi.org/10.1016/j.iref.2026.106063"
+      - year: "2026"
+        title:
+          ko: "제주 외국인 관광수요의 예측력 비교: SARIMA, SVR, ElasticNet을 중심으로"
+          en: "Comparing the predictive power of SARIMA, SVR, and ElasticNet in forecasting foreign tourist arrivals to Jeju Island"
+        lang: "Korean"
+        venue: {ko: "관광연구저널", en: "International Journal of Tourism and Hospitality Research"}
+        detail: "40(5), 107–124"
+        note: {ko: "박수경과 함께 씀 (제1저자)", en: "with Sookyung Park. First Author"}
+        link: "https://doi.org/10.21298/IJTHR.2026.10.40.5.107"
+      - year: "2025"
+        title:
+          ko: "코로나19와 흡연의 관계에 대한 메시지가 흡연자의 담배 인식에 미치는 영향"
+          en: "The Impact of Messaging on the Relationship Between COVID-19 and Perceptions of Tobacco Smoking"
+        lang: "Korean"
+        venue: {ko: "대한금연학회지 (JKSRNT)", en: "Journal of the Korean Society for Research on Nicotine and Tobacco (JKSRNT)"}
+        detail: "16(3), 89–96"
+        note: {ko: "이성규, 김진영, 문규범과 함께 씀 (제1저자)", en: "with Sungkyu Lee, Jinyoung Kim, Kyubum Moon. First Author"}
+        link: "https://doi.org/10.25055/JKSRNT.2025.16.3.89"
+      - year: "2025"
+        title:
+          ko: "공적보조금이 농가부채 개선에 미치는 영향 분석"
+          en: "An Empirical Analysis of the Effect of Agricultural Subsidies on the Improvement of Farm Household Debt"
+        lang: "Korean"
+        venue: {ko: "한국콘텐츠학회논문지", en: "Journal of the Korea Contents Association"}
+        detail: "25(9), 526–"
+        note: {ko: "주현정과 함께 씀 (교신저자)", en: "with Hyunjeong Joo. Corresponding Author"}
+        link: "https://doi.org/10.5392/JKCA.2025.25.09.526"
+      - year: "2025"
+        title:
+          ko: "제주지역 아동건강체험활동비 지원의 단기효과와 경제효과 분석"
+          en: "An Analysis of the Short-term and Economic Effects of the Children's Health Experience Activity Subsidy in Jeju"
+        lang: "Korean"
+        venue: {ko: "濟州島硏究", en: "Journal of Jeju Studies"}
+        detail: "64, 273–295"
+        note: {ko: "김은정과 함께 씀 (교신저자)", en: "with Eun-jung Kim. Corresponding Author"}
+        link: "https://doi.org/10.47520/jjs.2025.64.273"
+      - year: "2025"
+        title:
+          ko: "고향사랑기부제 기부 의향에 대한 메시지 프레이밍 효과 연구"
+          en: "A Study on Message Framing Effects in Motivating Hometown Love Donations"
+        lang: "Korean"
+        venue: {ko: "재정정책논집", en: "The Journal of Korean Public Policy"}
+        detail: "27(1), 153–172"
+        note: {ko: "주현정과 함께 씀 (제1저자)", en: "with Hyunjeong Joo. First Author"}
+        link: "https://doi.org/10.37103/KAPP.27.1.5"
+      - year: "2024"
+        title:
+          ko: "인공지능과 질서경제학적 숙고: 심층 Q-네트워크를 중심으로"
+          en: "Artificial Intelligence and Ordo-economic Reflections: Focusing on Deep Q-Networks"
+        lang: "Korean"
+        venue: {ko: "질서경제저널", en: "Ordo Economics Journal"}
+        detail: "27(4), 53–68"
+        note: {ko: "장태석과 함께 씀 (제1저자)", en: "with Tae-Seok Jang. First Author"}
+        link: "https://doi.org/10.20436/OEJ.27.4.0053"
+      - year: "2019"
+        title: "Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach"
+        title_tr: "자산시장 변동성과 새 케인지언 거시경제학: 게임이론적 접근"
+        lang: "English"
+        venue: "Computational Economics"
+        detail: "54, 245"
+        note: {ko: "장태석과 함께 씀 (제1저자)", en: "with Tae-Seok Jang. First Author"}
+        link: "https://link.springer.com/article/10.1007/s10614-017-9705-5"
+      - year: "2018"
+        title:
+          ko: "경제 실험의 환경 및 보상이 참여 동기에 미치는 영향"
+          en: "The Effect of Environment and Reward on Participation Motivation in Economic Experiments"
+        lang: "Korean"
+        venue: {ko: "경제교육연구", en: "Journal of Economics Education"}
+        detail: "25(2), 127–156"
+        note: {ko: "신우진과 함께 씀 (제1저자)", en: "with Woojin Shin. First Author"}
+        link: "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002375699"
+      - year: "2016"
+        title:
+          ko: "행위자 기반 시뮬레이션을 통한 공공 연구개발비 지출 제도 비교 연구"
+          en: "Public R&D Expenditure Framework and Dynamics of Technology Enhancement: Based on the Agent-Based Simulation"
+        lang: "Korean"
+        venue: {ko: "산업혁신연구", en: "The Journal of Business and Economics"}
+        detail: "32(2), 227–255"
+        note: {ko: "이남형, 강영준, 최은철, 김아미와 함께 씀 (교신저자)", en: "with Nam-Hyung Lee, Young-Jun Kang, Eun-Cheol Choi, Ah-Mi Kim. Corresponding Author"}
+        link: "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002118543"
+      - year: "2016"
+        title:
+          ko: "선거예측시장에서의 당파적 거래: 2012 대선 주식시장에 대한 보고"
+          en: "Partisan Trading in an Election Prediction Market: A Report on the 2012 Presidential Election Stock Market"
+        lang: "Korean"
+        venue: {ko: "한국정치연구", en: "Journal of Korean Politics"}
+        detail: "25(3), 197–223"
+        note: {ko: "박원호, 한규섭, 안도경과 함께 씀 (제1저자)", en: "with Won-ho Park, Kyu S. Hahn, T.K. Ahn. First Author"}
+        link: "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164687"
+
+  - id: book
+    level: 2
+    title: {ko: "저서 / 단행본 챕터", en: "Book Chapters"}
+    format: book
+    items:
+      - year: "2014"
+        title: "NetMiner"
+        title_tr: "넷마이너"
+        lang: "English"
+        editors: "Alhajj, Reda, Rokne, Jon (Eds.)"
+        book:
+          ko: "Encyclopedia of Social Network Analysis and Mining (사회연결망분석과 데이터마이닝 백과사전)"
+          en: "Encyclopedia of Social Network Analysis and Mining"
+        publisher: "Springer-Verlag, NY, ISBN 978-1-4614-6169-2"
+        note: "with Ghi-Hoon Ghim, Jeonsu Seo"
+        link: "http://www.springer.com/us/book/9781461461692"
+
+  - id: magazine
+    level: 2
+    title: {ko: "잡지 기고", en: "Magazine Articles"}
+    format: magazine
+    items:
+      - year: "2017"
+        title: {ko: "미국은 대선을 어떻게 예측하는가", en: "How to predict US presidential election"}
+        lang: "Korean"
+        venue: "See Futures"
+        detail: {ko: "2017년 봄호", en: "Spring 2017"}
+        link: "http://futures.kaist.ac.kr/center05/periodical/view/tableid/periodical/id/384"
+      - year: "2015"
+        title: {ko: "정치예측시장의 작동원리", en: "On the Mechanics of the Political Prediction Market"}
+        lang: "Korean"
+        venue: {ko: "물리학과 첨단기술", en: "Physics & High Technology"}
+        detail: {ko: "2015년 1/2월호", en: "Jan/Feb 2015"}
+        note: {ko: "안도경과 함께 씀", en: "with T.K. Ahn"}
+        link: "http://webzine.kps.or.kr/?now_url=../contents/data/webzine/webzine/14762088365.pdf"
+
+  - id: conference
+    level: 2
+    title: {ko: "학술대회 발표", en: "Conference Participations"}
+    format: conference
+    items:
+      - year: "2026"
+        title:
+          ko: "대한민국 제주지역 외래관광객 수요예측의 고도화: 시계열, 머신러닝, LLM을 활용한 모형 예측력 비교연구"
+          en: "Advancing Inbound Tourism Demand Forecasting for Jeju, Korea: A Comparison of Time-Series, Machine-Learning, and LLM Models"
+        lang: "Korean"
+        venue:
+          ko: "2026년 경제학 공동학술대회 (한국사회경제학회 세션)"
+          en: "2026 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session)"
+        note: {ko: "박수경과 함께 씀", en: "with Sookyung Park"}
+      - year: "2025"
+        title: {ko: "제주의 우주산업 현황과 발전방향", en: "The Current Status and Development Direction of the Jeju Space Industry"}
+        lang: "Korean"
+        venue: {ko: "제10회 초소형위성워크샵", en: "10th NanoSat Workshop"}
+      - year: "2024"
+        title: "Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited"
+        lang: "English"
+        venue: "East Asia Game Theory Conference (EAGT 2024)"
+        note: {ko: "장태석과 함께 씀", en: "with Tae-Seok Jang"}
+      - year: "2024"
+        title: "Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited"
+        venue: {ko: "한국사회경제학회 2024년 봄 학술대회", en: "Korean Social and Economic Studies Association 2024 Spring Conference"}
+      - year: "2023"
+        title:
+          ko: "지역화폐의 인센티브 지급방식에 따른 가치평가에 메시지가 미치는 영향"
+          en: "The Effect of Messages on the Valuation of Local Currency by Incentive Payment Method"
+        lang: "Korean"
+        venue:
+          ko: "2023년 경제학 공동학술대회 (한국사회경제학회 세션)"
+          en: "2023 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session)"
+        note: {ko: "김건호와 함께 씀", en: "co-presented"}
+      - year: "2023"
+        title:
+          ko: "환율과 거시 펀더멘털과의 관계 변화로 도출한 거시 불확실성 지표"
+          en: "A Macroeconomic Uncertainty Index Derived from Changes in the Relationship between Exchange Rates and Macro Fundamentals"
+        lang: "Korean"
+        venue:
+          ko: "2023년 경제학 공동학술대회 (한국사회경제학회 세션)"
+          en: "2023 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session)"
+        note: {ko: "박수경과 함께 씀", en: "with Sookyung Park"}
+      - year: "2020"
+        title:
+          ko: "신뢰게임으로 측정한 협동형 대안교육의 사회경제적 가치"
+          en: "Socio-economic Value of Cooperative Alternative Education Measured by the Trust Game"
+        lang: "Korean"
+        venue: {ko: "한국사회경제학회 2020년 가을 학술대회", en: "Korean Social and Economic Studies Association 2020 Fall Conference"}
+        link: "https://www.dropbox.com/s/frw2wreosoyt7zd/coopedu_ksesa.pdf?dl=0"
+      - year: "2018"
+        title: "Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game"
+        title_tr: "누적적 보상과 포트폴리오 전략 하에서의 반복게임 동학: 매-비둘기 게임과 공공재게임을 중심으로"
+        venue: "AMES 2018"
+        link: "http://ames.sogang.ac.kr/dwonload/pdf/paper_399.pdf"
+      - year: "2018"
+        title: "Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game"
+        title_tr: "누적적 보상과 포트폴리오 전략 하에서의 반복게임 동학: 매-비둘기 게임과 공공재게임을 중심으로"
+        venue: "SSCW 2018"
+        link: "https://editorialexpress.com/cgi-bin/conference/download.cgi?db_name=SCW2018&paper_id=269"
+      - year: "2016"
+        title: {ko: "경제학에서의 행위자기반모형: 소개와 전망", en: "Agent-based Models in Economics"}
+        lang: "Korean"
+        venue: {ko: "2016년 경제학 공동 학술대회 (한국경제학사학회 세션)", en: "2016 Korea's Allied Economic Associations Annual Meeting"}
+        link: "http://spsm.snu.ac.kr/namun/papers/abm.pdf"
+      - year: "2014"
+        title: {ko: "담배상품의 특수성을 감안한 소비모형 검토", en: "Consumption Model for Tobacco"}
+        lang: "Korean"
+        venue: {ko: "2014년 재정패널 학술대회", en: "2014 Korea Institute of Public Finance Conference"}
+        link: "https://www.dropbox.com/s/5i99u86w7dkxgsb/tobacco_2014_KIPF_draft.pdf?dl=0"
+      - year: "2014"
+        title:
+          ko: "느슨한 웹 기반 행동실험에서의 금전적 보상과 비금전적 보상에 관하여"
+          en: "On Monetary and Credit Rewards in the Web-based Class Experiment"
+        lang: "Korean"
+        venue: {ko: "2014년 계량경제학회 하계학술대회", en: "2014 Korean Econometric Society Summer Conference"}
+        link:
+          ko: "https://www.dropbox.com/s/utbilo9ib0cwgiq/inv_2014s.pdf?dl=0"
+          en: "https://www.dropbox.com/s/kaiys8aoqhgvn6f/inv_2014s.pdf?dl=0"
+      - year: "2014"
+        title: "A Media-based Explanation of the False Consensus Effect: Evidence from a Presidential Election Prediction Market"
+        title_tr: "허구적 일치성 효과에 대한 미디어 기반 해석: 대선 예측시장으로부터의 근거"
+        lang: "English"
+        venue: "Midwest Political Science Association (MPSA) 2014"
+        note: "with Kyu S. Hahn, T.K. Ahn, Won-Ho Park and Hyeri Shin"
+        link: "https://www.dropbox.com/s/gshcjhu31guh5mv/mpsa_false_consensus_media_effect.pdf?dl=0"
+      - year: "2014"
+        title: "Partisan Trading in a Presidential Election Prediction Market Experiment: The Case of 2012 Korean Presidential Election"
+        title_tr: "대선 예측시장에서 나타난 당파적 거래: 2012년 한국 대통령 선거 사례"
+        lang: "English"
+        venue: "MPSA 2014"
+        note: "with Won-ho Park, TK Ahn, and Kyu S. Hahn"
+        link: "https://www.dropbox.com/s/qaq2p08mq5sn4tx/mpsa_partisan_trading_spsm_ver3.0.docx?dl=0"
+      - year: "2013"
+        title: {ko: "담배가격 인상의 소득귀착효과 연구", en: "The Incidence of Tobacco Taxation"}
+        lang: "Korean"
+        venue: {ko: "2013 재정학회 추계 학술대회", en: "2013 Korean Association of Public Finance Fall Conference"}
+        note: {ko: "강영준, 고제이와 함께 씀", en: "with Young-jun Kang and Jay Ko"}
+        link: "https://www.dropbox.com/s/g37bsl1g2smuhb3/%5B%EB%8B%B4%EB%B0%B0%EA%B3%B5%EB%8F%99%EC%97%B0%EA%B5%AC%20%ED%95%99%ED%9A%8C%EB%B0%9C%ED%91%9C%EC%9B%90%EA%B3%A0%20%EC%B5%9C%EC%A2%85%EC%88%98%EC%A0%95%EB%B3%B8%5Dcho_go_kang%282013_10_10%29.pdf?dl=0"
+      - year: "2011"
+        title:
+          ko: "최적 고속도로 요금 검토: 천안-논산과 대구-부산 구간을 중심으로"
+          en: "The Optimal Expressway Price: Cheonan-Nonsan and Daegu-Busan Expressway"
+        lang: "Korean"
+        venue: {ko: "2011년 경제학 공동 학술대회", en: "2011 Korea's Allied Economic Associations Annual Meeting"}
+        note: {ko: "이남형, 김균과 함께 씀", en: "with Namhyung Lee and Kyun Kim"}
+        link: "https://www.dropbox.com/s/u57gbzq66ourzb2/Draft120611_zn.pdf?dl=0"
+      - year: "2011"
+        title:
+          ko: "상호의존적 기대하에서 정보의 역할: 행위자 기반 시뮬레이션"
+          en: "The Role of Information under Interdependent Expectation: Agent-based Simulation"
+        lang: "Korean"
+        venue: {ko: "제6회 복잡계 컨퍼런스", en: "The 6th Complexity Conference"}
+        link:
+          ko: "https://www.dropbox.com/s/a9a4asadjeo36x7/NamunCho_COREN2011_draft%2820111114%29.pdf?dl=0"
+          en: "https://www.dropbox.com/s/pjvx6e0ks2oy61s/NamunCho_COREN2011_draft%2820111114%29.pdf?dl=0"
+      - year: "2010"
+        title:
+          ko: "상호의존적 기대하에서 정보의 역할: 실험적 접근"
+          en: "The Role of Information under Interdependent Expectation: Experimental Evidence"
+        lang: "Korean"
+        venue: {ko: "제5회 복잡계 컨퍼런스", en: "The 5th Complexity Conference"}
+        link:
+          ko: "https://www.dropbox.com/s/jrceax37h2sxz4j/coren_draft_short.pdf?dl=0"
+          en: "https://www.dropbox.com/s/g4w43jmwc5xi22p/coren_draft_short.pdf?dl=0"
+      - year: "2010"
+        title: "What makes the open source software development sustainable?: Agent based model on two conjectures"
+        title_tr: "무엇이 오픈 소스 소프트웨어 개발을 지속가능케 하는가? 두 가지 맥락에 대한 행위자기반모형"
+        lang: "English"
+        venue: "The 4th FLOSS International Workshop on Free/Libre/Open Source Software"
+        note: "with Namhyung Lee"
+        link: "https://www.dropbox.com/s/qejr4lf2klroa7d/draft%2811.04.19%29.pdf?dl=0"
+
+  - id: jri_study
+    level: 2
+    title: {ko: "제주연구원 연구보고서 (PM)", en: "Jeju Institute Study Reports (PM)"}
+    format: report
+    defaults:
+      lang: "Korean"
+      venue: {ko: "제주연구원", en: "The Jeju Institute"}
+    items:
+      - year: "2026"
+        title: {ko: "제주연구원 역량 혁신을 위한 연구지원 플랫폼 연구", en: "A Study on a Research Support Platform for Innovating the Capabilities of the Jeju Institute"}
+        jri: study/4142
+      - year: "2026"
+        title: {ko: "제주 지속가능발전 평가체계 개선 연구", en: "A Study on Improving Jeju's Sustainable Development Evaluation System"}
+        jri: study/4045
+      - year: "2025"
+        title: {ko: "생성형 인공지능 시대의 제주 공공서비스 혁신 방향", en: "Innovation Direction for Jeju Public Services in the Era of Generative AI"}
+        jri: study/3959
+      - year: "2025"
+        title: {ko: "2026년 전국체전 및 전국장애인체전 개최로 인한 경제적 파급효과 분석", en: "Economic Impact of the 2026 National Sports Festival and the National Sports Festival for the Disabled"}
+        jri: study/3960
+      - year: "2024"
+        title: {ko: "제주특별자치도 우주산업 육성 정책에 따른 경제적 효과 분석", en: "Economic Effects of the Jeju Special Self-Governing Province's Space Industry Promotion Policy"}
+        jri: study/3803
+      - year: "2024"
+        title: {ko: "제주 민간 주도 우주산업 발전 정책 연구", en: "A Study on the Private-Sector-Led Space Industry Development Policy in Jeju"}
+        jri: study/3691
+      - year: "2024"
+        title: {ko: "아동건강체험활동비 지원에 따른 정책효과 분석", en: "Policy Effect Analysis of the Children's Health Experience Activity Subsidy"}
+        jri: study/3685
+      - year: "2023"
+        title: {ko: "제주고향사랑기부제 활성화를 위한 기초조사", en: "Baseline Study for Activating the Jeju Hometown Love Donation System"}
+        jri: study/3626
+      - year: "2023"
+        title: {ko: "제주 디지털 정보격차 현황과 개선전략 연구", en: "Status of the Jeju Digital Divide and Strategies for Improvement"}
+        jri: study/3624
+      - year: "2023"
+        title: {ko: "제주형 데이터 센터 모델 연구", en: "A Study on the Jeju-style Data Center Model"}
+        jri: study/3531
+      - year: "2022"
+        title: {ko: "제3차 제주국제자유도시 종합계획 평가시스템 구축 연구", en: "A Study on Building an Evaluation System for the 3rd Jeju Free International City Comprehensive Plan"}
+        jri: study/3391
+      - year: "2022"
+        title: {ko: "의회 회의록 작성을 위한 음성인식시스템 도입과 활용방안", en: "Adoption and Application of a Speech Recognition System for Drafting Council Meeting Minutes"}
+        jri: study/3371
+      - year: "2022"
+        title: {ko: "제주 디지털 정책의 성공적 적용을 위한 리빙랩 사례 연구", en: "A Living Lab Case Study for Successful Application of Jeju Digital Policy"}
+        jri: study/3272
+      - year: "2021"
+        title: {ko: "국내외 지방 정부의 디지털 정책 현황과 제주도의 정책과제", en: "Digital Policy Status of Domestic and Overseas Local Governments and Policy Tasks for Jeju"}
+        jri: study/3183
+      - year: "2021"
+        title: {ko: "제주도의 인공지능 산업 생태계 분석 및 정책방안 연구", en: "Analysis of Jeju's Artificial Intelligence Industry Ecosystem and Policy Recommendations"}
+        jri: study/3190
+
+  - id: jri_brief
+    level: 2
+    title: {ko: "제주연구원 정책이슈브리프 (PM)", en: "Jeju Institute Policy Issue Briefs (PM)"}
+    format: report
+    defaults:
+      lang: "Korean"
+    items:
+      - year: "2026"
+        title: {ko: "2028 G20 정상회의, 왜 제주여야 하는가", en: "The 2028 G20 Summit: Why It Should Be Jeju"}
+        venue: {ko: "제주연구원 정책이슈브리프 제428호", en: "Jeju Institute Policy Issue Brief No. 428"}
+        note: {ko: "고봉현과 함께 씀", en: "with Bong-Hyun Ko"}
+        jri: brief/4155
+      - year: "2026"
+        title: {ko: "2025년 제주시 축제사업의 경제적 파급효과와 시사점", en: "Economic Ripple Effects of Jeju City's 2025 Festival Programs and Implications"}
+        venue: {ko: "제주연구원 정책이슈브리프 제429호", en: "Jeju Institute Policy Issue Brief No. 429"}
+        note: {ko: "이중화와 함께 씀", en: "co-authored"}
+        jri: brief/4146
+      - year: "2026"
+        title: {ko: "글로벌 AI 허브, 제주가 준비된 이유", en: "Global AI Hub: Why Jeju Is Ready"}
+        venue: {ko: "제주연구원 정책이슈브리프 제422호", en: "Jeju Institute Policy Issue Brief No. 422"}
+        jri: brief/4062
+      - year: "2024"
+        title: {ko: "고향사랑기부제 대안 성과지표에 기반한 지역 간 비교결과", en: "Inter-regional Comparison Based on Alternative Performance Indicators of the Hometown Love Donation System"}
+        venue: {ko: "제주연구원 정책이슈브리프 제402호", en: "Jeju Institute Policy Issue Brief No. 402"}
+        jri: brief/3653
+      - year: "2024"
+        title: {ko: "제주 증거 기반 정책의 방향성 모색", en: "Searching for the Direction of Evidence-Based Policy in Jeju"}
+        venue: {ko: "제주연구원 정책이슈브리프 제399호", en: "Jeju Institute Policy Issue Brief No. 399"}
+        jri: brief/3642
+      - year: "2022"
+        title: {ko: "제주 민간과학로켓 시험발사의 의의와 뉴 스페이스 시대의 당면 과제", en: "The Significance of Jeju's Private Science Rocket Test Launch and Challenges in the New Space Era"}
+        venue: {ko: "제주연구원 정책이슈브리프 제363호", en: "Jeju Institute Policy Issue Brief No. 363"}
+        jri: brief/3188
+      - year: "2021"
+        title: {ko: "제주 디지털 뉴딜의 1차연도 진행 현황과 향후의 추진 방향", en: "First-year Progress and Future Direction of the Jeju Digital New Deal"}
+        venue: {ko: "제주연구원 정책이슈브리프 제356호", en: "Jeju Institute Policy Issue Brief No. 356"}
+        note: {ko: "강영준과 함께 씀", en: "with Young-Jun Kang"}
+        jri: brief/3138
+
+  - id: jri_collab
+    level: 2
+    title: {ko: "제주연구원 공동연구 참여", en: "Jeju Institute Collaborative Studies"}
+    format: report
+    defaults:
+      lang: "Korean"
+      venue: {ko: "제주연구원", en: "The Jeju Institute"}
+    items:
+      - year: "2026"
+        title: {ko: "서귀포시 축제사업의 경제적 효과 분석 및 성과진단 연구", en: "Economic Impact Analysis and Performance Assessment of Seogwipo City Festival Programs"}
+        note: {ko: "이중화와 공동책임", en: "Co-PI"}
+        jri: study/4037
+      - year: "2026"
+        title: {ko: "제21회 제주포럼의 성과와 시사점", en: "Outcomes and Implications of the 21st Jeju Forum"}
+        venue: {ko: "제주연구원 정책이슈브리프 제420호", en: "Jeju Institute Policy Issue Brief No. 420"}
+        note: {ko: "이중화와 함께 씀", en: "Co-author"}
+        jri: brief/4064
+      - year: "2026"
+        title: {ko: "제주 관광시장 구조 진단 및 정책 방향 재설계", en: "Diagnosing the Structure of the Jeju Tourism Market and Redesigning Policy Directions"}
+        note: {ko: "고태호 외 공동연구", en: "Co-researcher"}
+        jri: study/4052
+      - year: "2025"
+        title: {ko: "제주 제조업 확대전략 연구", en: "A Study on the Strategy for Expanding Manufacturing in Jeju"}
+        note: {ko: "고봉현 외 공동연구", en: "Co-researcher"}
+        jri: study/4007
+      - year: "2025"
+        title: {ko: "제주 우주산업 필요 인력양성과 지원방안 연구", en: "A Study on the Training and Support of Human Resources Needed for the Jeju Space Industry"}
+        note: {ko: "이순국, 김신명, 홍광표와 함께 씀", en: "with Sunkuk Lee et al."}
+        jri: study/3981
+      - year: "2022"
+        title: {ko: "빅데이터 기반 제주특별자치도 폐기물 자원 全단계 관리방안 연구", en: "A Study on Big Data-based Waste Management Plan in Jeju Special Self-Governing Province"}
+        note: {ko: "김현철 외 공동연구", en: "Co-researcher"}
+        jri: study/3402
+      - year: "2022"
+        title: {ko: "스마트그리드 추진현황과 향후 과제", en: "Smart Grid: Status and the Road Ahead"}
+        note: {ko: "강영준 외 공동연구", en: "Co-researcher"}
+        jri: study/3368
+
+  - id: projects
+    level: 2
+    title: {ko: "연구용역", en: "Research Projects"}
+    format: project
+    items:
+      - year: "2020"
+        title:
+          ko: "예방접종 전산등록 자료를 활용한 지역별 예방접종 현황 분석 및 예방접종 활성화 방안"
+          en: "Analysis of Vaccination Status by Region and Plans to Activate Vaccination Using Vaccination Computerized Registration Data"
+        venue: {ko: "질병관리청, 30백만원, 공동연구자", en: "Korea Disease Control and Prevention Agency, KRW 30M, Co-investigator"}
+      - year: "2020"
+        title: {ko: "신SW기술 대국민 인식개선을 위한 정책효과 연구", en: "Policy Effects Research for Improving Public Awareness of New SW Technologies"}
+        venue: {ko: "소프트웨어정책연구소, 30백만원, 공동연구자", en: "Software Policy & Research Institute, KRW 30M, Co-investigator"}
+      - year: "2020"
+        title:
+          ko: "행동경제학 관점에서 본 포스트 코로나 시대의 서울시의회의 역할과 과제"
+          en: "The Role and Tasks of the Seoul Metropolitan Council in the Post-COVID Era from a Behavioral Economics Perspective"
+        venue: {ko: "서울시의회, 29백만원, 연구책임자(PM)", en: "Seoul Metropolitan Council, KRW 29M, PI"}
+      - year: "2020"
+        title:
+          ko: "행동강화물품이 금연동기 강화 및 금연유지에 미치는 효과 분석"
+          en: "Effect Analysis of Behavioral Reinforcement Items on Smoking Cessation Motivation and Maintenance"
+        venue: {ko: "보건복지부, 연구비 55.7백만원, 연구책임자 (PM)", en: "Ministry of Health and Welfare, KRW 55.7M, PI"}
+      - year: "2020"
+        title: {ko: "흡연이 노동력 상실에 미치는 영향과 정책방향 연구", en: "Effect of Smoking on Labor Productivity Loss and Policy Direction"}
+        venue: {ko: "한국건강증진개발원 국가금연지원센터, 연구비 83.5백만원, 연구책임자(PM)", en: "Korea Health Promotion Institute, KRW 83.5M, PI"}
+        link: "https://www.khealth.or.kr/board/view?pageNum=1&rowCnt=10&no1=508&linkId=999939&menuId=MENU00932&schType=0&schText=&boardStyle=&categoryId=&continent=&country="
+      - year: "2020"
+        title: {ko: "2020 총선 여론조사를 조사하다", en: "Surveying the 2020 General Election Polls"}
+        venue: {ko: "MBC 보도부, 개발비 4백만원, 개발책임자(PM)", en: "MBC News Department, KRW 4M, Lead Developer"}
+        link: "http://poll-mbc.co.kr"
+      - year: "2019"
+        title: {ko: "30세 이상 중장년층 헌혈 활성화를 위한 연구", en: "A Study on Promoting Blood Donation among Adults Aged 30+"}
+        venue: {ko: "대한적십자사 혈액관리본부, 연구비 45.1백만원, 연구책임자(PM)", en: "Korean Red Cross Blood Services, KRW 45.1M, PI"}
+      - year: "2019"
+        title: {ko: "부모협동형 대안교육기관의 현황과 제도적 개선방안 연구", en: "A Study on the Status and Institutional Improvement of Parent-Cooperative Alternative Education"}
+        venue: {ko: "서울시의회 교육위원회, 연구비 21.4백만원, 연구책임자(PM)", en: "Seoul Metropolitan Council Education Committee, KRW 21.4M, PI"}
+        link: "https://opengov.seoul.go.kr/research/19072877"
+      - year: "2019"
+        title: {ko: "행동경제학 관점에서 본 가부장제 인식 개선 방안", en: "Improving Awareness of Patriarchy from a Behavioral Economics Perspective"}
+        venue: {ko: "국회 여성가족위원회, 연구비 10백만원, 연구책임자(PM)", en: "National Assembly Gender Equality & Family Committee, KRW 10M, PI"}
+        link: "https://women.na.go.kr:444/women/reference/reference01.do?mode=view&articleNo=660628&article.offset=0&articleLimit=10"
+      - year: "2018"
+        title:
+          ko: "행동경제학 실험을 통한 서울시 대시민 경제 및 복지 정책 제도 개선 또는 도출 연구"
+          en: "Improving Seoul's Citizen-facing Economic and Welfare Policies through Behavioral Economics Experiments"
+        venue: {ko: "서울연구원, 연구비 14.3백만원, 연구책임자(PM)", en: "Seoul Institute, KRW 14.3M, PI"}
+      - year: "2018"
+        title:
+          ko: "행동경제학 실험을 통한 서울시 환경 및 에너지 정책 제도 개선 또는 도출 연구"
+          en: "Improving Seoul's Environmental and Energy Policies through Behavioral Economics Experiments"
+        venue: {ko: "서울연구원, 연구비 14.3백만원, 연구책임자(PM)", en: "Seoul Institute, KRW 14.3M, PI"}
+      - year: "2017"
+        title: {ko: "고소제도의 운영현황과 개선방안에 관한 연구", en: "A Study on the Operating Status and Improvement of the Complaint System"}
+        venue: {ko: "한국형사정책연구원, 연구비 6백만원, 공동연구원", en: "Korean Institute of Criminology, KRW 6M, Co-investigator"}
+        link: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07577597"
+
+  - id: activities
+    level: 1
+    title: {ko: "정책자문 및 대외활동", en: "Professional Activities"}
+    items: []
+
+  - id: advisory
+    level: 2
+    title: {ko: "정책자문·위원회", en: "Policy Advisory & Committees"}
+    format: text
+    items:
+      - year: "2026"
+        text: {ko: "제주특별자치도 소프트웨어사업 과업심의위원회 심의위원 (제1–7차)", en: "Member, Software Project Task Review Committee, Jeju Special Self-Governing Province (Sessions 1–7)"}
+      - year: "2026"
+        text: {ko: "제주특별자치도 제주지역 토큰증권 사업화 전략 워킹그룹 위원", en: "Member, Working Group on Security Token Business Strategy for Jeju, Jeju Special Self-Governing Province"}
+
+  - id: talks
+    level: 2
+    title: {ko: "대외 발표·토론", en: "Invited Talks & Panels"}
+    format: text
+    items:
+      - year: "2026"
+        text:
+          ko: "2026년 지역경제세미나 “AI 전환기, 제주경제에 미치는 영향과 향후 과제” (한국은행 제주본부·제주상공회의소·제주연구원), 주제발표"
+          en: "Presenter, 2026 Regional Economy Seminar “AI Transition and the Jeju Economy” (Bank of Korea Jeju Branch, Jeju Chamber of Commerce and Industry, The Jeju Institute)"
+      - year: "2026"
+        text:
+          ko: "제주 미래지속발전 정책세미나 (제주특별자치도의회 미래제주환경도시발전연구회·제주세계미래발전포럼), 토론"
+          en: "Discussant, Policy Seminar on Jeju's Sustainable Future Development (Jeju Provincial Council research group, Jeju World Future Development Forum)"
+      - year: "2025"
+        text: {ko: "서울신문 제주 청년포럼 “우주산업 발전과 청년유입효과”, 발표", en: "Presenter, Seoul Shinmun Jeju Youth Forum, “Space Industry Development and Youth Inflow”"}
+      - year: "2025"
+        text: {ko: "과실연 AI 미래포럼 “지역속으로-제주”, 토론", en: "Discussant, AI Future Forum “Into the Regions: Jeju”"}
+      - year: "2024"
+        text:
+          ko: "고향사랑의 날 기념 지역경제활성화포럼 (한국지방행정연구원·행정안전부) “고향사랑기부제의 성과 지표 연구”, 발표"
+          en: "Presenter, Regional Economy Revitalization Forum for Hometown Love Day (Korea Research Institute for Local Administration, Ministry of the Interior and Safety), “Performance Indicators for the Hometown Love Donation System”"
+      - year: "2023"
+        text: {ko: "제주특별자치도 고향사랑기부제 활성화 방안 정책토론회, 발표·토론", en: "Presenter & Discussant, Policy Debate on Activating the Hometown Love Donation System, Jeju Special Self-Governing Province"}
+      - year: "2022"
+        text: {ko: "제17회 제주포럼 “미래산업의 관점에서 본 제주 우주산업” 세션, 모두발언·토론", en: "Opening Remarks & Discussant, 17th Jeju Forum session “Jeju's Space Industry from the Perspective of Future Industries”"}
+
+  - id: review
+    level: 2
+    title: {ko: "논문 심사", en: "Peer Review"}
+    format: text
+    items:
+      - year: "2024–2025"
+        text: {ko: "*사회경제평론* (한국사회경제학회) 투고논문 심사", en: "Reviewer, *Review of Social and Economic Studies* (Korean Social and Economic Studies Association)"}
+
+  - id: skills
+    level: 1
+    title: {ko: "기술 & 도구", en: "Skills & Tools"}
+    format: skills
+    items: ["Python", "R", "PyTorch", "oTree", "NetLogo"]

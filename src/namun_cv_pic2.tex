@@ -1,34 +1,19 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% Compact Academic CV
-% LaTeX Template
-% Version 1.0 (10/6/2012)
+% GENERATED FILE — 직접 수정하지 마세요.
+% cv.yaml 을 고친 뒤 `make` (또는 `make gen`) 로 다시 생성합니다.
+% 생성기: tools/build.py · 틀: templates/cv.tex.in
+% 판: 사진 포함 국문
 %
-% This template has been downloaded from:
-% http://www.LaTeXTemplates.com
-%
-% Original author:
-% Dario Taraborelli (http://nitens.org/taraborelli/home)
-%
-% License:
-% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
-%
-% Important:
-% This template needs to be compiled using XeLaTeX
-%
-% Note: this is the photo-included Korean version. Compilation requires
-% src/passport.zonam.jpg to be present (the file is .gitignore'd).
-%
+% Compact Academic CV — LaTeX Template v1.0 (LaTeXTemplates.com)
+% Original author: Dario Taraborelli (http://nitens.org/taraborelli/home)
+% License: CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+% Compile with XeLaTeX.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-%----------------------------------------------------------------------------------------
-%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
-%----------------------------------------------------------------------------------------
 
 \documentclass[11pt, a4paper]{article} % Document font size and paper size
 \usepackage[hangul]{kotex}
 \usepackage{fontspec} % Allows the use of OpenType fonts
 \usepackage{graphicx} % For \includegraphics
-
 
 \usepackage{geometry} % Allows the configuration of document margins
 \geometry{a4paper, textwidth=5.5in, textheight=8.5in, marginparsep=7pt, marginparwidth=.6in} % Document margin settings
@@ -47,14 +32,13 @@
 \setlength{\marginparsep}{7pt} % Slightly increase the distance of the margin years from the contant
 \reversemarginpar
 
-\usepackage[xetex, bookmarks, colorlinks, breaklinks, pdftitle={조남운 - vita},pdfauthor={조남운}]{hyperref} % PDF setup - set your name and the title of the document to be incorporated into the final PDF file meta-information
+\usepackage[xetex, bookmarks, colorlinks, breaklinks, pdftitle={조남운 - vita},pdfauthor={조남운}]{hyperref} % PDF meta-information
 \hypersetup{linkcolor=blue,citecolor=blue,filecolor=black,urlcolor=MidnightBlue} % Link colors
 
 %----------------------------------------------------------------------------------------
-%	FONT CONFIGURATIONS
+%	FONT CONFIGURATIONS (Hoefler Text, bundled with macOS)
 %----------------------------------------------------------------------------------------
 
-% Hoefler Text Font (bundled with Mac OSX)
 \setromanfont [Ligatures={Common}, Numbers={OldStyle}]{Hoefler Text} % Main text font
 \setmonofont[Scale=0.8]{Monaco} % Set mono font (e.g. phone numbers)
 \setsansfont[Scale=0.9]{Optima Regular} % Set sans font, used in the main name and titles in the document
@@ -70,39 +54,32 @@
 \begin{document}
 
 %----------------------------------------------------------------------------------------
-%	CONTACT AND GENERAL INFORMATION SECTION
+%	CONTACT AND GENERAL INFORMATION
 %----------------------------------------------------------------------------------------
 
 \includegraphics[height=1in]{passport.zonam.jpg}
 
-{\LARGE 조남운 (趙南雲, Namun Cho)}\\[1cm] % Your name
-제주연구원 (지속성장연구실 / AI데이터연구지원센터)\\ % Your address
+{\LARGE 조남운 (趙南雲, Namun Cho)}\\[1cm]
+제주연구원 (지속성장연구실 / AI데이터연구지원센터)\\
 The Jeju Institute\\
 제주특별자치도 제주시 아연로 253 \texttt{우:63147}\\
 \\[.2cm]
-Phone: \texttt{+82-10-6343-2884}\\ % Your phone number
-Email: \href{mailto:namun@ji.re.kr}{namun@ji.re.kr} / \href{mailto:namun.cho@gmail.com}{namun.cho@gmail.com}\\ % Your email address
-\textsc{url}: \href{https://github.com/z0nam}{https://github.com/z0nam}\\ % Your academic/personal website
+Phone: \texttt{+82-10-6343-2884}\\
+Email: \href{mailto:namun@ji.re.kr}{namun@ji.re.kr} / \href{mailto:namun.cho@gmail.com}{namun.cho@gmail.com}\\
+\textsc{url}: \href{https://github.com/z0nam}{https://github.com/z0nam}\\
 
-%------------------------------------------------
+%----------------------------------------------------------------------------------------
+%	BODY (cv.yaml → sections)
+%----------------------------------------------------------------------------------------
 
 \section*{현재 직위}
-
 \emph{부연구위원}, 제주연구원 (지속성장연구실 / AI데이터연구지원센터)\\
 \emph{박사과정}, 제주대학교 공과대학 인공지능학과 (2025.09--현재)
 
-%------------------------------------------------
-
 \section*{관심분야}
-
 Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent-based Model; Deep Reinforcement Learning; AI Policy.
 
-%----------------------------------------------------------------------------------------
-%	EDUCATION SECTION
-%----------------------------------------------------------------------------------------
-
 \section*{학력 및 경력}
-
 \years{2001} \textsc{(학사)} 서울대학교 컴퓨터공학과\\
 \years{2006} \textsc{(석사)} 고려대학교 경제학과\\
 \years{2012} \textsc{(박사)} 고려대학교 경제학과\\
@@ -115,20 +92,10 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 \years{2025--현재} \textsc{(박사과정)} 제주대학교 공과대학 인공지능학과
 \newpage
 
-%----------------------------------------------------------------------------------------
-%	GRANTS, HONORS AND AWARDS SECTION
-%----------------------------------------------------------------------------------------
-
-%----------------------------------------------------------------------------------------
-%	PUBLICATIONS AND TALKS SECTION
-%----------------------------------------------------------------------------------------
-
 \section*{주요 연구실적}
-
 \years{2012} \href{http://spsm.snu.ac.kr/namun/papers/phDdraft.full.pdf}{``Three Essays in the Computational and Experimental Economics''}, \emph{PhD Dissertation}\\
 
 \subsection*{학술지 논문}
-
 \years{2026} \href{https://doi.org/10.1016/j.iref.2026.106063}{``Financial fragility, structural instability, and portfolio investment: Evolutionary dynamics revisited''}. \emph{International Review of Economics and Finance}, in press. (장태석과 함께 씀 (제1저자))\\
 \years{2026} \href{https://doi.org/10.21298/IJTHR.2026.10.40.5.107}{``제주 외국인 관광수요의 예측력 비교: SARIMA, SVR, ElasticNet을 중심으로''}. \emph{관광연구저널}, 40(5), 107--124. (박수경과 함께 씀 (제1저자))\\
 \years{2025} \href{https://doi.org/10.25055/JKSRNT.2025.16.3.89}{``코로나19와 흡연의 관계에 대한 메시지가 흡연자의 담배 인식에 미치는 영향''}. \emph{대한금연학회지 (JKSRNT)}, 16(3), 89--96. (이성규, 김진영, 문규범과 함께 씀 (제1저자))\\
@@ -137,47 +104,27 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 \years{2025} \href{https://doi.org/10.37103/KAPP.27.1.5}{``고향사랑기부제 기부 의향에 대한 메시지 프레이밍 효과 연구''}. \emph{재정정책논집}, 27(1), 153--172. (주현정과 함께 씀 (제1저자))\\
 \years{2024} \href{https://doi.org/10.20436/OEJ.27.4.0053}{``인공지능과 질서경제학적 숙고: 심층 Q-네트워크를 중심으로''}. \emph{질서경제저널}, 27(4), 53--68. (장태석과 함께 씀 (제1저자))\\
 \years{2019} \href{https://link.springer.com/article/10.1007/s10614-017-9705-5}{``Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach'' (자산시장 변동성과 새 케인지언 거시경제학: 게임이론적 접근)}. \emph{Computational Economics}, 54, 245. (장태석과 함께 씀 (제1저자))\\
-\years{2018}\href{https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002375699}{``경제 실험의 환경 및 보상이 참여 동기에 미치는 영향''}. \emph{경제교육연구}, 25(2), 127--156. (신우진과 함께 씀 (제1저자))\\
+\years{2018} \href{https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002375699}{``경제 실험의 환경 및 보상이 참여 동기에 미치는 영향''}. \emph{경제교육연구}, 25(2), 127--156. (신우진과 함께 씀 (제1저자))\\
 \years{2016} \href{https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002118543}{``행위자 기반 시뮬레이션을 통한 공공 연구개발비 지출 제도 비교 연구''}. \emph{산업혁신연구}, 32(2), 227--255. (이남형, 강영준, 최은철, 김아미와 함께 씀 (교신저자))\\
-\years{2016}\href{https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164687}{``선거예측시장에서의 당파적 거래: 2012 대선 주식시장에 대한 보고''}. \emph{한국정치연구}, 25(3), 197--223. (박원호, 한규섭, 안도경과 함께 씀 (제1저자))
-
-%------------------------------------------------
+\years{2016} \href{https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164687}{``선거예측시장에서의 당파적 거래: 2012 대선 주식시장에 대한 보고''}. \emph{한국정치연구}, 25(3), 197--223. (박원호, 한규섭, 안도경과 함께 씀 (제1저자))
 
 \subsection*{저서 / 단행본 챕터}
-
 \years{2014} \href{http://www.springer.com/us/book/9781461461692}{``NetMiner'' (넷마이너)}, in Alhajj, Reda, Rokne, Jon (Eds.), \textit{Encyclopedia of Social Network Analysis and Mining (사회연결망분석과 데이터마이닝 백과사전)}, Springer-Verlag, NY, ISBN 978-1-4614-6169-2 (with Ghi-Hoon Ghim, Jeonsu Seo)\\
 
-%------------------------------------------------
-
 \subsection*{잡지 기고}
-
-\years{2017}
-\href{http://futures.kaist.ac.kr/center05/periodical/view/tableid/periodical/id/384}{``미국은 대선을 어떻게 예측하는가''}, \emph{See Futures} 2017년 봄호\\
+\years{2017} \href{http://futures.kaist.ac.kr/center05/periodical/view/tableid/periodical/id/384}{``미국은 대선을 어떻게 예측하는가''}, \emph{See Futures} 2017년 봄호\\
 \years{2015} \href{http://webzine.kps.or.kr/?now_url=../contents/data/webzine/webzine/14762088365.pdf}{``정치예측시장의 작동원리''}, \emph{물리학과 첨단기술} 2015년 1/2월호 (안도경과 함께 씀)\\
 
 \subsection*{학술대회 발표}
-\years{2026}
-``대한민국 제주지역 외래관광객 수요예측의 고도화: 시계열, 머신러닝, LLM을 활용한 모형 예측력 비교연구'', 2026년 경제학 공동학술대회 (한국사회경제학회 세션). (박수경과 함께 씀)\\
-\years{2025}
-``제주의 우주산업 현황과 발전방향'', 제10회 초소형위성워크샵\\
-\years{2024}
-``Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited'', East Asia Game Theory Conference (EAGT 2024). (장태석과 함께 씀)\\
-\years{2024}
-``Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited'', 한국사회경제학회 2024년 봄 학술대회\\
-\years{2023}
-``지역화폐의 인센티브 지급방식에 따른 가치평가에 메시지가 미치는 영향'', 2023년 경제학 공동학술대회 (한국사회경제학회 세션). (김건호와 함께 씀)\\
-\years{2023}
-``환율과 거시 펀더멘털과의 관계 변화로 도출한 거시 불확실성 지표'', 2023년 경제학 공동학술대회 (한국사회경제학회 세션). (박수경과 함께 씀)\\
-\years{2020}
-\href{https://www.dropbox.com/s/frw2wreosoyt7zd/coopedu_ksesa.pdf?dl=0}{``신뢰게임으로 측정한 협동형 대안교육의 사회경제적 가치''}, 한국사회경제학회 2020년 가을 학술대회\\
-\years{2018}
-\href{http://ames.sogang.ac.kr/dwonload/pdf/paper_399.pdf}{``Dynamics in Repeated Game with
-Cumulative Payoff and Portfolio Strategy:
-Hawk-Dove and Public Goods Game'' (누적적 보상과 포트폴리오 전략 하에서의 반복게임 동학: 매-비둘기 게임과 공공재게임을 중심으로)}, AMES 2018\\
-\years{2018}
-\href{https://editorialexpress.com/cgi-bin/conference/download.cgi?db_name=SCW2018&paper_id=269}{``Dynamics in Repeated Game with
-Cumulative Payoff and Portfolio Strategy:
-Hawk-Dove and Public Goods Game'' (누적적 보상과 포트폴리오 전략 하에서의 반복게임 동학: 매-비둘기 게임과 공공재게임을 중심으로)}, SSCW 2018\\
+\years{2026} ``대한민국 제주지역 외래관광객 수요예측의 고도화: 시계열, 머신러닝, LLM을 활용한 모형 예측력 비교연구'', 2026년 경제학 공동학술대회 (한국사회경제학회 세션). (박수경과 함께 씀)\\
+\years{2025} ``제주의 우주산업 현황과 발전방향'', 제10회 초소형위성워크샵\\
+\years{2024} ``Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited'', East Asia Game Theory Conference (EAGT 2024). (장태석과 함께 씀)\\
+\years{2024} ``Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited'', 한국사회경제학회 2024년 봄 학술대회\\
+\years{2023} ``지역화폐의 인센티브 지급방식에 따른 가치평가에 메시지가 미치는 영향'', 2023년 경제학 공동학술대회 (한국사회경제학회 세션). (김건호와 함께 씀)\\
+\years{2023} ``환율과 거시 펀더멘털과의 관계 변화로 도출한 거시 불확실성 지표'', 2023년 경제학 공동학술대회 (한국사회경제학회 세션). (박수경과 함께 씀)\\
+\years{2020} \href{https://www.dropbox.com/s/frw2wreosoyt7zd/coopedu_ksesa.pdf?dl=0}{``신뢰게임으로 측정한 협동형 대안교육의 사회경제적 가치''}, 한국사회경제학회 2020년 가을 학술대회\\
+\years{2018} \href{http://ames.sogang.ac.kr/dwonload/pdf/paper_399.pdf}{``Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game'' (누적적 보상과 포트폴리오 전략 하에서의 반복게임 동학: 매-비둘기 게임과 공공재게임을 중심으로)}, AMES 2018\\
+\years{2018} \href{https://editorialexpress.com/cgi-bin/conference/download.cgi?db_name=SCW2018&paper_id=269}{``Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game'' (누적적 보상과 포트폴리오 전략 하에서의 반복게임 동학: 매-비둘기 게임과 공공재게임을 중심으로)}, SSCW 2018\\
 \years{2016} \href{http://spsm.snu.ac.kr/namun/papers/abm.pdf}{``경제학에서의 행위자기반모형: 소개와 전망''}, 2016년 경제학 공동 학술대회 (한국경제학사학회 세션)\\
 \years{2014} \href{https://www.dropbox.com/s/5i99u86w7dkxgsb/tobacco_2014_KIPF_draft.pdf?dl=0}{``담배상품의 특수성을 감안한 소비모형 검토''}, 2014년 재정패널 학술대회\\
 \years{2014} \href{https://www.dropbox.com/s/utbilo9ib0cwgiq/inv_2014s.pdf?dl=0}{``느슨한 웹 기반 행동실험에서의 금전적 보상과 비금전적 보상에 관하여''}, 2014년 계량경제학회 하계학술대회\\
@@ -190,7 +137,6 @@ Hawk-Dove and Public Goods Game'' (누적적 보상과 포트폴리오 전략 �
 \years{2010} \href{https://www.dropbox.com/s/qejr4lf2klroa7d/draft%2811.04.19%29.pdf?dl=0}{``What makes the open source software development sustainable?: Agent based model on two conjectures'' (무엇이 오픈 소스 소프트웨어 개발을 지속가능케 하는가? 두 가지 맥락에 대한 행위자기반모형)}, The 4th FLOSS International Workshop on Free/Libre/Open Source Software. (with Namhyung Lee)\\
 
 \subsection*{제주연구원 연구보고서 (PM)}
-
 \years{2026} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4142}{``제주연구원 역량 혁신을 위한 연구지원 플랫폼 연구''}, 제주연구원\\
 \years{2026} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4045}{``제주 지속가능발전 평가체계 개선 연구''}, 제주연구원\\
 \years{2025} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#3959}{``생성형 인공지능 시대의 제주 공공서비스 혁신 방향''}, 제주연구원\\
@@ -208,7 +154,6 @@ Hawk-Dove and Public Goods Game'' (누적적 보상과 포트폴리오 전략 �
 \years{2021} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#3190}{``제주도의 인공지능 산업 생태계 분석 및 정책방안 연구''}, 제주연구원\\
 
 \subsection*{제주연구원 정책이슈브리프 (PM)}
-
 \years{2026} \href{https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4155}{``2028 G20 정상회의, 왜 제주여야 하는가''}, 제주연구원 정책이슈브리프 제428호 (고봉현과 함께 씀)\\
 \years{2026} \href{https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4146}{``2025년 제주시 축제사업의 경제적 파급효과와 시사점''}, 제주연구원 정책이슈브리프 제429호 (이중화와 함께 씀)\\
 \years{2026} \href{https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4062}{``글로벌 AI 허브, 제주가 준비된 이유''}, 제주연구원 정책이슈브리프 제422호\\
@@ -218,7 +163,6 @@ Hawk-Dove and Public Goods Game'' (누적적 보상과 포트폴리오 전략 �
 \years{2021} \href{https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#3138}{``제주 디지털 뉴딜의 1차연도 진행 현황과 향후의 추진 방향''}, 제주연구원 정책이슈브리프 제356호 (강영준과 함께 씀)\\
 
 \subsection*{제주연구원 공동연구 참여}
-
 \years{2026} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4037}{``서귀포시 축제사업의 경제적 효과 분석 및 성과진단 연구''}, 제주연구원 (이중화와 공동책임)\\
 \years{2026} \href{https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4064}{``제21회 제주포럼의 성과와 시사점''}, 제주연구원 정책이슈브리프 제420호 (이중화와 함께 씀)\\
 \years{2026} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4052}{``제주 관광시장 구조 진단 및 정책 방향 재설계''}, 제주연구원 (고태호 외 공동연구)\\
@@ -228,31 +172,26 @@ Hawk-Dove and Public Goods Game'' (누적적 보상과 포트폴리오 전략 �
 \years{2022} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#3368}{``스마트그리드 추진현황과 향후 과제''}, 제주연구원 (강영준 외 공동연구)\\
 
 \subsection*{연구용역}
-
-\years{2020} {``예방접종 전산등록 자료를 활용한 지역별 예방접종 현황 분석 및 예방접종 활성화 방안''}, 질병관리청, 30백만원, 공동연구자\\
-\years{2020} {``신SW기술 대국민 인식개선을 위한 정책효과 연구''}, 소프트웨어정책연구소, 30백만원, 공동연구자\\
-\years{2020} {``행동경제학 관점에서 본 포스트 코로나 시대의 서울시의회의 역할과 과제''}, 서울시의회, 29백만원, 연구책임자(PM)\\
-\years{2020} {``행동강화물품이 금연동기 강화 및 금연유지에 미치는 효과 분석''}, 보건복지부, 연구비 55.7백만원, 연구책임자 (PM)\\
-\years{2020}\href{https://www.khealth.or.kr/board/view?pageNum=1&rowCnt=10&no1=508&linkId=999939&menuId=MENU00932&schType=0&schText=&boardStyle=&categoryId=&continent=&country=}{``흡연이 노동력 상실에 미치는 영향과 정책방향 연구''}, 한국건강증진개발원 국가금연지원센터, 연구비 83.5백만원, 연구책임자(PM)\\
-\years{2020}\href{http://poll-mbc.co.kr}{``2020 총선 여론조사를 조사하다''}, MBC 보도부, 개발비 4백만원, 개발책임자(PM)\\
-\years{2019}{``30세 이상 중장년층 헌혈 활성화를 위한 연구''}, 대한적십자사 혈액관리본부, 연구비 45.1백만원, 연구책임자(PM)\\
-\years{2019}\href{https://opengov.seoul.go.kr/research/19072877}{``부모협동형 대안교육기관의 현황과 제도적 개선방안 연구''}, 서울시의회 교육위원회, 연구비 21.4백만원, 연구책임자(PM)\\
-\years{2019}\href{https://women.na.go.kr:444/women/reference/reference01.do?mode=view&articleNo=660628&article.offset=0&articleLimit=10}{``행동경제학 관점에서 본 가부장제 인식 개선 방안''}, 국회 여성가족위원회, 연구비 10백만원, 연구책임자(PM)\\
-\years{2018}``행동경제학 실험을 통한 서울시 대시민 경제 및 복지 정책 제도 개선 또는 도출 연구'', 서울연구원, 연구비 14.3백만원, 연구책임자(PM)\\
-\years{2018}``행동경제학 실험을 통한 서울시 환경 및 에너지 정책 제도 개선 또는 도출 연구'', 서울연구원, 연구비 14.3백만원, 연구책임자(PM)\\
-\years{2017}\href{https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07577597}{``고소제도의 운영현황과 개선방안에 관한 연구''}, 한국형사정책연구원, 연구비 6백만원, 공동연구원\\
-
-%----------------------------------------------------------------------------------------
+\years{2020} ``예방접종 전산등록 자료를 활용한 지역별 예방접종 현황 분석 및 예방접종 활성화 방안'', 질병관리청, 30백만원, 공동연구자\\
+\years{2020} ``신SW기술 대국민 인식개선을 위한 정책효과 연구'', 소프트웨어정책연구소, 30백만원, 공동연구자\\
+\years{2020} ``행동경제학 관점에서 본 포스트 코로나 시대의 서울시의회의 역할과 과제'', 서울시의회, 29백만원, 연구책임자(PM)\\
+\years{2020} ``행동강화물품이 금연동기 강화 및 금연유지에 미치는 효과 분석'', 보건복지부, 연구비 55.7백만원, 연구책임자 (PM)\\
+\years{2020} \href{https://www.khealth.or.kr/board/view?pageNum=1&rowCnt=10&no1=508&linkId=999939&menuId=MENU00932&schType=0&schText=&boardStyle=&categoryId=&continent=&country=}{``흡연이 노동력 상실에 미치는 영향과 정책방향 연구''}, 한국건강증진개발원 국가금연지원센터, 연구비 83.5백만원, 연구책임자(PM)\\
+\years{2020} \href{http://poll-mbc.co.kr}{``2020 총선 여론조사를 조사하다''}, MBC 보도부, 개발비 4백만원, 개발책임자(PM)\\
+\years{2019} ``30세 이상 중장년층 헌혈 활성화를 위한 연구'', 대한적십자사 혈액관리본부, 연구비 45.1백만원, 연구책임자(PM)\\
+\years{2019} \href{https://opengov.seoul.go.kr/research/19072877}{``부모협동형 대안교육기관의 현황과 제도적 개선방안 연구''}, 서울시의회 교육위원회, 연구비 21.4백만원, 연구책임자(PM)\\
+\years{2019} \href{https://women.na.go.kr:444/women/reference/reference01.do?mode=view&articleNo=660628&article.offset=0&articleLimit=10}{``행동경제학 관점에서 본 가부장제 인식 개선 방안''}, 국회 여성가족위원회, 연구비 10백만원, 연구책임자(PM)\\
+\years{2018} ``행동경제학 실험을 통한 서울시 대시민 경제 및 복지 정책 제도 개선 또는 도출 연구'', 서울연구원, 연구비 14.3백만원, 연구책임자(PM)\\
+\years{2018} ``행동경제학 실험을 통한 서울시 환경 및 에너지 정책 제도 개선 또는 도출 연구'', 서울연구원, 연구비 14.3백만원, 연구책임자(PM)\\
+\years{2017} \href{https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07577597}{``고소제도의 운영현황과 개선방안에 관한 연구''}, 한국형사정책연구원, 연구비 6백만원, 공동연구원\\
 
 \section*{정책자문 및 대외활동}
 
 \subsection*{정책자문·위원회}
-
 \years{2026} 제주특별자치도 소프트웨어사업 과업심의위원회 심의위원 (제1--7차)\\
 \years{2026} 제주특별자치도 제주지역 토큰증권 사업화 전략 워킹그룹 위원\\
 
 \subsection*{대외 발표·토론}
-
 \years{2026} 2026년 지역경제세미나 ``AI 전환기, 제주경제에 미치는 영향과 향후 과제'' (한국은행 제주본부·제주상공회의소·제주연구원), 주제발표\\
 \years{2026} 제주 미래지속발전 정책세미나 (제주특별자치도의회 미래제주환경도시발전연구회·제주세계미래발전포럼), 토론\\
 \years{2025} 서울신문 제주 청년포럼 ``우주산업 발전과 청년유입효과'', 발표\\
@@ -262,24 +201,16 @@ Hawk-Dove and Public Goods Game'' (누적적 보상과 포트폴리오 전략 �
 \years{2022} 제17회 제주포럼 ``미래산업의 관점에서 본 제주 우주산업'' 세션, 모두발언·토론\\
 
 \subsection*{논문 심사}
-
 \years{2024--2025} \emph{사회경제평론} (한국사회경제학회) 투고논문 심사\\
 
 \section*{기술 \& 도구}
-
 Python, R, PyTorch, oTree, NetLogo. \quad GitHub: \url{https://github.com/z0nam}
+
 
 \vfill{} % Whitespace before final footer
 
-%----------------------------------------------------------------------------------------
-%	FINAL FOOTER
-%----------------------------------------------------------------------------------------
-
 \begin{center}
-{\scriptsize Last updated: \today%\- •\- \href{http://www.LaTeXTemplates.com}{http://www.LaTeXTemplates.com}
-} % Any final footer text such as a URL to the latest version of your CV, last updated date, compiled in XeTeX, etc
+{\scriptsize Last updated: \today}
 \end{center}
-
-%----------------------------------------------------------------------------------------
 
 \end{document}

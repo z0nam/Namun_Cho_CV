@@ -1,8 +1,8 @@
-# Namun Cho CV — Master Source
+# Namun Cho CV — 근거·메모 (Evidence Notes)
 
-> 이 문서는 CV의 **단일 진실 공급원 (Single Source of Truth)** 입니다.
-> `src/namun_cv.tex` (국문), `src/namun_cv_en.tex` (영문), `src/namun_cv_pic2.tex` (사진포함 국문) 의 내용을 이 파일과 일치시켜야 합니다.
-> 항목 추가/수정/삭제는 **이 파일을 먼저 갱신**한 뒤 세 .tex 파일에 반영합니다. 자세한 작업 절차는 `context.md` 참고.
+> **CV 데이터의 원본은 이제 [`cv.yaml`](cv.yaml) 입니다** (이슈 #7, 2026-11-29). PDF(tex 3종)와 웹 페이지(index.html)는 모두 `cv.yaml` 에서 생성됩니다.
+> 이 문서는 항목별 **근거·메모**(공식 영문 제목 확인 경위, 저자 역할, 권·호·쪽 확정 여부, DOI, 미확정 사항 등)를 남기는 용도로 유지합니다.
+> 항목을 추가·수정할 때는 `cv.yaml` 을 고치고, 확인 근거가 있으면 여기에 함께 적습니다. 자세한 절차는 `context.md` 참고.
 
 ---
 

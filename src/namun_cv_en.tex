@@ -1,31 +1,17 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% Compact Academic CV
-% LaTeX Template
-% Version 1.0 (10/6/2012)
+% GENERATED FILE — 직접 수정하지 마세요.
+% cv.yaml 을 고친 뒤 `make` (또는 `make gen`) 로 다시 생성합니다.
+% 생성기: tools/build.py · 틀: templates/cv.tex.in
+% 판: 영문
 %
-% This template has been downloaded from:
-% http://www.LaTeXTemplates.com
-%
-% Original author:
-% Dario Taraborelli (http://nitens.org/taraborelli/home)
-%
-% License:
-% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
-%
-% Important:
-% This template needs to be compiled using XeLaTeX
-%
-% Note: this template has the option to use the Hoefler Text font, see the
-% font configurations section below for instructions on using this font
-%
+% Compact Academic CV — LaTeX Template v1.0 (LaTeXTemplates.com)
+% Original author: Dario Taraborelli (http://nitens.org/taraborelli/home)
+% License: CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+% Compile with XeLaTeX.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-%----------------------------------------------------------------------------------------
-%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
-%----------------------------------------------------------------------------------------
-
 \documentclass[11pt, a4paper]{article} % Document font size and paper size
-%\usepackage[hangul]{kotex}
+% (영문판: kotex 미사용)
 \usepackage{fontspec} % Allows the use of OpenType fonts
 
 
@@ -46,25 +32,13 @@
 \setlength{\marginparsep}{7pt} % Slightly increase the distance of the margin years from the contant
 \reversemarginpar
 
-\usepackage[xetex, bookmarks, colorlinks, breaklinks, pdftitle={Namun Cho - vita},pdfauthor={Namun Cho}]{hyperref} % PDF setup - set your name and the title of the document to be incorporated into the final PDF file meta-information
+\usepackage[xetex, bookmarks, colorlinks, breaklinks, pdftitle={Namun Cho - vita},pdfauthor={Namun Cho}]{hyperref} % PDF meta-information
 \hypersetup{linkcolor=blue,citecolor=blue,filecolor=black,urlcolor=MidnightBlue} % Link colors
 
 %----------------------------------------------------------------------------------------
-%	FONT CONFIGURATIONS
+%	FONT CONFIGURATIONS (Hoefler Text, bundled with macOS)
 %----------------------------------------------------------------------------------------
 
-% Two font choices are available in this template, the default is Linux Libertine, available for free at: http://www.linuxlibertine.org while the secondary choice is Hoefler Text which comes bundled with Mac OSX.
-% To use Hoefler Text, comment out the Linux Libertine block below and uncomment the Hoefler Text block. You will also need to replace the "\&" characters with "\amper{}" in section titles.
-
-% Linux Libertine Font (default)
-% \setromanfont [Ligatures={Common}, Numbers={OldStyle}, Variant=01]{Linux Libertine O} % Main text font
-%\setmonofont[Scale=0.8]{Monaco} % Set mono font (e.g. phone numbers)
-% \sectionfont{\mdseries\upshape\Large} % Set font options for sections
-% \subsectionfont{\mdseries\scshape\normalsize} % Set font options for subsections
-% \subsubsectionfont{\mdseries\upshape\large} % Set font options for subsubsections
-% \chardef\&="E050 % Custom ampersand character
-
-% Hoefler Text Font (bundled with Mac OSX)
 \setromanfont [Ligatures={Common}, Numbers={OldStyle}]{Hoefler Text} % Main text font
 \setmonofont[Scale=0.8]{Monaco} % Set mono font (e.g. phone numbers)
 \setsansfont[Scale=0.9]{Optima Regular} % Set sans font, used in the main name and titles in the document
@@ -72,67 +46,39 @@
 \sectionfont{\sffamily\mdseries\large\underline} % Set font options for sections
 \subsectionfont{\rmfamily\mdseries\scshape\normalsize} % Set font options for subsections
 \subsubsectionfont{\rmfamily\bfseries\upshape\normalsize} % Set font options for subsubsections
-%\setmainhangulfont[ItalicFont={*},ItalicFeatures={FakeSlant=.167}]{NanumMyeongjo}
+% (영문판: 한글 글꼴 미사용)
 
 %----------------------------------------------------------------------------------------
 
 \begin{document}
 
 %----------------------------------------------------------------------------------------
-%	CONTACT AND GENERAL INFORMATION SECTION
+%	CONTACT AND GENERAL INFORMATION
 %----------------------------------------------------------------------------------------
 
-{\LARGE Namun Cho}\\[1cm] % Your name
-The Jeju Institute\\ % Your address
+{\LARGE Namun Cho}\\[1cm]
+The Jeju Institute\\
 Sustainable Growth Division / AI Data Research Support Center\\
 253, Ayeon-ro, Jeju-si, Jeju-do \texttt{63147}, Republic of Korea\\
 \\[.2cm]
-Phone: \texttt{+82-10-6343-2884}\\ % Your phone number
-Email: \href{mailto:namun@ji.re.kr}{namun@ji.re.kr} / \href{mailto:namun.cho@gmail.com}{namun.cho@gmail.com}\\ % Your email address
-\textsc{url}: \href{https://github.com/z0nam}{https://github.com/z0nam}\\ % Your academic/personal website
+Phone: \texttt{+82-10-6343-2884}\\
+Email: \href{mailto:namun@ji.re.kr}{namun@ji.re.kr} / \href{mailto:namun.cho@gmail.com}{namun.cho@gmail.com}\\
+\textsc{url}: \href{https://github.com/z0nam}{https://github.com/z0nam}\\
 
-% {\LARGE 조남운}\\[1cm] % Your name
-% 서울대학교 분배정의와 사회통합 연구센터\\ % Your address
-% 서울시 관악구 관악로 1 서울대학교 16동 M304-2호 \texttt{08826}
-% \\[.2cm]
-% Phone: \texttt{010-6343-2884}\\ % Your phone number
-% % Fax: \texttt{02-880-6454}\\[.2cm] % Your fax number
-% Email: \href{mailto:namun@snu.ac.kr}{namun@snu.ac.kr}\\ % Your email address
-% \textsc{url}: \href{http://spsm.snu.ac.kr/namun/}{http://spsm.snu.ac.kr/namun/}\\ % Your academic/personal website
-
-% \vfill % Whitespace between contact information and specific CV information
-
-%------------------------------------------------
-
-% Born: March 12, 1879---Ulm, Germany\\ % Your date of birth
-% Nationality: German/American % Your nationality
-
-%------------------------------------------------
+%----------------------------------------------------------------------------------------
+%	BODY (cv.yaml → sections)
+%----------------------------------------------------------------------------------------
 
 \section*{Current Position}
-
 \emph{Associate Research Fellow}, The Jeju Institute\\
 (Sustainable Growth Division / AI Data Research Support Center)\\
 \emph{Ph.D. Student}, Department of Artificial Intelligence,\\
 College of Engineering, Jeju National University (Sept 2025--present)
 
-%------------------------------------------------
-
 \section*{Research Interests}
-
-Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent-based Model; Deep Reinforcement Learning; AI Policy. % Your primary areas of research interest
-
-%----------------------------------------------------------------------------------------
-%	WORK EXPERIENCE SECTION
-%----------------------------------------------------------------------------------------
-
-
-%----------------------------------------------------------------------------------------
-%	EDUCATION SECTION
-%----------------------------------------------------------------------------------------
+Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent-based Model; Deep Reinforcement Learning; AI Policy.
 
 \section*{Education \& Career}
-
 \years{2001} \textsc{(B.A.)} Department of Computer Engineering, Seoul National University\\
 \years{2006} \textsc{(M.A.)} Department of Economics, Korea University\\
 \years{2012} \textsc{(Ph.D.)} Department of Economics, Korea University\\
@@ -144,25 +90,11 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 \years{2021--present} \textsc{(Associate Research Fellow)} \href{https://www.jri.re.kr}{The Jeju Institute} (Sustainable Growth Division / AI Data Research Support Center)\\
 \years{2025--present} \textsc{(Ph.D. Student)} Dept. of Artificial Intelligence, College of Engineering, Jeju National University
 \newpage
-%----------------------------------------------------------------------------------------
-%	GRANTS, HONORS AND AWARDS SECTION
-%----------------------------------------------------------------------------------------
-
-% \section*{Awards}
-%
-% \years{2010} 제5회 복잡계 컨퍼런스 대학원생부문 최우수논문\\
-% \years{2011} 제6회 복잡계 컨퍼런스 대학원생부문 동상
-
-%----------------------------------------------------------------------------------------
-%	PUBLICATIONS AND TALKS SECTION
-%----------------------------------------------------------------------------------------
 
 \section*{Publications}
-
 \years{2012} \href{http://spsm.snu.ac.kr/namun/papers/phDdraft.full.pdf}{``Three Essays in the Computational and Experimental Economics'' (English, Korean)}, \emph{PhD Dissertation}\\
 
 \subsection*{Journal articles}
-
 \years{2026} \href{https://doi.org/10.1016/j.iref.2026.106063}{``Financial fragility, structural instability, and portfolio investment: Evolutionary dynamics revisited'' (English)}. \emph{International Review of Economics and Finance}, in press. (with Tae-Seok Jang. First Author)\\
 \years{2026} \href{https://doi.org/10.21298/IJTHR.2026.10.40.5.107}{``Comparing the predictive power of SARIMA, SVR, and ElasticNet in forecasting foreign tourist arrivals to Jeju Island'' (Korean)}. \emph{International Journal of Tourism and Hospitality Research}, 40(5), 107--124. (with Sookyung Park. First Author)\\
 \years{2025} \href{https://doi.org/10.25055/JKSRNT.2025.16.3.89}{``The Impact of Messaging on the Relationship Between COVID-19 and Perceptions of Tobacco Smoking'' (Korean)}. \emph{Journal of the Korean Society for Research on Nicotine and Tobacco (JKSRNT)}, 16(3), 89--96. (with Sungkyu Lee, Jinyoung Kim, Kyubum Moon. First Author)\\
@@ -173,50 +105,25 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 \years{2019} \href{https://link.springer.com/article/10.1007/s10614-017-9705-5}{``Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach'' (English)}. \emph{Computational Economics}, 54, 245. (with Tae-Seok Jang. First Author)\\
 \years{2018} \href{https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002375699}{``The Effect of Environment and Reward on Participation Motivation in Economic Experiments'' (Korean)}. \emph{Journal of Economics Education}, 25(2), 127--156. (with Woojin Shin. First Author)\\
 \years{2016} \href{https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002118543}{``Public R\&D Expenditure Framework and Dynamics of Technology Enhancement: Based on the Agent-Based Simulation'' (Korean)}. \emph{The Journal of Business and Economics}, 32(2), 227--255. (with Nam-Hyung Lee, Young-Jun Kang, Eun-Cheol Choi, Ah-Mi Kim. Corresponding Author)\\
-\years{2016}\href{https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164687}{``Partisan Trading in an Election Prediction Market: A Report on the 2012 Presidential Election Stock Market'' (Korean)}. \emph{Journal of Korean Politics}, 25(3), 197--223. (with Won-ho Park, Kyu S. Hahn, T.K. Ahn. First Author)
-%
-
-
-%------------------------------------------------
-
+\years{2016} \href{https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164687}{``Partisan Trading in an Election Prediction Market: A Report on the 2012 Presidential Election Stock Market'' (Korean)}. \emph{Journal of Korean Politics}, 25(3), 197--223. (with Won-ho Park, Kyu S. Hahn, T.K. Ahn. First Author)
 
 \subsection*{Book Chapters}
-
-% (역서)소셜리스트 레지스터
 \years{2014} \href{http://www.springer.com/us/book/9781461461692}{``NetMiner'' (English)}, in Alhajj, Reda, Rokne, Jon (Eds.), \textit{Encyclopedia of Social Network Analysis and Mining}, Springer-Verlag, NY, ISBN 978-1-4614-6169-2 (with Ghi-Hoon Ghim, Jeonsu Seo)\\
 
-%------------------------------------------------
-
 \subsection*{Magazine Articles}
-
-\years{2017}
-\href{http://futures.kaist.ac.kr/center05/periodical/view/tableid/periodical/id/384}{``How to predict US presidential election'' (Korean)}, \emph{See Futures} Spring 2017\\
+\years{2017} \href{http://futures.kaist.ac.kr/center05/periodical/view/tableid/periodical/id/384}{``How to predict US presidential election'' (Korean)}, \emph{See Futures} Spring 2017\\
 \years{2015} \href{http://webzine.kps.or.kr/?now_url=../contents/data/webzine/webzine/14762088365.pdf}{``On the Mechanics of the Political Prediction Market'' (Korean)}, \emph{Physics \& High Technology} Jan/Feb 2015 (with T.K. Ahn)\\
 
 \subsection*{Conference Participations}
-
-\years{2026}
-``Advancing Inbound Tourism Demand Forecasting for Jeju, Korea: A Comparison of Time-Series, Machine-Learning, and LLM Models'' (Korean), 2026 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session). (with Sookyung Park)\\
-\years{2025}
-``The Current Status and Development Direction of the Jeju Space Industry'' (Korean), 10th NanoSat Workshop\\
-\years{2024}
-``Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited'' (English), East Asia Game Theory Conference (EAGT 2024). (with Tae-Seok Jang)\\
-\years{2024}
-``Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited'', Korean Social and Economic Studies Association 2024 Spring Conference\\
-\years{2023}
-``The Effect of Messages on the Valuation of Local Currency by Incentive Payment Method'' (Korean), 2023 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session). (co-presented)\\
-\years{2023}
-``A Macroeconomic Uncertainty Index Derived from Changes in the Relationship between Exchange Rates and Macro Fundamentals'' (Korean), 2023 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session). (with Sookyung Park)\\
-\years{2020}
-\href{https://www.dropbox.com/s/frw2wreosoyt7zd/coopedu_ksesa.pdf?dl=0}{``Socio-economic Value of Cooperative Alternative Education Measured by the Trust Game'' (Korean)}, Korean Social and Economic Studies Association 2020 Fall Conference\\
-\years{2018}
-\href{http://ames.sogang.ac.kr/dwonload/pdf/paper_399.pdf}{``Dynamics in Repeated Game with
-Cumulative Payoff and Portfolio Strategy:
-Hawk-Dove and Public Goods Game''}, AMES 2018\\
-\years{2018}
-\href{https://editorialexpress.com/cgi-bin/conference/download.cgi?db_name=SCW2018&paper_id=269}{``Dynamics in Repeated Game with
-Cumulative Payoff and Portfolio Strategy:
-Hawk-Dove and Public Goods Game''}, SSCW 2018\\
+\years{2026} ``Advancing Inbound Tourism Demand Forecasting for Jeju, Korea: A Comparison of Time-Series, Machine-Learning, and LLM Models'' (Korean), 2026 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session). (with Sookyung Park)\\
+\years{2025} ``The Current Status and Development Direction of the Jeju Space Industry'' (Korean), 10th NanoSat Workshop\\
+\years{2024} ``Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited'' (English), East Asia Game Theory Conference (EAGT 2024). (with Tae-Seok Jang)\\
+\years{2024} ``Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited'', Korean Social and Economic Studies Association 2024 Spring Conference\\
+\years{2023} ``The Effect of Messages on the Valuation of Local Currency by Incentive Payment Method'' (Korean), 2023 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session). (co-presented)\\
+\years{2023} ``A Macroeconomic Uncertainty Index Derived from Changes in the Relationship between Exchange Rates and Macro Fundamentals'' (Korean), 2023 Korea's Allied Economic Associations Annual Meeting (Korean Social and Economic Studies Association session). (with Sookyung Park)\\
+\years{2020} \href{https://www.dropbox.com/s/frw2wreosoyt7zd/coopedu_ksesa.pdf?dl=0}{``Socio-economic Value of Cooperative Alternative Education Measured by the Trust Game'' (Korean)}, Korean Social and Economic Studies Association 2020 Fall Conference\\
+\years{2018} \href{http://ames.sogang.ac.kr/dwonload/pdf/paper_399.pdf}{``Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game''}, AMES 2018\\
+\years{2018} \href{https://editorialexpress.com/cgi-bin/conference/download.cgi?db_name=SCW2018&paper_id=269}{``Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game''}, SSCW 2018\\
 \years{2016} \href{http://spsm.snu.ac.kr/namun/papers/abm.pdf}{``Agent-based Models in Economics'' (Korean)}, 2016 Korea's Allied Economic Associations Annual Meeting\\
 \years{2014} \href{https://www.dropbox.com/s/5i99u86w7dkxgsb/tobacco_2014_KIPF_draft.pdf?dl=0}{``Consumption Model for Tobacco'' (Korean)}, 2014 Korea Institute of Public Finance Conference\\
 \years{2014} \href{https://www.dropbox.com/s/kaiys8aoqhgvn6f/inv_2014s.pdf?dl=0}{``On Monetary and Credit Rewards in the Web-based Class Experiment'' (Korean)}, 2014 Korean Econometric Society Summer Conference\\
@@ -229,7 +136,6 @@ Hawk-Dove and Public Goods Game''}, SSCW 2018\\
 \years{2010} \href{https://www.dropbox.com/s/qejr4lf2klroa7d/draft%2811.04.19%29.pdf?dl=0}{``What makes the open source software development sustainable?: Agent based model on two conjectures'' (English)}, The 4th FLOSS International Workshop on Free/Libre/Open Source Software. (with Namhyung Lee)\\
 
 \subsection*{Jeju Institute Study Reports (PM)}
-
 \years{2026} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4142}{``A Study on a Research Support Platform for Innovating the Capabilities of the Jeju Institute'' (Korean)}, The Jeju Institute\\
 \years{2026} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4045}{``A Study on Improving Jeju's Sustainable Development Evaluation System'' (Korean)}, The Jeju Institute\\
 \years{2025} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#3959}{``Innovation Direction for Jeju Public Services in the Era of Generative AI'' (Korean)}, The Jeju Institute\\
@@ -247,7 +153,6 @@ Hawk-Dove and Public Goods Game''}, SSCW 2018\\
 \years{2021} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#3190}{``Analysis of Jeju's Artificial Intelligence Industry Ecosystem and Policy Recommendations'' (Korean)}, The Jeju Institute\\
 
 \subsection*{Jeju Institute Policy Issue Briefs (PM)}
-
 \years{2026} \href{https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4155}{``The 2028 G20 Summit: Why It Should Be Jeju'' (Korean)}, Jeju Institute Policy Issue Brief No. 428 (with Bong-Hyun Ko)\\
 \years{2026} \href{https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4146}{``Economic Ripple Effects of Jeju City's 2025 Festival Programs and Implications'' (Korean)}, Jeju Institute Policy Issue Brief No. 429 (co-authored)\\
 \years{2026} \href{https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4062}{``Global AI Hub: Why Jeju Is Ready'' (Korean)}, Jeju Institute Policy Issue Brief No. 422\\
@@ -257,7 +162,6 @@ Hawk-Dove and Public Goods Game''}, SSCW 2018\\
 \years{2021} \href{https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#3138}{``First-year Progress and Future Direction of the Jeju Digital New Deal'' (Korean)}, Jeju Institute Policy Issue Brief No. 356 (with Young-Jun Kang)\\
 
 \subsection*{Jeju Institute Collaborative Studies}
-
 \years{2026} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4037}{``Economic Impact Analysis and Performance Assessment of Seogwipo City Festival Programs'' (Korean)}, The Jeju Institute (Co-PI)\\
 \years{2026} \href{https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4064}{``Outcomes and Implications of the 21st Jeju Forum'' (Korean)}, Jeju Institute Policy Issue Brief No. 420 (Co-author)\\
 \years{2026} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#4052}{``Diagnosing the Structure of the Jeju Tourism Market and Redesigning Policy Directions'' (Korean)}, The Jeju Institute (Co-researcher)\\
@@ -267,7 +171,6 @@ Hawk-Dove and Public Goods Game''}, SSCW 2018\\
 \years{2022} \href{https://www.jri.re.kr/publication/studyReport?searchType=re_subject&searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4\#3368}{``Smart Grid: Status and the Road Ahead'' (Korean)}, The Jeju Institute (Co-researcher)\\
 
 \subsection*{Research Projects}
-
 \years{2020} ``Analysis of Vaccination Status by Region and Plans to Activate Vaccination Using Vaccination Computerized Registration Data'', Korea Disease Control and Prevention Agency, KRW 30M, Co-investigator\\
 \years{2020} ``Policy Effects Research for Improving Public Awareness of New SW Technologies'', Software Policy \& Research Institute, KRW 30M, Co-investigator\\
 \years{2020} ``The Role and Tasks of the Seoul Metropolitan Council in the Post-COVID Era from a Behavioral Economics Perspective'', Seoul Metropolitan Council, KRW 29M, PI\\
@@ -281,17 +184,13 @@ Hawk-Dove and Public Goods Game''}, SSCW 2018\\
 \years{2018} ``Improving Seoul's Environmental and Energy Policies through Behavioral Economics Experiments'', Seoul Institute, KRW 14.3M, PI\\
 \years{2017} \href{https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07577597}{``A Study on the Operating Status and Improvement of the Complaint System''}, Korean Institute of Criminology, KRW 6M, Co-investigator\\
 
-%----------------------------------------------------------------------------------------
-
 \section*{Professional Activities}
 
 \subsection*{Policy Advisory \& Committees}
-
 \years{2026} Member, Software Project Task Review Committee, Jeju Special Self-Governing Province (Sessions 1--7)\\
 \years{2026} Member, Working Group on Security Token Business Strategy for Jeju, Jeju Special Self-Governing Province\\
 
 \subsection*{Invited Talks \& Panels}
-
 \years{2026} Presenter, 2026 Regional Economy Seminar ``AI Transition and the Jeju Economy'' (Bank of Korea Jeju Branch, Jeju Chamber of Commerce and Industry, The Jeju Institute)\\
 \years{2026} Discussant, Policy Seminar on Jeju's Sustainable Future Development (Jeju Provincial Council research group, Jeju World Future Development Forum)\\
 \years{2025} Presenter, Seoul Shinmun Jeju Youth Forum, ``Space Industry Development and Youth Inflow''\\
@@ -301,24 +200,16 @@ Hawk-Dove and Public Goods Game''}, SSCW 2018\\
 \years{2022} Opening Remarks \& Discussant, 17th Jeju Forum session ``Jeju's Space Industry from the Perspective of Future Industries''\\
 
 \subsection*{Peer Review}
-
 \years{2024--2025} Reviewer, \emph{Review of Social and Economic Studies} (Korean Social and Economic Studies Association)\\
 
 \section*{Skills \& Tools}
-
 Python, R, PyTorch, oTree, NetLogo. \quad GitHub: \url{https://github.com/z0nam}
+
 
 \vfill{} % Whitespace before final footer
 
-%----------------------------------------------------------------------------------------
-%	FINAL FOOTER
-%----------------------------------------------------------------------------------------
-
 \begin{center}
-{\scriptsize Last updated: \today%\- •\- \href{http://www.LaTeXTemplates.com}{http://www.LaTeXTemplates.com}
-} % Any final footer text such as a URL to the latest version of your CV, last updated date, compiled in XeTeX, etc
+{\scriptsize Last updated: \today}
 \end{center}
-
-%----------------------------------------------------------------------------------------
 
 \end{document}
