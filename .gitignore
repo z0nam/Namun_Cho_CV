@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.run.xml
+*.bcf
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# tex4ht artifacts
+*.4ct
+*.4tc
+*.idv
+*.lg
+*.tmp
+*.xref
+
+# Editor / tooling
+.vscode/
+*.icloud
+.namun_cv.lb
+*.lb
+namun_cv_pic.*
+
+# Personal images (passport photo etc.) — do NOT commit
+*.jpg
+*.jpeg
+*.png
+
+# Certifications (private)
+certification_files/
+
+# Misc
+*.gz
+
+# Python venv (make 가 만든다)
+.venv/
+__pycache__/

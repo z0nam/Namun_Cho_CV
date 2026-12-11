@@ -1,0 +1,139 @@
+<!doctype html>
+<!-- GENERATED FILE — 직접 수정하지 마세요. cv.yaml 을 고친 뒤 `make gen`. (tools/build.py · templates/index.html.in) -->
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@TITLE_KO@@</title>
+<meta name="description" content="Namun Cho (조남운) — Associate Research Fellow, The Jeju Institute. Curriculum vitae.">
+<link rel="canonical" href="@@SITE@@">
+<meta name="color-scheme" content="light dark">
+<style>
+:root {
+  --bg: #fdfcfa; --fg: #1d1d1f; --muted: #6b6b70; --rule: #e3e1dc;
+  --accent: #1f4e8c; --chip: #f1efea; --btn-fg: #fff;
+  --serif: "Iowan Old Style", "Hoefler Text", "Nanum Myeongjo", "AppleMyungjo", "Noto Serif KR", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #16171a; --fg: #e6e4df; --muted: #9a9aa0; --rule: #2e3036;
+    --accent: #8db4ec; --chip: #24262b; --btn-fg: #111;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #16171a; --fg: #e6e4df; --muted: #9a9aa0; --rule: #2e3036;
+  --accent: #8db4ec; --chip: #24262b; --btn-fg: #111;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 var(--serif); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 16px 64px; }
+
+.bar { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); font-family: var(--sans); }
+.bar .wrap { display: flex; align-items: center; gap: 8px; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
+.bar .grow { flex: 1; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; }
+.seg button { font: 500 14px var(--sans); color: var(--muted); background: none; border: 0; padding: 6px 14px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.btn { font: 600 14px var(--sans); background: var(--accent); color: var(--btn-fg); border-radius: 999px; padding: 7px 16px; }
+.btn:hover { text-decoration: none; opacity: .9; }
+
+.masthead { padding: 40px 0 8px; }
+.masthead h1 { font-weight: 500; font-size: clamp(28px, 5vw, 38px); line-height: 1.2; margin: 0 0 14px; letter-spacing: -0.01em; }
+.masthead p { margin: 2px 0; color: var(--muted); }
+.masthead .aff { color: var(--fg); }
+
+h2 { font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .12em; color: var(--muted);
+  border-bottom: 1px solid var(--rule); padding-bottom: 6px; margin: 44px 0 14px; }
+h3 { font: 600 15px var(--sans); margin: 26px 0 8px; }
+section, h3 { scroll-margin-top: 64px; }
+
+ol.entries, ul.plain { list-style: none; margin: 0; padding: 0; }
+ol.entries li { display: grid; grid-template-columns: 104px 1fr; gap: 12px; padding: 5px 0; }
+ol.entries .yr { font: 14px/1.75 var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
+ol.entries .role { font: 600 13px var(--sans); color: var(--muted); margin-right: 4px; }
+ul.plain li { padding: 3px 0; }
+ul.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+ul.tags li { font: 14px var(--sans); background: var(--chip); border-radius: 6px; padding: 3px 10px; }
+dl.skills { margin: 0; }
+dl.skills dt { font: 600 15px var(--sans); margin-top: 10px; }
+dl.skills dd { margin: 4px 0 0; }
+dl.skills ul { margin: 0; padding-left: 1.2em; }
+dl.skills li { margin: 3px 0; }
+p.gh { margin-top: 12px; }
+a.pdf { font: 600 11px var(--sans); border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; margin-left: 4px; vertical-align: 1px; }
+cite { font-style: italic; }
+
+footer { margin-top: 56px; padding-top: 14px; border-top: 1px solid var(--rule); font: 13px var(--sans); color: var(--muted); }
+
+/* 언어 전환: 두 판을 모두 싣고 하나만 보인다 */
+html[data-lang="ko"] [data-lang="en"], html[data-lang="en"] [data-lang="ko"] { display: none !important; }
+
+@media (max-width: 560px) {
+  body { font-size: 15px; }
+  ol.entries li { grid-template-columns: 1fr; gap: 0; padding: 7px 0; }
+  ol.entries .yr { font-size: 13px; line-height: 1.4; }
+  .masthead { padding-top: 24px; }
+}
+@media print {
+  .bar { display: none; }
+  body { background: #fff; color: #000; }
+}
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="toolbar">
+  <div class="wrap">
+    <div class="seg" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ko" aria-pressed="true">한국어</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+    </div>
+    <span class="grow"></span>
+    <a class="btn" data-lang="ko" href="@@PDF_KO@@" download>PDF 다운로드</a>
+    <a class="btn" data-lang="en" href="@@PDF_EN@@" download>Download PDF</a>
+  </div>
+</nav>
+<main class="wrap">
+@@ARTICLE_KO@@
+@@ARTICLE_EN@@
+<footer>
+  <span data-lang="ko">최종 갱신</span><span data-lang="en">Last updated</span>:
+  <time id="updated" datetime="@@UPDATED@@">@@UPDATED@@</time>
+  · <a href="https://github.com/z0nam/Namun_Cho_CV">source</a>
+</footer>
+</main>
+<script>
+(function () {
+  var root = document.documentElement;
+  var titles = { ko: "@@TITLE_KO@@", en: "@@TITLE_EN@@" };
+  function store(v) { try { localStorage.setItem("cv-lang", v); } catch (e) {} }
+  function stored() { try { return localStorage.getItem("cv-lang"); } catch (e) { return null; } }
+  function set(lang, save) {
+    if (lang !== "ko" && lang !== "en") lang = "ko";
+    root.setAttribute("data-lang", lang);
+    root.lang = lang;
+    document.title = titles[lang];
+    document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-set-lang") === lang));
+    });
+    if (save) {
+      store(lang);
+      var u = new URL(location.href);
+      u.searchParams.set("lang", lang);
+      history.replaceState(null, "", u);
+    }
+  }
+  var q = new URLSearchParams(location.search).get("lang");
+  var nav = (navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en";
+  set(q || stored() || nav, false);
+  document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+    b.addEventListener("click", function () { set(b.getAttribute("data-set-lang"), true); });
+  });
+})();
+</script>
+</body>
+</html>

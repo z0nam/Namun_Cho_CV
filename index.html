@@ -1,0 +1,475 @@
+<!doctype html>
+<!-- GENERATED FILE — 직접 수정하지 마세요. cv.yaml 을 고친 뒤 `make gen`. (tools/build.py · templates/index.html.in) -->
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조남운 — CV</title>
+<meta name="description" content="Namun Cho (조남운) — Associate Research Fellow, The Jeju Institute. Curriculum vitae.">
+<link rel="canonical" href="https://z0nam.github.io/Namun_Cho_CV/">
+<meta name="color-scheme" content="light dark">
+<style>
+:root {
+  --bg: #fdfcfa; --fg: #1d1d1f; --muted: #6b6b70; --rule: #e3e1dc;
+  --accent: #1f4e8c; --chip: #f1efea; --btn-fg: #fff;
+  --serif: "Iowan Old Style", "Hoefler Text", "Nanum Myeongjo", "AppleMyungjo", "Noto Serif KR", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #16171a; --fg: #e6e4df; --muted: #9a9aa0; --rule: #2e3036;
+    --accent: #8db4ec; --chip: #24262b; --btn-fg: #111;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #16171a; --fg: #e6e4df; --muted: #9a9aa0; --rule: #2e3036;
+  --accent: #8db4ec; --chip: #24262b; --btn-fg: #111;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 var(--serif); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 16px 64px; }
+
+.bar { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); font-family: var(--sans); }
+.bar .wrap { display: flex; align-items: center; gap: 8px; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
+.bar .grow { flex: 1; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; }
+.seg button { font: 500 14px var(--sans); color: var(--muted); background: none; border: 0; padding: 6px 14px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.btn { font: 600 14px var(--sans); background: var(--accent); color: var(--btn-fg); border-radius: 999px; padding: 7px 16px; }
+.btn:hover { text-decoration: none; opacity: .9; }
+
+.masthead { padding: 40px 0 8px; }
+.masthead h1 { font-weight: 500; font-size: clamp(28px, 5vw, 38px); line-height: 1.2; margin: 0 0 14px; letter-spacing: -0.01em; }
+.masthead p { margin: 2px 0; color: var(--muted); }
+.masthead .aff { color: var(--fg); }
+
+h2 { font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .12em; color: var(--muted);
+  border-bottom: 1px solid var(--rule); padding-bottom: 6px; margin: 44px 0 14px; }
+h3 { font: 600 15px var(--sans); margin: 26px 0 8px; }
+section, h3 { scroll-margin-top: 64px; }
+
+ol.entries, ul.plain { list-style: none; margin: 0; padding: 0; }
+ol.entries li { display: grid; grid-template-columns: 104px 1fr; gap: 12px; padding: 5px 0; }
+ol.entries .yr { font: 14px/1.75 var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
+ol.entries .role { font: 600 13px var(--sans); color: var(--muted); margin-right: 4px; }
+ul.plain li { padding: 3px 0; }
+ul.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+ul.tags li { font: 14px var(--sans); background: var(--chip); border-radius: 6px; padding: 3px 10px; }
+dl.skills { margin: 0; }
+dl.skills dt { font: 600 15px var(--sans); margin-top: 10px; }
+dl.skills dd { margin: 4px 0 0; }
+dl.skills ul { margin: 0; padding-left: 1.2em; }
+dl.skills li { margin: 3px 0; }
+p.gh { margin-top: 12px; }
+a.pdf { font: 600 11px var(--sans); border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; margin-left: 4px; vertical-align: 1px; }
+cite { font-style: italic; }
+
+footer { margin-top: 56px; padding-top: 14px; border-top: 1px solid var(--rule); font: 13px var(--sans); color: var(--muted); }
+
+/* 언어 전환: 두 판을 모두 싣고 하나만 보인다 */
+html[data-lang="ko"] [data-lang="en"], html[data-lang="en"] [data-lang="ko"] { display: none !important; }
+
+@media (max-width: 560px) {
+  body { font-size: 15px; }
+  ol.entries li { grid-template-columns: 1fr; gap: 0; padding: 7px 0; }
+  ol.entries .yr { font-size: 13px; line-height: 1.4; }
+  .masthead { padding-top: 24px; }
+}
+@media print {
+  .bar { display: none; }
+  body { background: #fff; color: #000; }
+}
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="toolbar">
+  <div class="wrap">
+    <div class="seg" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ko" aria-pressed="true">한국어</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+    </div>
+    <span class="grow"></span>
+    <a class="btn" data-lang="ko" href="namun_cv.pdf" download>PDF 다운로드</a>
+    <a class="btn" data-lang="en" href="namun_cv_en.pdf" download>Download PDF</a>
+  </div>
+</nav>
+<main class="wrap">
+<article class="cv" lang="ko" data-lang="ko">
+<header class="masthead">
+<h1>조남운 (趙南雲, Namun Cho)</h1>
+<p class="aff">제주연구원 (지속성장연구실 / AI데이터연구지원센터)<br>The Jeju Institute</p>
+<p class="addr">제주특별자치도 제주시 아연로 253 (우:63147)</p>
+<p class="contact"><a href="mailto:namun@ji.re.kr">namun@ji.re.kr</a> · <a href="mailto:namun.cho@gmail.com">namun.cho@gmail.com</a> · <a href="https://github.com/z0nam">GitHub</a></p>
+</header>
+<section id="position-ko"><h2>현재 직위</h2>
+<ul class="plain">
+<li><strong>부연구위원</strong>, 제주연구원 (지속성장연구실 / AI데이터연구지원센터)</li>
+<li><strong>박사과정</strong>, 제주대학교 공과대학 인공지능학과 (2025.09–현재)</li>
+</ul>
+</section>
+<section id="interests-ko"><h2>관심분야</h2>
+<ul class="tags"><li>Computational Economics</li><li>Experimental Economics</li><li>Evolutionary Game Theory</li><li>Agent-based Model</li><li>Deep Reinforcement Learning</li><li>AI Policy</li></ul>
+</section>
+<section id="education-ko"><h2>학력 및 경력</h2>
+<ol class="entries" data-count="10">
+<li><span class="yr">2001</span><span class="txt"><span class="role">학사</span> 서울대학교 컴퓨터공학과</span></li>
+<li><span class="yr">2006</span><span class="txt"><span class="role">석사</span> 고려대학교 경제학과</span></li>
+<li><span class="yr">2012</span><span class="txt"><span class="role">박사</span> 고려대학교 경제학과</span></li>
+<li><span class="yr">2012</span><span class="txt"><span class="role">위촉 연구원</span> <a href="http://isdpr.org">서울대학교 사회발전연구소 Social Network Computing Center</a></span></li>
+<li><span class="yr">2013</span><span class="txt"><span class="role">박사후 연구원</span> <a href="http://cdj.snu.ac.kr">분배정의와 사회통합 SSK 연구센터</a></span></li>
+<li><span class="yr">2016</span><span class="txt"><span class="role">연구원</span> <a href="http://kor.kias.re.kr">한국고등과학원 초학제연구 프로그램 (게임이론)</a></span></li>
+<li><span class="yr">2017</span><span class="txt"><span class="role">연수연구원</span> <a href="http://devsocial.snu.kr/ier">서울대학교 경제연구소</a></span></li>
+<li><span class="yr">2018–2021</span><span class="txt"><span class="role">수석연구원</span> <a href="http://kberi.wordpress.com">한국행동경제학연구소</a></span></li>
+<li><span class="yr">2021–현재</span><span class="txt"><span class="role">부연구위원</span> <a href="https://www.jri.re.kr">제주연구원</a> (지속성장연구실 / AI데이터연구지원센터)</span></li>
+<li><span class="yr">2025–현재</span><span class="txt"><span class="role">박사과정</span> 제주대학교 공과대학 인공지능학과</span></li>
+</ol>
+</section>
+<section id="publications-ko"><h2>주요 연구실적</h2>
+<ol class="entries" data-count="1">
+<li><span class="yr">2012</span><span class="txt"><a href="http://spsm.snu.ac.kr/namun/papers/phDdraft.full.pdf">“Three Essays in the Computational and Experimental Economics”</a>, <em>PhD Dissertation</em></span></li>
+</ol>
+<h3 id="journal-ko">학술지 논문</h3>
+<ol class="entries" data-count="11">
+<li><span class="yr">2026</span><span class="txt"><a href="https://doi.org/10.1016/j.iref.2026.106063">“Financial fragility, structural instability, and portfolio investment: Evolutionary dynamics revisited”</a>. <em>International Review of Economics and Finance</em>, 112, 106063. (장태석과 함께 씀 (제1저자))</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://doi.org/10.21298/IJTHR.2026.10.40.5.107">“제주 외국인 관광수요의 예측력 비교: SARIMA, SVR, ElasticNet을 중심으로”</a>. <em>관광연구저널</em>, 40(5), 107–124. (박수경과 함께 씀 (제1저자))</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://doi.org/10.25055/JKSRNT.2025.16.3.89">“코로나19와 흡연의 관계에 대한 메시지가 흡연자의 담배 인식에 미치는 영향”</a>. <em>대한금연학회지 (JKSRNT)</em>, 16(3), 89–96. (이성규, 김진영, 문규범과 함께 씀 (제1저자))</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://doi.org/10.5392/JKCA.2025.25.09.526">“공적보조금이 농가부채 개선에 미치는 영향 분석”</a>. <em>한국콘텐츠학회논문지</em>, 25(9), 526–. (주현정과 함께 씀 (교신저자))</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://doi.org/10.47520/jjs.2025.64.273">“제주지역 아동건강체험활동비 지원의 단기효과와 경제효과 분석”</a>. <em>濟州島硏究</em>, 64, 273–295. (김은정과 함께 씀 (교신저자))</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://doi.org/10.37103/KAPP.27.1.5">“고향사랑기부제 기부 의향에 대한 메시지 프레이밍 효과 연구”</a>. <em>재정정책논집</em>, 27(1), 153–172. (주현정과 함께 씀 (제1저자))</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://doi.org/10.20436/OEJ.27.4.0053">“인공지능과 질서경제학적 숙고: 심층 Q-네트워크를 중심으로”</a>. <em>질서경제저널</em>, 27(4), 53–68. (장태석과 함께 씀 (제1저자))</span></li>
+<li><span class="yr">2019</span><span class="txt"><a href="https://link.springer.com/article/10.1007/s10614-017-9705-5">“Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach” (자산시장 변동성과 새 케인지언 거시경제학: 게임이론적 접근)</a>. <em>Computational Economics</em>, 54, 245. (장태석과 함께 씀 (제1저자))</span></li>
+<li><span class="yr">2018</span><span class="txt"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002375699">“경제 실험의 환경 및 보상이 참여 동기에 미치는 영향”</a>. <em>경제교육연구</em>, 25(2), 127–156. (신우진과 함께 씀 (제1저자))</span></li>
+<li><span class="yr">2016</span><span class="txt"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002118543">“행위자 기반 시뮬레이션을 통한 공공 연구개발비 지출 제도 비교 연구”</a>. <em>산업혁신연구</em>, 32(2), 227–255. (이남형, 강영준, 최은철, 김아미와 함께 씀 (교신저자))</span></li>
+<li><span class="yr">2016</span><span class="txt"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164687">“선거예측시장에서의 당파적 거래: 2012 대선 주식시장에 대한 보고”</a>. <em>한국정치연구</em>, 25(3), 197–223. (박원호, 한규섭, 안도경과 함께 씀 (제1저자))</span></li>
+</ol>
+<h3 id="book-ko">저서 / 단행본 챕터</h3>
+<ol class="entries" data-count="1">
+<li><span class="yr">2014</span><span class="txt"><a href="http://www.springer.com/us/book/9781461461692">“NetMiner” (넷마이너)</a>, in Alhajj, Reda, Rokne, Jon (Eds.), <cite>Encyclopedia of Social Network Analysis and Mining (사회연결망분석과 데이터마이닝 백과사전)</cite>, Springer-Verlag, NY, ISBN 978-1-4614-6169-2 (with Ghi-Hoon Ghim, Jeonsu Seo)</span></li>
+</ol>
+<h3 id="magazine-ko">잡지 기고</h3>
+<ol class="entries" data-count="2">
+<li><span class="yr">2017</span><span class="txt"><a href="http://futures.kaist.ac.kr/center05/periodical/view/tableid/periodical/id/384">“미국은 대선을 어떻게 예측하는가”</a>, <em>See Futures</em> 2017년 봄호</span></li>
+<li><span class="yr">2015</span><span class="txt"><a href="http://webzine.kps.or.kr/?now_url=../contents/data/webzine/webzine/14762088365.pdf">“정치예측시장의 작동원리”</a>, <em>물리학과 첨단기술</em> 2015년 1/2월호 (안도경과 함께 씀)</span></li>
+</ol>
+<h3 id="conference-ko">학술대회 발표</h3>
+<ol class="entries" data-count="19">
+<li><span class="yr">2026</span><span class="txt">“대한민국 제주지역 외래관광객 수요예측의 고도화: 시계열, 머신러닝, LLM을 활용한 모형 예측력 비교연구”, 2026년 경제학 공동학술대회 (한국사회경제학회 세션). (박수경과 함께 씀)</span></li>
+<li><span class="yr">2025</span><span class="txt">“제주의 우주산업 현황과 발전방향”, 제10회 초소형위성워크샵 <a class="pdf" href="papers/conference/2025_NanoSat_Workshop_Cho_JejuSpaceIndustry.pdf">PDF</a></span></li>
+<li><span class="yr">2024</span><span class="txt">“Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited”, East Asia Game Theory Conference (EAGT 2024). (장태석과 함께 씀) <a class="pdf" href="papers/conference/2024_EAGT_Cho_Jang_EvoDyn.pdf">PDF</a></span></li>
+<li><span class="yr">2024</span><span class="txt">“Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited”, 한국사회경제학회 2024년 봄 학술대회 <a class="pdf" href="papers/conference/2024_KAPE_Cho_Jang_EvoDyn.pdf">PDF</a></span></li>
+<li><span class="yr">2023</span><span class="txt">“지역화폐의 인센티브 지급방식에 따른 가치평가에 메시지가 미치는 영향”, 2023년 경제학 공동학술대회 (한국사회경제학회 세션). (김건호와 함께 씀)</span></li>
+<li><span class="yr">2023</span><span class="txt">“환율과 거시 펀더멘털과의 관계 변화로 도출한 거시 불확실성 지표”, 2023년 경제학 공동학술대회 (한국사회경제학회 세션). (박수경과 함께 씀)</span></li>
+<li><span class="yr">2020</span><span class="txt"><a href="https://www.dropbox.com/s/frw2wreosoyt7zd/coopedu_ksesa.pdf?dl=0">“신뢰게임으로 측정한 협동형 대안교육의 사회경제적 가치”</a>, 한국사회경제학회 2020년 가을 학술대회</span></li>
+<li><span class="yr">2018</span><span class="txt"><a href="http://ames.sogang.ac.kr/dwonload/pdf/paper_399.pdf">“Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game” (누적적 보상과 포트폴리오 전략 하에서의 반복게임 동학: 매-비둘기 게임과 공공재게임을 중심으로)</a>, AMES 2018</span></li>
+<li><span class="yr">2018</span><span class="txt"><a href="https://editorialexpress.com/cgi-bin/conference/download.cgi?db_name=SCW2018&amp;paper_id=269">“Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game” (누적적 보상과 포트폴리오 전략 하에서의 반복게임 동학: 매-비둘기 게임과 공공재게임을 중심으로)</a>, SSCW 2018</span></li>
+<li><span class="yr">2016</span><span class="txt"><a href="http://spsm.snu.ac.kr/namun/papers/abm.pdf">“경제학에서의 행위자기반모형: 소개와 전망”</a>, 2016년 경제학 공동 학술대회 (한국경제학사학회 세션)</span></li>
+<li><span class="yr">2014</span><span class="txt"><a href="https://www.dropbox.com/s/5i99u86w7dkxgsb/tobacco_2014_KIPF_draft.pdf?dl=0">“담배상품의 특수성을 감안한 소비모형 검토”</a>, 2014년 재정패널 학술대회</span></li>
+<li><span class="yr">2014</span><span class="txt">“느슨한 웹 기반 행동실험에서의 금전적 보상과 비금전적 보상에 관하여”, 2014년 계량경제학회 하계학술대회</span></li>
+<li><span class="yr">2014</span><span class="txt"><a href="https://www.dropbox.com/s/gshcjhu31guh5mv/mpsa_false_consensus_media_effect.pdf?dl=0">“A Media-based Explanation of the False Consensus Effect: Evidence from a Presidential Election Prediction Market” (허구적 일치성 효과에 대한 미디어 기반 해석: 대선 예측시장으로부터의 근거)</a>, Midwest Political Science Association (MPSA) 2014. (with Kyu S. Hahn, T.K. Ahn, Won-Ho Park and Hyeri Shin)</span></li>
+<li><span class="yr">2014</span><span class="txt"><a href="https://www.dropbox.com/s/qaq2p08mq5sn4tx/mpsa_partisan_trading_spsm_ver3.0.docx?dl=0">“Partisan Trading in a Presidential Election Prediction Market Experiment: The Case of 2012 Korean Presidential Election” (대선 예측시장에서 나타난 당파적 거래: 2012년 한국 대통령 선거 사례)</a>, MPSA 2014. (with Won-ho Park, TK Ahn, and Kyu S. Hahn)</span></li>
+<li><span class="yr">2013</span><span class="txt"><a href="https://www.dropbox.com/s/g37bsl1g2smuhb3/%5B%EB%8B%B4%EB%B0%B0%EA%B3%B5%EB%8F%99%EC%97%B0%EA%B5%AC%20%ED%95%99%ED%9A%8C%EB%B0%9C%ED%91%9C%EC%9B%90%EA%B3%A0%20%EC%B5%9C%EC%A2%85%EC%88%98%EC%A0%95%EB%B3%B8%5Dcho_go_kang%282013_10_10%29.pdf?dl=0">“담배가격 인상의 소득귀착효과 연구”</a>, 2013 재정학회 추계 학술대회. (강영준, 고제이와 함께 씀)</span></li>
+<li><span class="yr">2011</span><span class="txt"><a href="https://www.dropbox.com/s/u57gbzq66ourzb2/Draft120611_zn.pdf?dl=0">“최적 고속도로 요금 검토: 천안-논산과 대구-부산 구간을 중심으로”</a>, 2011년 경제학 공동 학술대회. (이남형, 김균과 함께 씀)</span></li>
+<li><span class="yr">2011</span><span class="txt">“상호의존적 기대하에서 정보의 역할: 행위자 기반 시뮬레이션”, 제6회 복잡계 컨퍼런스</span></li>
+<li><span class="yr">2010</span><span class="txt">“상호의존적 기대하에서 정보의 역할: 실험적 접근”, 제5회 복잡계 컨퍼런스</span></li>
+<li><span class="yr">2010</span><span class="txt"><a href="https://www.dropbox.com/s/qejr4lf2klroa7d/draft%2811.04.19%29.pdf?dl=0">“What makes the open source software development sustainable?: Agent based model on two conjectures” (무엇이 오픈 소스 소프트웨어 개발을 지속가능케 하는가? 두 가지 맥락에 대한 행위자기반모형)</a>, The 4th FLOSS International Workshop on Free/Libre/Open Source Software. (with Namhyung Lee)</span></li>
+</ol>
+<h3 id="jri_study-ko">제주연구원 연구보고서 (PM)</h3>
+<ol class="entries" data-count="15">
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4142">“제주연구원 역량 혁신을 위한 연구지원 플랫폼 연구”</a>, 제주연구원</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4045">“제주 지속가능발전 평가체계 개선 연구”</a>, 제주연구원</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3959">“생성형 인공지능 시대의 제주 공공서비스 혁신 방향”</a>, 제주연구원</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3960">“2026년 전국체전 및 전국장애인체전 개최로 인한 경제적 파급효과 분석”</a>, 제주연구원</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3803">“제주특별자치도 우주산업 육성 정책에 따른 경제적 효과 분석”</a>, 제주연구원</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3691">“제주 민간 주도 우주산업 발전 정책 연구”</a>, 제주연구원</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3685">“아동건강체험활동비 지원에 따른 정책효과 분석”</a>, 제주연구원</span></li>
+<li><span class="yr">2023</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3626">“제주고향사랑기부제 활성화를 위한 기초조사”</a>, 제주연구원</span></li>
+<li><span class="yr">2023</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3624">“제주 디지털 정보격차 현황과 개선전략 연구”</a>, 제주연구원</span></li>
+<li><span class="yr">2023</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3531">“제주형 데이터 센터 모델 연구”</a>, 제주연구원</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3391">“제3차 제주국제자유도시 종합계획 평가시스템 구축 연구”</a>, 제주연구원</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3371">“의회 회의록 작성을 위한 음성인식시스템 도입과 활용방안”</a>, 제주연구원</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3272">“제주 디지털 정책의 성공적 적용을 위한 리빙랩 사례 연구”</a>, 제주연구원</span></li>
+<li><span class="yr">2021</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3183">“국내외 지방 정부의 디지털 정책 현황과 제주도의 정책과제”</a>, 제주연구원</span></li>
+<li><span class="yr">2021</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3190">“제주도의 인공지능 산업 생태계 분석 및 정책방안 연구”</a>, 제주연구원</span></li>
+</ol>
+<h3 id="jri_brief-ko">제주연구원 정책이슈브리프 (PM)</h3>
+<ol class="entries" data-count="7">
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4155">“2028 G20 정상회의, 왜 제주여야 하는가”</a>, 제주연구원 정책이슈브리프 제428호 (고봉현과 함께 씀)</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4146">“2025년 제주시 축제사업의 경제적 파급효과와 시사점”</a>, 제주연구원 정책이슈브리프 제429호 (이중화와 함께 씀)</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4062">“글로벌 AI 허브, 제주가 준비된 이유”</a>, 제주연구원 정책이슈브리프 제422호</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3653">“고향사랑기부제 대안 성과지표에 기반한 지역 간 비교결과”</a>, 제주연구원 정책이슈브리프 제402호</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3642">“제주 증거 기반 정책의 방향성 모색”</a>, 제주연구원 정책이슈브리프 제399호</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3188">“제주 민간과학로켓 시험발사의 의의와 뉴 스페이스 시대의 당면 과제”</a>, 제주연구원 정책이슈브리프 제363호</span></li>
+<li><span class="yr">2021</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3138">“제주 디지털 뉴딜의 1차연도 진행 현황과 향후의 추진 방향”</a>, 제주연구원 정책이슈브리프 제356호 (강영준과 함께 씀)</span></li>
+</ol>
+<h3 id="jri_collab-ko">제주연구원 공동연구 참여</h3>
+<ol class="entries" data-count="7">
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4037">“서귀포시 축제사업의 경제적 효과 분석 및 성과진단 연구”</a>, 제주연구원 (이중화와 공동책임)</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4064">“제21회 제주포럼의 성과와 시사점”</a>, 제주연구원 정책이슈브리프 제420호 (이중화와 함께 씀)</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4052">“제주 관광시장 구조 진단 및 정책 방향 재설계”</a>, 제주연구원 (고태호 외 공동연구)</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4007">“제주 제조업 확대전략 연구”</a>, 제주연구원 (고봉현 외 공동연구)</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3981">“제주 우주산업 필요 인력양성과 지원방안 연구”</a>, 제주연구원 (이순국, 김신명, 홍광표와 함께 씀)</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3402">“빅데이터 기반 제주특별자치도 폐기물 자원 全단계 관리방안 연구”</a>, 제주연구원 (김현철 외 공동연구)</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3368">“스마트그리드 추진현황과 향후 과제”</a>, 제주연구원 (강영준 외 공동연구)</span></li>
+</ol>
+<h3 id="projects-ko">연구용역</h3>
+<ol class="entries" data-count="12">
+<li><span class="yr">2020</span><span class="txt">“예방접종 전산등록 자료를 활용한 지역별 예방접종 현황 분석 및 예방접종 활성화 방안”, 질병관리청, 30백만원, 공동연구자</span></li>
+<li><span class="yr">2020</span><span class="txt">“신SW기술 대국민 인식개선을 위한 정책효과 연구”, 소프트웨어정책연구소, 30백만원, 공동연구자</span></li>
+<li><span class="yr">2020</span><span class="txt"><a href="https://opengov.seoul.go.kr/research/22430087">“행동경제학 관점에서 본 포스트 코로나 시대의 서울시의회의 역할과 과제”</a>, 서울시의회, 29백만원, 연구책임자(PM)</span></li>
+<li><span class="yr">2020</span><span class="txt">“행동강화물품이 금연동기 강화 및 금연유지에 미치는 효과 분석”, 보건복지부, 연구비 55.7백만원, 연구책임자 (PM)</span></li>
+<li><span class="yr">2020</span><span class="txt"><a href="https://www.khealth.or.kr/board/view?pageNum=1&amp;rowCnt=10&amp;no1=508&amp;linkId=999939&amp;menuId=MENU00932&amp;schType=0&amp;schText=&amp;boardStyle=&amp;categoryId=&amp;continent=&amp;country=">“흡연이 노동력 상실에 미치는 영향과 정책방향 연구”</a>, 한국건강증진개발원 국가금연지원센터, 연구비 83.5백만원, 연구책임자(PM)</span></li>
+<li><span class="yr">2020</span><span class="txt"><a href="http://poll-mbc.co.kr">“2020 총선 여론조사를 조사하다”</a>, MBC 보도부, 개발비 4백만원, 개발책임자(PM)</span></li>
+<li><span class="yr">2019</span><span class="txt">“30세 이상 중장년층 헌혈 활성화를 위한 연구”, 대한적십자사 혈액관리본부, 연구비 45.1백만원, 연구책임자(PM)</span></li>
+<li><span class="yr">2019</span><span class="txt"><a href="https://opengov.seoul.go.kr/research/19072877">“부모협동형 대안교육기관의 현황과 제도적 개선방안 연구”</a>, 서울시의회 교육위원회, 연구비 21.4백만원, 연구책임자(PM)</span></li>
+<li><span class="yr">2019</span><span class="txt"><a href="https://women.na.go.kr:444/women/reference/reference01.do?mode=view&amp;articleNo=660628&amp;article.offset=0&amp;articleLimit=10">“행동경제학 관점에서 본 가부장제 인식 개선 방안”</a>, 국회 여성가족위원회, 연구비 10백만원, 연구책임자(PM)</span></li>
+<li><span class="yr">2018</span><span class="txt"><a href="https://opengov.seoul.go.kr/research/18947419">“행동경제학 실험을 통한 서울시 대시민 경제 및 복지 정책 제도 개선 또는 도출 연구”</a>, 서울연구원, 연구비 14.3백만원, 연구책임자(PM), 서울연구원 「행동경제학의 정책 활용방안」 수록</span></li>
+<li><span class="yr">2018</span><span class="txt"><a href="https://opengov.seoul.go.kr/research/18947419">“행동경제학 실험을 통한 서울시 환경 및 에너지 정책 제도 개선 또는 도출 연구”</a>, 서울연구원, 연구비 14.3백만원, 연구책임자(PM), 서울연구원 「행동경제학의 정책 활용방안」 수록</span></li>
+<li><span class="yr">2017</span><span class="txt"><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07577597">“고소제도의 운영현황과 개선방안에 관한 연구”</a>, 한국형사정책연구원, 연구비 6백만원, 공동연구원</span></li>
+</ol>
+</section>
+<section id="activities-ko"><h2>정책자문 및 대외활동</h2>
+<h3 id="advisory-ko">정책자문·위원회</h3>
+<ol class="entries" data-count="7">
+<li><span class="yr">2026</span><span class="txt">제주특별자치도 소프트웨어사업 과업심의위원회 심의위원 (제1–7차)</span></li>
+<li><span class="yr">2026</span><span class="txt">제주특별자치도 제주지역 토큰증권 사업화 전략 워킹그룹 위원</span></li>
+<li><span class="yr">2024</span><span class="txt">제주특별자치도 디지털 혁신전환 로드맵 수립 전문가 워킹그룹 위원</span></li>
+<li><span class="yr">2023</span><span class="txt">제주특별자치도 제주 데이터센터 구축 실무 워킹그룹 위원</span></li>
+<li><span class="yr">2023</span><span class="txt">제주테크노파크 제주 빅데이터 협의회 위원</span></li>
+<li><span class="yr">2022</span><span class="txt">제주테크노파크 “제주지역 과학기술 기반 치안문제해결 거버넌스 구축” 연구회 자문위원</span></li>
+<li><span class="yr">2022–2024</span><span class="txt">공공기관 제안서·사업 평가위원 (다수)</span></li>
+</ol>
+<h3 id="talks-ko">대외 발표·토론</h3>
+<ol class="entries" data-count="7">
+<li><span class="yr">2026</span><span class="txt">2026년 지역경제세미나 “AI 전환기, 제주경제에 미치는 영향과 향후 과제” (한국은행 제주본부·제주상공회의소·제주연구원), 주제발표</span></li>
+<li><span class="yr">2026</span><span class="txt">제주 미래지속발전 정책세미나 (제주특별자치도의회 미래제주환경도시발전연구회·제주세계미래발전포럼), 토론</span></li>
+<li><span class="yr">2025</span><span class="txt">서울신문 제주 청년포럼 “우주산업 발전과 청년유입효과”, 발표</span></li>
+<li><span class="yr">2025</span><span class="txt">과실연 AI 미래포럼 “지역속으로-제주”, 토론</span></li>
+<li><span class="yr">2024</span><span class="txt">고향사랑의 날 기념 지역경제활성화포럼 (한국지방행정연구원·행정안전부) “고향사랑기부제의 성과 지표 연구”, 발표</span></li>
+<li><span class="yr">2023</span><span class="txt">제주특별자치도 고향사랑기부제 활성화 방안 정책토론회, 발표·토론</span></li>
+<li><span class="yr">2022</span><span class="txt">제17회 제주포럼 “미래산업의 관점에서 본 제주 우주산업” 세션, 모두발언·토론</span></li>
+</ol>
+<h3 id="review-ko">학술 봉사</h3>
+<ol class="entries" data-count="1">
+<li><span class="yr">2026</span><span class="txt">한국사회경제학회 운영위원장 (2026.6–현재)</span></li>
+</ol>
+</section>
+<section id="skills-ko"><h2>기술 &amp; 도구</h2>
+<dl class="skills">
+<dt>연구 방법</dt>
+<dd>Econometric policy evaluation · Regional input-output impact analysis · Time-series &amp; ML forecasting · LLM agents &amp; retrieval-augmented systems · Online/lab experiments (oTree) · Agent-based modeling (NetLogo)</dd>
+<dt>AI 시스템·오픈소스 소프트웨어</dt>
+<dd><ul><li><a href="https://github.com/z0nam/korea-rio-mcp">korea-rio-mcp</a>: 한국은행 지역산업연관표 기반 지역경제 파급효과(생산·부가가치·취업 유발) 분석 MCP 서버 (2026년 제주연구원 과제 7건 활용)</li><li><a href="https://github.com/z0nam/hwp-agent">hwp-agent</a>: 한글(HWP/HWPX) 문서를 DOCX 변환 없이 원본 형식 그대로 AI로 변환·편집하는 도구</li><li><a href="https://github.com/jeju-inst/jaix-kit">JAIX (jaix-kit)</a>: 제주연구원 원내 AI 도구 배포 허브 (버전 고정 플러그인 목록·설치 도구)</li><li><a href="https://github.com/z0nam/rec2md">rec2md</a>: 녹음 파일을 화자 구분 녹취록·요약·양식 회의록으로 바꾸는 CLI·에이전트 스킬 (로컬 음성인식 우선)</li></ul></dd>
+</dl>
+<p class="gh">GitHub: <a href="https://github.com/z0nam">https://github.com/z0nam</a></p>
+</section>
+</article>
+<article class="cv" lang="en" data-lang="en">
+<header class="masthead">
+<h1>Namun Cho</h1>
+<p class="aff">The Jeju Institute<br>Sustainable Growth Division / AI Data Research Support Center</p>
+<p class="addr">253, Ayeon-ro, Jeju-si, Jeju-do 63147, Republic of Korea</p>
+<p class="contact"><a href="mailto:namun@ji.re.kr">namun@ji.re.kr</a> · <a href="mailto:namun.cho@gmail.com">namun.cho@gmail.com</a> · <a href="https://github.com/z0nam">GitHub</a></p>
+</header>
+<section id="position-en"><h2>Current Position</h2>
+<ul class="plain">
+<li><strong>Associate Research Fellow</strong>, The Jeju Institute (Sustainable Growth Division / AI Data Research Support Center)</li>
+<li><strong>Ph.D. Student</strong>, Department of Artificial Intelligence, College of Engineering, Jeju National University (Sept 2025–present)</li>
+</ul>
+</section>
+<section id="interests-en"><h2>Research Interests</h2>
+<ul class="tags"><li>Computational Economics</li><li>Experimental Economics</li><li>Evolutionary Game Theory</li><li>Agent-based Model</li><li>Deep Reinforcement Learning</li><li>AI Policy</li></ul>
+</section>
+<section id="education-en"><h2>Education &amp; Career</h2>
+<ol class="entries" data-count="10">
+<li><span class="yr">2001</span><span class="txt"><span class="role">B.A.</span> Department of Computer Engineering, Seoul National University</span></li>
+<li><span class="yr">2006</span><span class="txt"><span class="role">M.A.</span> Department of Economics, Korea University</span></li>
+<li><span class="yr">2012</span><span class="txt"><span class="role">Ph.D.</span> Department of Economics, Korea University</span></li>
+<li><span class="yr">2012</span><span class="txt"><span class="role">Researcher</span> <a href="http://isdpr.org">Social Network Computing Center, ISDPR, SNU</a></span></li>
+<li><span class="yr">2013</span><span class="txt"><span class="role">Postdoctoral Researcher</span> <a href="http://cdj.snu.ac.kr">Center for Distributive Justice, SNU</a></span></li>
+<li><span class="yr">2016</span><span class="txt"><span class="role">Researcher</span> <a href="http://kor.kias.re.kr">Transdisciplinary Research Program, Korea Institute for Advanced Study (Game Theory)</a></span></li>
+<li><span class="yr">2017</span><span class="txt"><span class="role">Postdoctoral Researcher</span> <a href="http://devsocial.snu.kr/ier">Institute of Economic Research, Seoul National University</a></span></li>
+<li><span class="yr">2018–2021</span><span class="txt"><span class="role">Senior Researcher</span> <a href="http://kberi.wordpress.com">Korea Behavioral Economics Research Institute (KBERI)</a></span></li>
+<li><span class="yr">2021–present</span><span class="txt"><span class="role">Associate Research Fellow</span> <a href="https://www.jri.re.kr">The Jeju Institute</a> (Sustainable Growth Division / AI Data Research Support Center)</span></li>
+<li><span class="yr">2025–present</span><span class="txt"><span class="role">Ph.D. Student</span> Dept. of Artificial Intelligence, College of Engineering, Jeju National University</span></li>
+</ol>
+</section>
+<section id="publications-en"><h2>Publications</h2>
+<ol class="entries" data-count="1">
+<li><span class="yr">2012</span><span class="txt"><a href="http://spsm.snu.ac.kr/namun/papers/phDdraft.full.pdf">“Three Essays in the Computational and Experimental Economics” (English, Korean)</a>, <em>PhD Dissertation</em></span></li>
+</ol>
+<h3 id="journal-en">Journal articles</h3>
+<ol class="entries" data-count="11">
+<li><span class="yr">2026</span><span class="txt"><a href="https://doi.org/10.1016/j.iref.2026.106063">“Financial fragility, structural instability, and portfolio investment: Evolutionary dynamics revisited” (English)</a>. <em>International Review of Economics and Finance</em>, 112, 106063. (with Tae-Seok Jang. First Author)</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://doi.org/10.21298/IJTHR.2026.10.40.5.107">“Comparing the predictive power of SARIMA, SVR, and ElasticNet in forecasting foreign tourist arrivals to Jeju Island” (Korean)</a>. <em>International Journal of Tourism and Hospitality Research</em>, 40(5), 107–124. (with Sookyung Park. First Author)</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://doi.org/10.25055/JKSRNT.2025.16.3.89">“The Impact of Messaging on the Relationship Between COVID-19 and Perceptions of Tobacco Smoking” (Korean)</a>. <em>Journal of the Korean Society for Research on Nicotine and Tobacco (JKSRNT)</em>, 16(3), 89–96. (with Sungkyu Lee, Jinyoung Kim, Kyubum Moon. First Author)</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://doi.org/10.5392/JKCA.2025.25.09.526">“An Empirical Analysis of the Effect of Agricultural Subsidies on the Improvement of Farm Household Debt” (Korean)</a>. <em>Journal of the Korea Contents Association</em>, 25(9), 526–. (with Hyunjeong Joo. Corresponding Author)</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://doi.org/10.47520/jjs.2025.64.273">“An Analysis of the Short-term and Economic Effects of the Children's Health Experience Activity Subsidy in Jeju” (Korean)</a>. <em>Journal of Jeju Studies</em>, 64, 273–295. (with Eun-jung Kim. Corresponding Author)</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://doi.org/10.37103/KAPP.27.1.5">“A Study on Message Framing Effects in Motivating Hometown Love Donations” (Korean)</a>. <em>The Journal of Korean Public Policy</em>, 27(1), 153–172. (with Hyunjeong Joo. First Author)</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://doi.org/10.20436/OEJ.27.4.0053">“Artificial Intelligence and Ordo-economic Reflections: Focusing on Deep Q-Networks” (Korean)</a>. <em>Ordo Economics Journal</em>, 27(4), 53–68. (with Tae-Seok Jang. First Author)</span></li>
+<li><span class="yr">2019</span><span class="txt"><a href="https://link.springer.com/article/10.1007/s10614-017-9705-5">“Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach” (English)</a>. <em>Computational Economics</em>, 54, 245. (with Tae-Seok Jang. First Author)</span></li>
+<li><span class="yr">2018</span><span class="txt"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002375699">“The Effect of Environment and Reward on Participation Motivation in Economic Experiments” (Korean)</a>. <em>Journal of Economics Education</em>, 25(2), 127–156. (with Woojin Shin. First Author)</span></li>
+<li><span class="yr">2016</span><span class="txt"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002118543">“Public R&amp;D Expenditure Framework and Dynamics of Technology Enhancement: Based on the Agent-Based Simulation” (Korean)</a>. <em>The Journal of Business and Economics</em>, 32(2), 227–255. (with Nam-Hyung Lee, Young-Jun Kang, Eun-Cheol Choi, Ah-Mi Kim. Corresponding Author)</span></li>
+<li><span class="yr">2016</span><span class="txt"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164687">“Partisan Trading in an Election Prediction Market: A Report on the 2012 Presidential Election Stock Market” (Korean)</a>. <em>Journal of Korean Politics</em>, 25(3), 197–223. (with Won-ho Park, Kyu S. Hahn, T.K. Ahn. First Author)</span></li>
+</ol>
+<h3 id="book-en">Book Chapters</h3>
+<ol class="entries" data-count="1">
+<li><span class="yr">2014</span><span class="txt"><a href="http://www.springer.com/us/book/9781461461692">“NetMiner” (English)</a>, in Alhajj, Reda, Rokne, Jon (Eds.), <cite>Encyclopedia of Social Network Analysis and Mining</cite>, Springer-Verlag, NY, ISBN 978-1-4614-6169-2 (with Ghi-Hoon Ghim, Jeonsu Seo)</span></li>
+</ol>
+<h3 id="magazine-en">Magazine Articles</h3>
+<ol class="entries" data-count="2">
+<li><span class="yr">2017</span><span class="txt"><a href="http://futures.kaist.ac.kr/center05/periodical/view/tableid/periodical/id/384">“How to predict US presidential election” (Korean)</a>, <em>See Futures</em> Spring 2017</span></li>
+<li><span class="yr">2015</span><span class="txt"><a href="http://webzine.kps.or.kr/?now_url=../contents/data/webzine/webzine/14762088365.pdf">“On the Mechanics of the Political Prediction Market” (Korean)</a>, <em>Physics &amp; High Technology</em> Jan/Feb 2015 (with T.K. Ahn)</span></li>
+</ol>
+<h3 id="conference-en">Conference Participations</h3>
+<ol class="entries" data-count="19">
+<li><span class="yr">2026</span><span class="txt">“Advancing Inbound Tourism Demand Forecasting for Jeju, Korea: A Comparison of Time-Series, Machine-Learning, and LLM Models” (Korean), 2026 Korea's Allied Economic Associations Annual Meeting (Korean Association for Political Economy (KAPE) session). (with Sookyung Park)</span></li>
+<li><span class="yr">2025</span><span class="txt">“The Current Status and Development Direction of the Jeju Space Industry” (Korean), 10th NanoSat Workshop <a class="pdf" href="papers/conference/2025_NanoSat_Workshop_Cho_JejuSpaceIndustry.pdf">PDF</a></span></li>
+<li><span class="yr">2024</span><span class="txt">“Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited” (English), East Asia Game Theory Conference (EAGT 2024). (with Tae-Seok Jang) <a class="pdf" href="papers/conference/2024_EAGT_Cho_Jang_EvoDyn.pdf">PDF</a></span></li>
+<li><span class="yr">2024</span><span class="txt">“Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited”, Korean Association for Political Economy (KAPE) 2024 Spring Conference <a class="pdf" href="papers/conference/2024_KAPE_Cho_Jang_EvoDyn.pdf">PDF</a></span></li>
+<li><span class="yr">2023</span><span class="txt">“The Effect of Messages on the Valuation of Local Currency by Incentive Payment Method” (Korean), 2023 Korea's Allied Economic Associations Annual Meeting (Korean Association for Political Economy (KAPE) session). (co-presented)</span></li>
+<li><span class="yr">2023</span><span class="txt">“A Macroeconomic Uncertainty Index Derived from Changes in the Relationship between Exchange Rates and Macro Fundamentals” (Korean), 2023 Korea's Allied Economic Associations Annual Meeting (Korean Association for Political Economy (KAPE) session). (with Sookyung Park)</span></li>
+<li><span class="yr">2020</span><span class="txt"><a href="https://www.dropbox.com/s/frw2wreosoyt7zd/coopedu_ksesa.pdf?dl=0">“Socio-economic Value of Cooperative Alternative Education Measured by the Trust Game” (Korean)</a>, Korean Association for Political Economy (KAPE) 2020 Fall Conference</span></li>
+<li><span class="yr">2018</span><span class="txt"><a href="http://ames.sogang.ac.kr/dwonload/pdf/paper_399.pdf">“Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game”</a>, AMES 2018</span></li>
+<li><span class="yr">2018</span><span class="txt"><a href="https://editorialexpress.com/cgi-bin/conference/download.cgi?db_name=SCW2018&amp;paper_id=269">“Dynamics in Repeated Game with Cumulative Payoff and Portfolio Strategy: Hawk-Dove and Public Goods Game”</a>, SSCW 2018</span></li>
+<li><span class="yr">2016</span><span class="txt"><a href="http://spsm.snu.ac.kr/namun/papers/abm.pdf">“Agent-based Models in Economics” (Korean)</a>, 2016 Korea's Allied Economic Associations Annual Meeting</span></li>
+<li><span class="yr">2014</span><span class="txt"><a href="https://www.dropbox.com/s/5i99u86w7dkxgsb/tobacco_2014_KIPF_draft.pdf?dl=0">“Consumption Model for Tobacco” (Korean)</a>, 2014 Korea Institute of Public Finance Conference</span></li>
+<li><span class="yr">2014</span><span class="txt">“On Monetary and Credit Rewards in the Web-based Class Experiment” (Korean), 2014 Korean Econometric Society Summer Conference</span></li>
+<li><span class="yr">2014</span><span class="txt"><a href="https://www.dropbox.com/s/gshcjhu31guh5mv/mpsa_false_consensus_media_effect.pdf?dl=0">“A Media-based Explanation of the False Consensus Effect: Evidence from a Presidential Election Prediction Market” (English)</a>, Midwest Political Science Association (MPSA) 2014. (with Kyu S. Hahn, T.K. Ahn, Won-Ho Park and Hyeri Shin)</span></li>
+<li><span class="yr">2014</span><span class="txt"><a href="https://www.dropbox.com/s/qaq2p08mq5sn4tx/mpsa_partisan_trading_spsm_ver3.0.docx?dl=0">“Partisan Trading in a Presidential Election Prediction Market Experiment: The Case of 2012 Korean Presidential Election” (English)</a>, MPSA 2014. (with Won-ho Park, TK Ahn, and Kyu S. Hahn)</span></li>
+<li><span class="yr">2013</span><span class="txt"><a href="https://www.dropbox.com/s/g37bsl1g2smuhb3/%5B%EB%8B%B4%EB%B0%B0%EA%B3%B5%EB%8F%99%EC%97%B0%EA%B5%AC%20%ED%95%99%ED%9A%8C%EB%B0%9C%ED%91%9C%EC%9B%90%EA%B3%A0%20%EC%B5%9C%EC%A2%85%EC%88%98%EC%A0%95%EB%B3%B8%5Dcho_go_kang%282013_10_10%29.pdf?dl=0">“The Incidence of Tobacco Taxation” (Korean)</a>, 2013 Korean Association of Public Finance Fall Conference. (with Young-jun Kang and Jay Ko)</span></li>
+<li><span class="yr">2011</span><span class="txt"><a href="https://www.dropbox.com/s/u57gbzq66ourzb2/Draft120611_zn.pdf?dl=0">“The Optimal Expressway Price: Cheonan-Nonsan and Daegu-Busan Expressway” (Korean)</a>, 2011 Korea's Allied Economic Associations Annual Meeting. (with Namhyung Lee and Kyun Kim)</span></li>
+<li><span class="yr">2011</span><span class="txt">“The Role of Information under Interdependent Expectation: Agent-based Simulation” (Korean), The 6th Complexity Conference</span></li>
+<li><span class="yr">2010</span><span class="txt">“The Role of Information under Interdependent Expectation: Experimental Evidence” (Korean), The 5th Complexity Conference</span></li>
+<li><span class="yr">2010</span><span class="txt"><a href="https://www.dropbox.com/s/qejr4lf2klroa7d/draft%2811.04.19%29.pdf?dl=0">“What makes the open source software development sustainable?: Agent based model on two conjectures” (English)</a>, The 4th FLOSS International Workshop on Free/Libre/Open Source Software. (with Namhyung Lee)</span></li>
+</ol>
+<h3 id="jri_study-en">Jeju Institute Study Reports (PM)</h3>
+<ol class="entries" data-count="15">
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4142">“A Study on a Research Support Platform for Innovating the Capabilities of the Jeju Institute” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4045">“A Study on Improving Jeju's Sustainable Development Evaluation System” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3959">“Innovation Direction for Jeju Public Services in the Era of Generative AI” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3960">“Economic Impact of the 2026 National Sports Festival and the National Sports Festival for the Disabled” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3803">“Economic Effects of the Jeju Special Self-Governing Province's Space Industry Promotion Policy” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3691">“A Study on the Private-Sector-Led Space Industry Development Policy in Jeju” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3685">“Policy Effect Analysis of the Children's Health Experience Activity Subsidy” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2023</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3626">“Baseline Study for Activating the Jeju Hometown Love Donation System” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2023</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3624">“Status of the Jeju Digital Divide and Strategies for Improvement” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2023</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3531">“A Study on the Jeju-style Data Center Model” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3391">“A Study on Building an Evaluation System for the 3rd Jeju Free International City Comprehensive Plan” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3371">“Adoption and Application of a Speech Recognition System for Drafting Council Meeting Minutes” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3272">“A Living Lab Case Study for Successful Application of Jeju Digital Policy” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2021</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3183">“Digital Policy Status of Domestic and Overseas Local Governments and Policy Tasks for Jeju” (Korean)</a>, The Jeju Institute</span></li>
+<li><span class="yr">2021</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3190">“Analysis of Jeju's Artificial Intelligence Industry Ecosystem and Policy Recommendations” (Korean)</a>, The Jeju Institute</span></li>
+</ol>
+<h3 id="jri_brief-en">Jeju Institute Policy Issue Briefs (PM)</h3>
+<ol class="entries" data-count="7">
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4155">“The 2028 G20 Summit: Why It Should Be Jeju” (Korean)</a>, Jeju Institute Policy Issue Brief No. 428 (with Bong-Hyun Ko)</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4146">“Economic Ripple Effects of Jeju City's 2025 Festival Programs and Implications” (Korean)</a>, Jeju Institute Policy Issue Brief No. 429 (co-authored)</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4062">“Global AI Hub: Why Jeju Is Ready” (Korean)</a>, Jeju Institute Policy Issue Brief No. 422</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3653">“Inter-regional Comparison Based on Alternative Performance Indicators of the Hometown Love Donation System” (Korean)</a>, Jeju Institute Policy Issue Brief No. 402</span></li>
+<li><span class="yr">2024</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3642">“Searching for the Direction of Evidence-Based Policy in Jeju” (Korean)</a>, Jeju Institute Policy Issue Brief No. 399</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3188">“The Significance of Jeju's Private Science Rocket Test Launch and Challenges in the New Space Era” (Korean)</a>, Jeju Institute Policy Issue Brief No. 363</span></li>
+<li><span class="yr">2021</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3138">“First-year Progress and Future Direction of the Jeju Digital New Deal” (Korean)</a>, Jeju Institute Policy Issue Brief No. 356 (with Young-Jun Kang)</span></li>
+</ol>
+<h3 id="jri_collab-en">Jeju Institute Collaborative Studies</h3>
+<ol class="entries" data-count="7">
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4037">“Economic Impact Analysis and Performance Assessment of Seogwipo City Festival Programs” (Korean)</a>, The Jeju Institute (Co-PI)</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/policyIssueBrief?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4064">“Outcomes and Implications of the 21st Jeju Forum” (Korean)</a>, Jeju Institute Policy Issue Brief No. 420 (Co-author)</span></li>
+<li><span class="yr">2026</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4052">“Diagnosing the Structure of the Jeju Tourism Market and Redesigning Policy Directions” (Korean)</a>, The Jeju Institute (Co-researcher)</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#4007">“A Study on the Strategy for Expanding Manufacturing in Jeju” (Korean)</a>, The Jeju Institute (Co-researcher)</span></li>
+<li><span class="yr">2025</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3981">“A Study on the Training and Support of Human Resources Needed for the Jeju Space Industry” (Korean)</a>, The Jeju Institute (with Sunkuk Lee et al.)</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3402">“A Study on Big Data-based Waste Management Plan in Jeju Special Self-Governing Province” (Korean)</a>, The Jeju Institute (Co-researcher)</span></li>
+<li><span class="yr">2022</span><span class="txt"><a href="https://www.jri.re.kr/publication/studyReport?searchType=re_subject&amp;searchKeyword=%EC%A1%B0%EB%82%A8%EC%9A%B4#3368">“Smart Grid: Status and the Road Ahead” (Korean)</a>, The Jeju Institute (Co-researcher)</span></li>
+</ol>
+<h3 id="projects-en">Research Projects</h3>
+<ol class="entries" data-count="12">
+<li><span class="yr">2020</span><span class="txt">“Analysis of Vaccination Status by Region and Plans to Activate Vaccination Using Vaccination Computerized Registration Data”, Korea Disease Control and Prevention Agency, KRW 30M, Co-investigator</span></li>
+<li><span class="yr">2020</span><span class="txt">“Policy Effects Research for Improving Public Awareness of New SW Technologies”, Software Policy &amp; Research Institute, KRW 30M, Co-investigator</span></li>
+<li><span class="yr">2020</span><span class="txt"><a href="https://opengov.seoul.go.kr/research/22430087">“The Role and Tasks of the Seoul Metropolitan Council in the Post-COVID Era from a Behavioral Economics Perspective”</a>, Seoul Metropolitan Council, KRW 29M, PI</span></li>
+<li><span class="yr">2020</span><span class="txt">“Effect Analysis of Behavioral Reinforcement Items on Smoking Cessation Motivation and Maintenance”, Ministry of Health and Welfare, KRW 55.7M, PI</span></li>
+<li><span class="yr">2020</span><span class="txt"><a href="https://www.khealth.or.kr/board/view?pageNum=1&amp;rowCnt=10&amp;no1=508&amp;linkId=999939&amp;menuId=MENU00932&amp;schType=0&amp;schText=&amp;boardStyle=&amp;categoryId=&amp;continent=&amp;country=">“Effect of Smoking on Labor Productivity Loss and Policy Direction”</a>, Korea Health Promotion Institute, KRW 83.5M, PI</span></li>
+<li><span class="yr">2020</span><span class="txt"><a href="http://poll-mbc.co.kr">“Surveying the 2020 General Election Polls”</a>, MBC News Department, KRW 4M, Lead Developer</span></li>
+<li><span class="yr">2019</span><span class="txt">“A Study on Promoting Blood Donation among Adults Aged 30+”, Korean Red Cross Blood Services, KRW 45.1M, PI</span></li>
+<li><span class="yr">2019</span><span class="txt"><a href="https://opengov.seoul.go.kr/research/19072877">“A Study on the Status and Institutional Improvement of Parent-Cooperative Alternative Education”</a>, Seoul Metropolitan Council Education Committee, KRW 21.4M, PI</span></li>
+<li><span class="yr">2019</span><span class="txt"><a href="https://women.na.go.kr:444/women/reference/reference01.do?mode=view&amp;articleNo=660628&amp;article.offset=0&amp;articleLimit=10">“Improving Awareness of Patriarchy from a Behavioral Economics Perspective”</a>, National Assembly Gender Equality &amp; Family Committee, KRW 10M, PI</span></li>
+<li><span class="yr">2018</span><span class="txt"><a href="https://opengov.seoul.go.kr/research/18947419">“Improving Seoul's Citizen-facing Economic and Welfare Policies through Behavioral Economics Experiments”</a>, Seoul Institute, KRW 14.3M, PI, included in the Seoul Institute report “Policy Applications of Behavioral Economics”</span></li>
+<li><span class="yr">2018</span><span class="txt"><a href="https://opengov.seoul.go.kr/research/18947419">“Improving Seoul's Environmental and Energy Policies through Behavioral Economics Experiments”</a>, Seoul Institute, KRW 14.3M, PI, included in the Seoul Institute report “Policy Applications of Behavioral Economics”</span></li>
+<li><span class="yr">2017</span><span class="txt"><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07577597">“A Study on the Operating Status and Improvement of the Complaint System”</a>, Korean Institute of Criminology, KRW 6M, Co-investigator</span></li>
+</ol>
+</section>
+<section id="activities-en"><h2>Professional Activities</h2>
+<h3 id="advisory-en">Policy Advisory &amp; Committees</h3>
+<ol class="entries" data-count="7">
+<li><span class="yr">2026</span><span class="txt">Member, Software Project Task Review Committee, Jeju Special Self-Governing Province (Sessions 1–7)</span></li>
+<li><span class="yr">2026</span><span class="txt">Member, Working Group on Security Token Business Strategy for Jeju, Jeju Special Self-Governing Province</span></li>
+<li><span class="yr">2024</span><span class="txt">Member, Expert Working Group on the Digital Innovation and Transformation Roadmap, Jeju Special Self-Governing Province</span></li>
+<li><span class="yr">2023</span><span class="txt">Member, Working Group on Data Center Development in Jeju, Jeju Special Self-Governing Province</span></li>
+<li><span class="yr">2023</span><span class="txt">Member, Jeju Big Data Council, Jeju Technopark</span></li>
+<li><span class="yr">2022</span><span class="txt">Advisory Member, Research Group on Science-and-Technology-based Governance for Public Safety in Jeju, Jeju Technopark</span></li>
+<li><span class="yr">2022–2024</span><span class="txt">Evaluation Committee Member for Public-Sector Proposals and Projects (multiple)</span></li>
+</ol>
+<h3 id="talks-en">Invited Talks &amp; Panels</h3>
+<ol class="entries" data-count="7">
+<li><span class="yr">2026</span><span class="txt">Presenter, 2026 Regional Economy Seminar “AI Transition and the Jeju Economy” (Bank of Korea Jeju Branch, Jeju Chamber of Commerce and Industry, The Jeju Institute)</span></li>
+<li><span class="yr">2026</span><span class="txt">Discussant, Policy Seminar on Jeju's Sustainable Future Development (Jeju Provincial Council research group, Jeju World Future Development Forum)</span></li>
+<li><span class="yr">2025</span><span class="txt">Presenter, Seoul Shinmun Jeju Youth Forum, “Space Industry Development and Youth Inflow”</span></li>
+<li><span class="yr">2025</span><span class="txt">Discussant, AI Future Forum “Into the Regions: Jeju”</span></li>
+<li><span class="yr">2024</span><span class="txt">Presenter, Regional Economy Revitalization Forum for Hometown Love Day (Korea Research Institute for Local Administration, Ministry of the Interior and Safety), “Performance Indicators for the Hometown Love Donation System”</span></li>
+<li><span class="yr">2023</span><span class="txt">Presenter &amp; Discussant, Policy Debate on Activating the Hometown Love Donation System, Jeju Special Self-Governing Province</span></li>
+<li><span class="yr">2022</span><span class="txt">Opening Remarks &amp; Discussant, 17th Jeju Forum session “Jeju's Space Industry from the Perspective of Future Industries”</span></li>
+</ol>
+<h3 id="review-en">Academic Service</h3>
+<ol class="entries" data-count="1">
+<li><span class="yr">2026</span><span class="txt">Chair, Operating Committee, Korean Association for Political Economy (KAPE), 2026–present</span></li>
+</ol>
+</section>
+<section id="skills-en"><h2>Skills &amp; Tools</h2>
+<dl class="skills">
+<dt>Research Methods</dt>
+<dd>Econometric policy evaluation · Regional input-output impact analysis · Time-series &amp; ML forecasting · LLM agents &amp; retrieval-augmented systems · Online/lab experiments (oTree) · Agent-based modeling (NetLogo)</dd>
+<dt>AI Systems &amp; Open-Source Software</dt>
+<dd><ul><li><a href="https://github.com/z0nam/korea-rio-mcp">korea-rio-mcp</a>: MCP server for regional economic-impact analysis (production, value-added, and employment effects) built on Bank of Korea regional input-output tables; used in 7 Jeju Institute projects in 2026</li><li><a href="https://github.com/z0nam/hwp-agent">hwp-agent</a>: Tool for AI-driven conversion and editing of Korean HWP/HWPX documents in their native format, without a lossy DOCX round-trip</li><li><a href="https://github.com/jeju-inst/jaix-kit">JAIX (jaix-kit)</a>: Distribution hub for the Jeju Institute's in-house AI tools (version-locked plugin marketplace and installer)</li><li><a href="https://github.com/z0nam/rec2md">rec2md</a>: CLI and agent skill that turns recordings into speaker-labeled transcripts, summaries, and formatted meeting minutes (local speech recognition first)</li></ul></dd>
+</dl>
+<p class="gh">GitHub: <a href="https://github.com/z0nam">https://github.com/z0nam</a></p>
+</section>
+</article>
+<footer>
+  <span data-lang="ko">최종 갱신</span><span data-lang="en">Last updated</span>:
+  <time id="updated" datetime="2026-12-11">2026-12-11</time>
+  · <a href="https://github.com/z0nam/Namun_Cho_CV">source</a>
+</footer>
+</main>
+<script>
+(function () {
+  var root = document.documentElement;
+  var titles = { ko: "조남운 — CV", en: "Namun Cho — CV" };
+  function store(v) { try { localStorage.setItem("cv-lang", v); } catch (e) {} }
+  function stored() { try { return localStorage.getItem("cv-lang"); } catch (e) { return null; } }
+  function set(lang, save) {
+    if (lang !== "ko" && lang !== "en") lang = "ko";
+    root.setAttribute("data-lang", lang);
+    root.lang = lang;
+    document.title = titles[lang];
+    document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-set-lang") === lang));
+    });
+    if (save) {
+      store(lang);
+      var u = new URL(location.href);
+      u.searchParams.set("lang", lang);
+      history.replaceState(null, "", u);
+    }
+  }
+  var q = new URLSearchParams(location.search).get("lang");
+  var nav = (navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en";
+  set(q || stored() || nav, false);
+  document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+    b.addEventListener("click", function () { set(b.getAttribute("data-set-lang"), true); });
+  });
+})();
+</script>
+</body>
+</html>
