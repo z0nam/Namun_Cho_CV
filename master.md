@@ -49,73 +49,79 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 
 > 표기 규칙: `연도. (제1저자)/(공저자) "제목". 저널명, 권(호), 페이지. (역할: 제1저자/교신저자/공동저자)`
 
-### J1. 2026 — Financial fragility, structural instability, and portfolio investment: Evolutionary dynamics revisited
+### J1. 2027 — Comparative Safety Messages and Public Acceptance of Hydrogen Fuel-Cell Vehicles and Refueling Stations: A Randomized Experiment in Jeju, Korea
+- 국문제목: (영문지 — 국문제목 없음)
+- 저자: **Namun Cho** (First Author), Sookyung Park (박수경, Corresponding Author), Youngjun Kang (강영준)
+- 게재지: *International Journal of Hydrogen Energy*, 2027, Vol. 302, Article 159229. 온라인 2026-12-25(출판본), 권 발행 2027-01(Crossref). 호 번호 없음.
+- DOI: https://doi.org/10.1016/j.ijhydene.2026.159229
+
+### J2. 2026 — Financial fragility, structural instability, and portfolio investment: Evolutionary dynamics revisited
 - 국문제목: (영문지 — 국문제목 없음)
 - 저자: **Namun Cho** (First Author), Tae-Seok Jang (Corresponding Author)
 - 게재지: *International Review of Economics and Finance* (SSCI), 2026, Vol. 112, Article 106063 (15쪽). 온라인 2026-11-27, 권 발행 2026-12(Crossref). 호 번호 없음(IREF는 권·article 번호 체계).
 - 원문: `papers/journal/2026_IREF_Cho_Jang_EvoDyn.pdf` (오픈액세스, CC BY-NC 4.0)
 - DOI: https://doi.org/10.1016/j.iref.2026.106063
 
-### J2. 2026 — 제주 외국인 관광수요의 예측력 비교: SARIMA, SVR, ElasticNet을 중심으로
+### J3. 2026 — 제주 외국인 관광수요의 예측력 비교: SARIMA, SVR, ElasticNet을 중심으로
 - 영문제목: Comparing the predictive power of SARIMA, SVR, and ElasticNet in forecasting foreign tourist arrivals to Jeju Island
 - 저자: **조남운** (제1저자), 박수경 (Sookyung Park, 교신저자)
 - 게재지: 관광연구저널 (*International Journal of Tourism and Hospitality Research*) 제40권 제5호, pp. 107–124 (2026년 10월)
 - DOI: https://doi.org/10.21298/IJTHR.2026.10.40.5.107
 
-### J3. 2025 — 코로나19와 흡연의 관계에 대한 메시지가 흡연자의 담배 인식에 미치는 영향
+### J4. 2025 — 코로나19와 흡연의 관계에 대한 메시지가 흡연자의 담배 인식에 미치는 영향
 - 영문제목: The Impact of Messaging on the Relationship Between COVID-19 and Perceptions of Tobacco Smoking
 - 저자: **조남운** (제1저자), 이성규, 김진영, 문규범 (교신저자)
 - 게재지: 대한금연학회지 (*Journal of the Korean Society for Research on Nicotine and Tobacco*, JKSRNT) Vol. 16, No. 3, pp. 89–96 (2025년 9월)
 - DOI: https://doi.org/10.25055/JKSRNT.2025.16.3.89
 - 파일: [papers/journal/2025_JKSRNT_Cho_etal_COVID19_Smoking.pdf](papers/journal/2025_JKSRNT_Cho_etal_COVID19_Smoking.pdf)
 
-### J4. 2025 — 공적보조금이 농가부채 개선에 미치는 영향 분석
+### J5. 2025 — 공적보조금이 농가부채 개선에 미치는 영향 분석
 - 영문제목: An Empirical Analysis of the Effect of Agricultural Subsidies on the Improvement of Farm Household Debt
 - 저자: 주현정, **조남운** (교신저자)
 - 게재지: 한국콘텐츠학회논문지 제25권 제9호, pp. 526– (2025년 9월)
 - DOI: https://doi.org/10.5392/JKCA.2025.25.09.526
 - 파일: [papers/journal/2025_JKCA_Joo_Cho_AgriSubsidies_FarmDebt.pdf](papers/journal/2025_JKCA_Joo_Cho_AgriSubsidies_FarmDebt.pdf)
 
-### J5. 2025 — 제주지역 아동건강체험활동비 지원의 단기효과와 경제효과 분석
+### J6. 2025 — 제주지역 아동건강체험활동비 지원의 단기효과와 경제효과 분석
 - 영문제목: An Analysis of the Short-term and Economic Effects of the Children's Health Experience Activity Subsidy in Jeju
 - 저자: 김은정, **조남운** (교신저자)
 - 게재지: *濟州島硏究 (Journal of Jeju Studies)* 제64집, pp. 273–295 (2025년 8월)
 - DOI: https://doi.org/10.47520/jjs.2025.64.273
 - 파일: [papers/journal/2025_JJS_Kim_Cho_ChildHealthExperience.pdf](papers/journal/2025_JJS_Kim_Cho_ChildHealthExperience.pdf)
 
-### J6. 2025 — 고향사랑기부제 기부 의향에 대한 메시지 프레이밍 효과 연구
+### J7. 2025 — 고향사랑기부제 기부 의향에 대한 메시지 프레이밍 효과 연구
 - 영문제목: A Study on Message Framing Effects in Motivating Hometown Love Donations
 - 저자: **조남운** (제1저자), 주현정 (Hyunjeong Joo, 교신저자)
 - 게재지: 재정정책논집 (*The Journal of Korean Public Policy*, KCI 등재) 제27권 제1호, pp. 153–172 (2025년 3월)
 - DOI: https://doi.org/10.37103/KAPP.27.1.5
 - KCI: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003187119
 
-### J7. 2024 — 인공지능과 질서경제학적 숙고: 심층 Q-네트워크를 중심으로
+### J8. 2024 — 인공지능과 질서경제학적 숙고: 심층 Q-네트워크를 중심으로
 - 영문제목: Artificial Intelligence and Ordo-economic Reflections: Focusing on Deep Q-Networks
 - 저자: **조남운** (제1저자), 장태석 (교신저자)
 - 게재지: *질서경제저널 (Ordo Economics Journal)* 제27권 4호, pp. 53–68 (2024년 12월)
 - DOI: https://doi.org/10.20436/OEJ.27.4.0053
 - 파일: [papers/journal/2024_OEJ_Cho_Jang_AI_OrdoEconomics.pdf](papers/journal/2024_OEJ_Cho_Jang_AI_OrdoEconomics.pdf)
 
-### J8. 2019 — Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach
+### J9. 2019 — Asset Market Volatility and New Keynesian Macroeconomics: A Game-Theoretic Approach
 - 국문제목: 자산시장 변동성과 새 케인지언 거시경제학: 게임이론적 접근
 - 저자: **Namun Cho** (First Author), Tae-Seok Jang
 - 게재지: *Computational Economics*, 54, p. 245.
 - 링크: https://link.springer.com/article/10.1007/s10614-017-9705-5
 
-### J9. 2018 — 경제 실험의 환경 및 보상이 참여 동기에 미치는 영향
+### J10. 2018 — 경제 실험의 환경 및 보상이 참여 동기에 미치는 영향
 - 영문제목: The Effect of Environment and Reward on Participation Motivation in Economic Experiments
 - 저자: **조남운** (제1저자), 신우진
 - 게재지: *경제교육연구* 25(2), pp. 127–156.
 - 링크: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002375699
 
-### J10. 2016 — 행위자 기반 시뮬레이션을 통한 공공 연구개발비 지출 제도 비교 연구
+### J11. 2016 — 행위자 기반 시뮬레이션을 통한 공공 연구개발비 지출 제도 비교 연구
 - 영문제목: Public R&D Expenditure Framework and Dynamics of Technology Enhancement: Based on the Agent-Based Simulation
 - 저자: 이남형, 강영준, 최은철, 김아미, **조남운** (교신저자)
 - 게재지: *산업혁신연구* 32(2), pp. 227–255.
 - 링크: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002118543
 
-### J11. 2016 — 선거예측시장에서의 당파적 거래: 2012 대선 주식시장에 대한 보고
+### J12. 2016 — 선거예측시장에서의 당파적 거래: 2012 대선 주식시장에 대한 보고
 - 영문제목: Partisan Trading in an Election Prediction Market: A Report on the 2012 Presidential Election Stock Market
 - 저자: **조남운** (제1저자), 박원호, 한규섭, 안도경
 - 게재지: *한국정치연구* 25(3), pp. 197–223.
@@ -160,7 +166,7 @@ Computational Economics; Experimental Economics; Evolutionary Game Theory; Agent
 ### C3. 2024 — Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited (EAGT 2024)
 - 발표자: **Namun Cho**, Tae-Seok Jang
 - 학회: East Asia Game Theory Conference (EAGT 2024), 2024.08.27
-- 비고: J1 논문의 학회 발표본
+- 비고: J2 논문의 학회 발표본
 - 파일: [papers/conference/2024_EAGT_Cho_Jang_EvoDyn.pdf](papers/conference/2024_EAGT_Cho_Jang_EvoDyn.pdf) (발표 슬라이드)
 
 ### C4. 2024 — Financial Fragility, Structural Instability and Portfolio Investment: Evolutionary Dynamics Revisited (한국사회경제학회)
