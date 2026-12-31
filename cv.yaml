@@ -125,6 +125,13 @@ sections:
     format: journal
     last_break: false
     items:
+      - year: "2027"
+        title: "Comparative Safety Messages and Public Acceptance of Hydrogen Fuel-Cell Vehicles and Refueling Stations: A Randomized Experiment in Jeju, Korea"
+        lang: "English"
+        venue: "International Journal of Hydrogen Energy"
+        detail: "302, 159229"
+        note: {ko: "박수경, 강영준과 함께 씀 (제1저자)", en: "with Sookyung Park, Youngjun Kang. First Author"}
+        link: "https://doi.org/10.1016/j.ijhydene.2026.159229"
       - year: "2026"
         title: "Financial fragility, structural instability, and portfolio investment: Evolutionary dynamics revisited"
         lang: "English"
